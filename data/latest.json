@@ -1,28 +1,28 @@
 {
-  "date": "2026-11-27",
-  "generated_at": "2026-11-28T08:32:30.811393",
+  "date": "2026-11-28",
+  "generated_at": "2026-11-29T08:03:38.634512",
   "brief": [
     {
-      "conclusion": "elementalsouls/Claude-BugHunter 24h +1608 stars — A Claude Code skill bundle for bug hunting and external red-",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 26,503",
+      "conclusion": "elementalsouls/Claude-BugHunter 24h +1367 stars — A Claude Code skill bundle for bug hunting and external red-",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 27,659",
       "evidence_urls": [
         "https://github.com/elementalsouls/Claude-BugHunter"
       ],
       "category": "github"
     },
     {
-      "conclusion": "obra/superpowers 24h +922 stars — An agentic skills framework & software development methodolo",
-      "why_hot": "新项目爆发，语言: Shell，总 stars: 328,566",
+      "conclusion": "mjmirza/app-store-compliance 24h +908 stars — Avoid common App Store and Google Play rejections. Open play",
+      "why_hot": "新项目爆发，语言: Shell，总 stars: 8,806",
       "evidence_urls": [
-        "https://github.com/obra/superpowers"
+        "https://github.com/mjmirza/app-store-compliance"
       ],
       "category": "github"
     },
     {
-      "conclusion": "XiaoYouChR/Ghost-Downloader-3 24h +836 stars — The only downloader you need. 下载器的集大成者。",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 20,106",
+      "conclusion": "obra/superpowers 24h +819 stars — An agentic skills framework & software development methodolo",
+      "why_hot": "新项目爆发，语言: Shell，总 stars: 329,336",
       "evidence_urls": [
-        "https://github.com/XiaoYouChR/Ghost-Downloader-3"
+        "https://github.com/obra/superpowers"
       ],
       "category": "github"
     },
@@ -49,9 +49,9 @@
       "name": "elementalsouls/Claude-BugHunter",
       "owner": "elementalsouls",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
-      "stars": 26503,
-      "forks": 2710,
-      "stars_24h": 1608,
+      "stars": 27659,
+      "forks": 2862,
+      "stars_24h": 1367,
       "created_at": "2026-05-05T11:22:32+00:00",
       "language": "Python",
       "topics": [
@@ -80,16 +80,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 98,
-      "open_issues": 28
+      "watchers": 102,
+      "open_issues": 21
     },
     {
       "name": "obra/superpowers",
       "owner": "obra",
       "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 328566,
-      "forks": 29204,
-      "stars_24h": 922,
+      "stars": 329336,
+      "forks": 29309,
+      "stars_24h": 819,
       "created_at": "2025-10-09T19:45:18+00:00",
       "language": "Shell",
       "topics": [
@@ -110,16 +110,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 1189,
-      "open_issues": 376
+      "watchers": 1191,
+      "open_issues": 377
     },
     {
       "name": "HKUDS/CLI-Anything",
       "owner": "HKUDS",
       "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
-      "stars": 67154,
-      "forks": 6179,
-      "stars_24h": 666,
+      "stars": 67727,
+      "forks": 6256,
+      "stars_24h": 561,
       "created_at": "2026-03-08T13:52:57+00:00",
       "language": "Python",
       "topics": [],
@@ -130,16 +130,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 239,
-      "open_issues": 342
+      "watchers": 240,
+      "open_issues": 343
     },
     {
       "name": "jingyaogong/minimind",
       "owner": "jingyaogong",
       "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
-      "stars": 72350,
-      "forks": 9462,
-      "stars_24h": 660,
+      "stars": 72670,
+      "forks": 9555,
+      "stars_24h": 395,
       "created_at": "2024-07-27T04:34:12+00:00",
       "language": "Python",
       "topics": [
@@ -153,16 +153,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 320,
-      "open_issues": 70
+      "watchers": 321,
+      "open_issues": 73
     },
     {
       "name": "cursor/plugins",
       "owner": "cursor",
       "description": "Cursor plugin specification and official plugins",
-      "stars": 20073,
-      "forks": 2248,
-      "stars_24h": 243,
+      "stars": 20241,
+      "forks": 2329,
+      "stars_24h": 215,
       "created_at": "2026-01-23T01:57:42+00:00",
       "language": "TypeScript",
       "topics": [],
@@ -173,16 +173,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 86,
-      "open_issues": 712
+      "watchers": 85,
+      "open_issues": 723
     },
     {
       "name": "firecrawl/firecrawl",
       "owner": "firecrawl",
       "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
-      "stars": 211877,
-      "forks": 11156,
-      "stars_24h": 822,
+      "stars": 212494,
+      "forks": 11247,
+      "stars_24h": 717,
       "created_at": "2024-04-15T21:02:29+00:00",
       "language": "TypeScript",
       "topics": [
@@ -215,16 +215,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 518,
-      "open_issues": 839
+      "watchers": 521,
+      "open_issues": 845
     },
     {
       "name": "nginx/nginx",
       "owner": "nginx",
       "description": "The official NGINX Open Source repository.",
-      "stars": 33704,
-      "forks": 8487,
-      "stars_24h": 146,
+      "stars": 33794,
+      "forks": 8545,
+      "stars_24h": 135,
       "created_at": "2015-06-23T10:26:27+00:00",
       "language": "C",
       "topics": [
@@ -251,16 +251,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 943,
-      "open_issues": 497
+      "watchers": 941,
+      "open_issues": 501
     },
     {
       "name": "openvinotoolkit/openvino",
       "owner": "openvinotoolkit",
       "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
-      "stars": 12983,
-      "forks": 3817,
-      "stars_24h": 151,
+      "stars": 13066,
+      "forks": 3880,
+      "stars_24h": 113,
       "created_at": "2018-10-15T10:54:40+00:00",
       "language": "C++",
       "topics": [
@@ -291,16 +291,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 193,
-      "open_issues": 1204
+      "watchers": 194,
+      "open_issues": 1228
     },
     {
       "name": "cathrynlavery/diagram-design",
       "owner": "cathrynlavery",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
-      "stars": 74602,
-      "forks": 5039,
-      "stars_24h": 725,
+      "stars": 75094,
+      "forks": 5121,
+      "stars_24h": 495,
       "created_at": "2026-04-16T18:01:16+00:00",
       "language": "HTML",
       "topics": [
@@ -321,16 +321,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 166,
-      "open_issues": 36
+      "watchers": 168,
+      "open_issues": 37
     },
     {
       "name": "mvanhorn/last30days-skill",
       "owner": "mvanhorn",
       "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-      "stars": 76509,
-      "forks": 6808,
-      "stars_24h": 675,
+      "stars": 77013,
+      "forks": 6894,
+      "stars_24h": 513,
       "created_at": "2026-01-23T20:37:37+00:00",
       "language": "Python",
       "topics": [
@@ -363,16 +363,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 229,
-      "open_issues": 12
+      "watchers": 231,
+      "open_issues": 9
     },
     {
       "name": "google-labs-code/stitch-skills",
       "owner": "google-labs-code",
       "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-      "stars": 13678,
-      "forks": 1637,
-      "stars_24h": 311,
+      "stars": 13994,
+      "forks": 1719,
+      "stars_24h": 293,
       "created_at": "2026-01-16T17:17:17+00:00",
       "language": "TypeScript",
       "topics": [],
@@ -385,16 +385,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 94,
+      "watchers": 93,
       "open_issues": 25
     },
     {
       "name": "mjmirza/app-store-compliance",
       "owner": "mjmirza",
-      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
-      "stars": 8104,
-      "forks": 610,
-      "stars_24h": 530,
+      "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+      "stars": 8806,
+      "forks": 711,
+      "stars_24h": 908,
       "created_at": "2026-06-06T11:29:45+00:00",
       "language": "Shell",
       "topics": [
@@ -428,15 +428,15 @@
       "trending_days": 1,
       "trend_status": "new",
       "watchers": 15,
-      "open_issues": 38
+      "open_issues": 42
     },
     {
       "name": "Tracer-Cloud/opensre",
       "owner": "Tracer-Cloud",
       "description": "The open-source agent for CI/CD reliability.",
-      "stars": 16212,
-      "forks": 2168,
-      "stars_24h": 328,
+      "stars": 16493,
+      "forks": 2241,
+      "stars_24h": 272,
       "created_at": "2026-01-13T00:04:47+00:00",
       "language": "Python",
       "topics": [
@@ -466,15 +466,15 @@
       "trending_days": 1,
       "trend_status": "new",
       "watchers": 66,
-      "open_issues": 35
+      "open_issues": 39
     },
     {
       "name": "toeverything/AFFiNE",
       "owner": "toeverything",
       "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
-      "stars": 79597,
-      "forks": 5854,
-      "stars_24h": 474,
+      "stars": 80032,
+      "forks": 5939,
+      "stars_24h": 498,
       "created_at": "2022-07-31T18:45:21+00:00",
       "language": "TypeScript",
       "topics": [
@@ -504,16 +504,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 298,
-      "open_issues": 664
+      "watchers": 299,
+      "open_issues": 661
     },
     {
       "name": "XiaoYouChR/Ghost-Downloader-3",
       "owner": "XiaoYouChR",
       "description": "The only downloader you need. 下载器的集大成者。",
-      "stars": 20106,
-      "forks": 1279,
-      "stars_24h": 836,
+      "stars": 20696,
+      "forks": 1364,
+      "stars_24h": 654,
       "created_at": "2023-08-16T04:23:44+00:00",
       "language": "Python",
       "topics": [
@@ -544,8 +544,8 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 56,
-      "open_issues": 121
+      "watchers": 58,
+      "open_issues": 128
     }
   ],
   "github_new": [],
@@ -584,26 +584,26 @@
   ],
   "markets": [
     {
-      "title": "Counter-Strike: MIBR vs 100 Thieves (BO1) - PGL Major Singapore Stage 2",
-      "summary": "This market refers to the Counter-Strike Round 1 match between MIBR and 100 Thieves in the PGL Major Singapore Stage 2, ",
-      "volume": "$1,862,096",
+      "title": "Counter-Strike: TheMongolz vs FlyQuest (BO1) - PGL Major Singapore Stage 2",
+      "summary": "This market refers to the Counter-Strike Round 3 match between TheMongolz and FlyQuest in the PGL Major Singapore Stage ",
+      "volume": "$1,599,360",
       "odds_change": null,
-      "url": "https://polymarket.com/event/cs2-mibr-100t-2026-11-28"
+      "url": "https://polymarket.com/event/cs2-mglz-fly-2026-11-29"
     },
     {
-      "title": "Will Chiang Wan-an win the next Taipei Mayor election?",
-      "summary": "Taiwanese local elections are scheduled to be held on November 28, 2026.\n\nThis market will resolve according to the cand",
-      "volume": "$1,725,083",
+      "title": "Counter-Strike: Natus Vincere vs Liquid (BO1) - PGL Major Singapore Stage 2",
+      "summary": "This market refers to the Counter-Strike Round 3 match between Natus Vincere and Liquid in the PGL Major Singapore Stage",
+      "volume": "$881,665",
       "odds_change": null,
-      "url": "https://polymarket.com/event/will-chiang-wan-an-win-the-next-taipei-mayor-election-20260813125857101"
+      "url": "https://polymarket.com/event/cs2-navi-tl1-2026-11-29"
     }
   ],
   "leaderboards": {
     "daily": [
       {
         "name": "elementalsouls/Claude-BugHunter",
-        "stars": 26503,
-        "growth": 1327,
+        "stars": 27659,
+        "growth": 1156,
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "topics": [
@@ -624,14 +624,33 @@
           "security-tools",
           "web-security"
         ],
-        "forks": 2710,
-        "stars_24h": 1608
+        "forks": 2862,
+        "stars_24h": 1367
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 329336,
+        "growth": 770,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "forks": 29309,
+        "stars_24h": 819
       },
       {
         "name": "mjmirza/app-store-compliance",
-        "stars": 8104,
-        "growth": 873,
-        "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+        "stars": 8806,
+        "growth": 702,
+        "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
         "language": "Shell",
         "topics": [
           "accessibility",
@@ -655,32 +674,13 @@
           "pre-submission-checklist",
           "privacy-manifest"
         ],
-        "forks": 610,
-        "stars_24h": 530
-      },
-      {
-        "name": "obra/superpowers",
-        "stars": 328566,
-        "growth": 751,
-        "description": "An agentic skills framework & software development methodology that works.",
-        "language": "Shell",
-        "topics": [
-          "ai",
-          "brainstorming",
-          "coding",
-          "obra",
-          "sdlc",
-          "skills",
-          "subagent-driven-development",
-          "superpowers"
-        ],
-        "forks": 29204,
-        "stars_24h": 922
+        "forks": 711,
+        "stars_24h": 908
       },
       {
         "name": "firecrawl/firecrawl",
-        "stars": 211877,
-        "growth": 660,
+        "stars": 212494,
+        "growth": 617,
         "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
         "language": "TypeScript",
         "topics": [
@@ -704,13 +704,13 @@
           "web-search",
           "webscraping"
         ],
-        "forks": 11156,
-        "stars_24h": 822
+        "forks": 11247,
+        "stars_24h": 717
       },
       {
         "name": "XiaoYouChR/Ghost-Downloader-3",
-        "stars": 20106,
-        "growth": 618,
+        "stars": 20696,
+        "growth": 590,
         "description": "The only downloader you need. 下载器的集大成者。",
         "language": "Python",
         "topics": [
@@ -734,23 +734,23 @@
           "software",
           "streaming"
         ],
-        "forks": 1279,
-        "stars_24h": 836
+        "forks": 1364,
+        "stars_24h": 654
       },
       {
         "name": "HKUDS/CLI-Anything",
-        "stars": 67154,
-        "growth": 529,
+        "stars": 67727,
+        "growth": 573,
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
         "topics": [],
-        "forks": 6179,
-        "stars_24h": 666
+        "forks": 6256,
+        "stars_24h": 561
       },
       {
         "name": "mvanhorn/last30days-skill",
-        "stars": 76509,
-        "growth": 491,
+        "stars": 77013,
+        "growth": 504,
         "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "language": "Python",
         "topics": [
@@ -775,13 +775,13 @@
           "twitter",
           "youtube"
         ],
-        "forks": 6808,
-        "stars_24h": 675
+        "forks": 6894,
+        "stars_24h": 513
       },
       {
         "name": "cathrynlavery/diagram-design",
-        "stars": 74602,
-        "growth": 460,
+        "stars": 75094,
+        "growth": 492,
         "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "language": "HTML",
         "topics": [
@@ -794,13 +794,13 @@
           "mermaid",
           "svg"
         ],
-        "forks": 5039,
-        "stars_24h": 725
+        "forks": 5121,
+        "stars_24h": 495
       },
       {
         "name": "toeverything/AFFiNE",
-        "stars": 79597,
-        "growth": 459,
+        "stars": 80032,
+        "growth": 435,
         "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
         "language": "TypeScript",
         "topics": [
@@ -823,36 +823,36 @@
           "wiki",
           "workspace"
         ],
-        "forks": 5854,
-        "stars_24h": 474
+        "forks": 5939,
+        "stars_24h": 498
       },
       {
         "name": "jingyaogong/minimind",
-        "stars": 72350,
-        "growth": 400,
+        "stars": 72670,
+        "growth": 320,
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
         "topics": [
           "artificial-intelligence",
           "large-language-model"
         ],
-        "forks": 9462,
-        "stars_24h": 660
+        "forks": 9555,
+        "stars_24h": 395
       },
       {
         "name": "google-labs-code/stitch-skills",
-        "stars": 13678,
-        "growth": 264,
+        "stars": 13994,
+        "growth": 316,
         "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
         "language": "TypeScript",
         "topics": [],
-        "forks": 1637,
-        "stars_24h": 311
+        "forks": 1719,
+        "stars_24h": 293
       },
       {
         "name": "Tracer-Cloud/opensre",
-        "stars": 16212,
-        "growth": 255,
+        "stars": 16493,
+        "growth": 281,
         "description": "The open-source agent for CI/CD reliability.",
         "language": "Python",
         "topics": [
@@ -872,23 +872,23 @@
           "site-reliability-engineering",
           "slack"
         ],
-        "forks": 2168,
-        "stars_24h": 328
+        "forks": 2241,
+        "stars_24h": 272
       },
       {
         "name": "cursor/plugins",
-        "stars": 20073,
-        "growth": 199,
+        "stars": 20241,
+        "growth": 168,
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "topics": [],
-        "forks": 2248,
-        "stars_24h": 243
+        "forks": 2329,
+        "stars_24h": 215
       },
       {
         "name": "nginx/nginx",
-        "stars": 33704,
-        "growth": 129,
+        "stars": 33794,
+        "growth": 90,
         "description": "The official NGINX Open Source repository.",
         "language": "C",
         "topics": [
@@ -908,13 +908,13 @@
           "udp-proxy-server",
           "web-server"
         ],
-        "forks": 8487,
-        "stars_24h": 146
+        "forks": 8545,
+        "stars_24h": 135
       },
       {
         "name": "openvinotoolkit/openvino",
-        "stars": 12983,
-        "growth": 115,
+        "stars": 13066,
+        "growth": 83,
         "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
         "language": "C++",
         "topics": [
@@ -938,15 +938,15 @@
           "transformers",
           "yolo"
         ],
-        "forks": 3817,
-        "stars_24h": 151
+        "forks": 3880,
+        "stars_24h": 113
       }
     ],
     "weekly": [
       {
         "name": "elementalsouls/Claude-BugHunter",
-        "stars": 26503,
-        "growth": 11734,
+        "stars": 27659,
+        "growth": 11190,
         "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
         "language": "Python",
         "topics": [
@@ -967,13 +967,13 @@
           "security-tools",
           "web-security"
         ],
-        "forks": 2710,
-        "stars_24h": 1608
+        "forks": 2862,
+        "stars_24h": 1367
       },
       {
         "name": "firecrawl/firecrawl",
-        "stars": 211877,
-        "growth": 6335,
+        "stars": 212494,
+        "growth": 6070,
         "description": "Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
         "language": "TypeScript",
         "topics": [
@@ -997,13 +997,13 @@
           "web-search",
           "webscraping"
         ],
-        "forks": 11156,
-        "stars_24h": 822
+        "forks": 11247,
+        "stars_24h": 717
       },
       {
         "name": "XiaoYouChR/Ghost-Downloader-3",
-        "stars": 20106,
-        "growth": 6140,
+        "stars": 20696,
+        "growth": 6056,
         "description": "The only downloader you need. 下载器的集大成者。",
         "language": "Python",
         "topics": [
@@ -1027,23 +1027,23 @@
           "software",
           "streaming"
         ],
-        "forks": 1279,
-        "stars_24h": 836
+        "forks": 1364,
+        "stars_24h": 654
       },
       {
         "name": "HKUDS/CLI-Anything",
-        "stars": 67154,
-        "growth": 5565,
+        "stars": 67727,
+        "growth": 5465,
         "description": "\"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
         "language": "Python",
         "topics": [],
-        "forks": 6179,
-        "stars_24h": 666
+        "forks": 6256,
+        "stars_24h": 561
       },
       {
         "name": "obra/superpowers",
-        "stars": 328566,
-        "growth": 5551,
+        "stars": 329336,
+        "growth": 5435,
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "topics": [
@@ -1056,14 +1056,14 @@
           "subagent-driven-development",
           "superpowers"
         ],
-        "forks": 29204,
-        "stars_24h": 922
+        "forks": 29309,
+        "stars_24h": 819
       },
       {
         "name": "mjmirza/app-store-compliance",
-        "stars": 8104,
-        "growth": 5172,
-        "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 125 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
+        "stars": 8806,
+        "growth": 5250,
+        "description": "Avoid common App Store and Google Play rejections. Open playbook and pre-submission guard with 128 documented rejection patterns and fixes, privacy manifest and Data safety checks, 117 tracked deadlines (EU AI Act, DSA, COPPA, age laws), and a skill for AI coding agents.",
         "language": "Shell",
         "topics": [
           "accessibility",
@@ -1087,13 +1087,13 @@
           "pre-submission-checklist",
           "privacy-manifest"
         ],
-        "forks": 610,
-        "stars_24h": 530
+        "forks": 711,
+        "stars_24h": 908
       },
       {
         "name": "cathrynlavery/diagram-design",
-        "stars": 74602,
-        "growth": 5146,
+        "stars": 75094,
+        "growth": 5152,
         "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
         "language": "HTML",
         "topics": [
@@ -1106,13 +1106,13 @@
           "mermaid",
           "svg"
         ],
-        "forks": 5039,
-        "stars_24h": 725
+        "forks": 5121,
+        "stars_24h": 495
       },
       {
         "name": "mvanhorn/last30days-skill",
-        "stars": 76509,
-        "growth": 4914,
+        "stars": 77013,
+        "growth": 4815,
         "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "language": "Python",
         "topics": [
@@ -1137,26 +1137,26 @@
           "twitter",
           "youtube"
         ],
-        "forks": 6808,
-        "stars_24h": 675
+        "forks": 6894,
+        "stars_24h": 513
       },
       {
         "name": "jingyaogong/minimind",
-        "stars": 72350,
-        "growth": 4512,
+        "stars": 72670,
+        "growth": 4386,
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
         "topics": [
           "artificial-intelligence",
           "large-language-model"
         ],
-        "forks": 9462,
-        "stars_24h": 660
+        "forks": 9555,
+        "stars_24h": 395
       },
       {
         "name": "toeverything/AFFiNE",
-        "stars": 79597,
-        "growth": 3659,
+        "stars": 80032,
+        "growth": 3597,
         "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
         "language": "TypeScript",
         "topics": [
@@ -1179,23 +1179,13 @@
           "wiki",
           "workspace"
         ],
-        "forks": 5854,
-        "stars_24h": 474
-      },
-      {
-        "name": "google-labs-code/stitch-skills",
-        "stars": 13678,
-        "growth": 2538,
-        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
-        "language": "TypeScript",
-        "topics": [],
-        "forks": 1637,
-        "stars_24h": 311
+        "forks": 5939,
+        "stars_24h": 498
       },
       {
         "name": "Tracer-Cloud/opensre",
-        "stars": 16212,
-        "growth": 2490,
+        "stars": 16493,
+        "growth": 2400,
         "description": "The open-source agent for CI/CD reliability.",
         "language": "Python",
         "topics": [
@@ -1215,23 +1205,33 @@
           "site-reliability-engineering",
           "slack"
         ],
-        "forks": 2168,
-        "stars_24h": 328
+        "forks": 2241,
+        "stars_24h": 272
+      },
+      {
+        "name": "google-labs-code/stitch-skills",
+        "stars": 13994,
+        "growth": 2396,
+        "description": "A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.",
+        "language": "TypeScript",
+        "topics": [],
+        "forks": 1719,
+        "stars_24h": 293
       },
       {
         "name": "cursor/plugins",
-        "stars": 20073,
-        "growth": 2149,
+        "stars": 20241,
+        "growth": 2054,
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "topics": [],
-        "forks": 2248,
-        "stars_24h": 243
+        "forks": 2329,
+        "stars_24h": 215
       },
       {
         "name": "openvinotoolkit/openvino",
-        "stars": 12983,
-        "growth": 1147,
+        "stars": 13066,
+        "growth": 1084,
         "description": "OpenVINO™ is an open source toolkit for optimizing and deploying AI inference",
         "language": "C++",
         "topics": [
@@ -1255,13 +1255,13 @@
           "transformers",
           "yolo"
         ],
-        "forks": 3817,
-        "stars_24h": 151
+        "forks": 3880,
+        "stars_24h": 113
       },
       {
         "name": "nginx/nginx",
-        "stars": 33704,
-        "growth": 1080,
+        "stars": 33794,
+        "growth": 1014,
         "description": "The official NGINX Open Source repository.",
         "language": "C",
         "topics": [
@@ -1281,15 +1281,15 @@
           "udp-proxy-server",
           "web-server"
         ],
-        "forks": 8487,
-        "stars_24h": 146
+        "forks": 8545,
+        "stars_24h": 135
       }
     ],
     "monthly": [
       {
         "name": "obra/superpowers",
-        "stars": 328566,
-        "growth": 20903,
+        "stars": 329336,
+        "growth": 20507,
         "description": "An agentic skills framework & software development methodology that works.",
         "language": "Shell",
         "topics": [
@@ -1302,71 +1302,71 @@
           "subagent-driven-development",
           "superpowers"
         ],
-        "forks": 29204,
-        "stars_24h": 922
+        "forks": 29309,
+        "stars_24h": 819
       }
     ],
     "3month": [
       {
+        "name": "mvanhorn/last30days-skill",
+        "stars": 77013,
+        "growth": 16374,
+        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "artificial-intelligence",
+          "automation",
+          "bot",
+          "command-line",
+          "data-science",
+          "dsh",
+          "dsh-plugin",
+          "golang",
+          "instagram",
+          "llms",
+          "nlp",
+          "osint",
+          "polymarket",
+          "python3",
+          "reddit",
+          "terminal",
+          "tiktok",
+          "twitter",
+          "youtube"
+        ],
+        "forks": 6894,
+        "stars_24h": 513
+      },
+      {
         "name": "jingyaogong/minimind",
-        "stars": 72350,
-        "growth": 15947,
+        "stars": 72670,
+        "growth": 16267,
         "description": "🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
         "language": "Python",
         "topics": [
           "artificial-intelligence",
           "large-language-model"
         ],
-        "forks": 9462,
-        "stars_24h": 660
-      },
-      {
-        "name": "mvanhorn/last30days-skill",
-        "stars": 76509,
-        "growth": 15870,
-        "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
-        "language": "Python",
-        "topics": [
-          "agent-skills",
-          "artificial-intelligence",
-          "automation",
-          "bot",
-          "command-line",
-          "data-science",
-          "dsh",
-          "dsh-plugin",
-          "golang",
-          "instagram",
-          "llms",
-          "nlp",
-          "osint",
-          "polymarket",
-          "python3",
-          "reddit",
-          "terminal",
-          "tiktok",
-          "twitter",
-          "youtube"
-        ],
-        "forks": 6808,
-        "stars_24h": 675
+        "forks": 9555,
+        "stars_24h": 395
       },
       {
         "name": "cursor/plugins",
-        "stars": 20073,
-        "growth": 14047,
+        "stars": 20241,
+        "growth": 14215,
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "topics": [],
-        "forks": 2248,
-        "stars_24h": 243
+        "forks": 2329,
+        "stars_24h": 215
       }
     ],
     "6month": [
       {
         "name": "mvanhorn/last30days-skill",
-        "stars": 76509,
-        "growth": 48763,
+        "stars": 77013,
+        "growth": 49267,
         "description": "AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
         "language": "Python",
         "topics": [
@@ -1391,21 +1391,51 @@
           "twitter",
           "youtube"
         ],
-        "forks": 6808,
-        "stars_24h": 675
+        "forks": 6894,
+        "stars_24h": 513
       },
       {
         "name": "cursor/plugins",
-        "stars": 20073,
-        "growth": 18584,
+        "stars": 20241,
+        "growth": 18752,
         "description": "Cursor plugin specification and official plugins",
         "language": "TypeScript",
         "topics": [],
-        "forks": 2248,
-        "stars_24h": 243
+        "forks": 2329,
+        "stars_24h": 215
       }
     ],
-    "9month": [],
+    "9month": [
+      {
+        "name": "toeverything/AFFiNE",
+        "stars": 80032,
+        "growth": 15294,
+        "description": "There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use. ",
+        "language": "TypeScript",
+        "topics": [
+          "app",
+          "crdt",
+          "editor",
+          "electron",
+          "knowledge-base",
+          "markdown",
+          "miro",
+          "notes",
+          "notion",
+          "notion-alternative",
+          "rust",
+          "rust-lang",
+          "rust-language",
+          "table",
+          "tableview",
+          "whiteboard",
+          "wiki",
+          "workspace"
+        ],
+        "forks": 5939,
+        "stars_24h": 498
+      }
+    ],
     "yearly": []
   },
   "meta": {
