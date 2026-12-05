@@ -1,0 +1,626 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-05T08:35:43.576170",
+  "brief": [
+    {
+      "conclusion": "mattpocock/skills 24h +694 stars — Skills for Real Engineers. Straight from my .agents director",
+      "why_hot": "新项目爆发，语言: Shell，总 stars: 339,858",
+      "evidence_urls": [
+        "https://github.com/mattpocock/skills"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "andrewyng/openworker 24h +297 stars — ",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 20,563",
+      "evidence_urls": [
+        "https://github.com/andrewyng/openworker"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "ethanplusai/sellbird 24h +291 stars — Sellbird (formerly Harvey): the open-source outreach platfor",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 8,402",
+      "evidence_urls": [
+        "https://github.com/ethanplusai/sellbird"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "[Galxe] like,c omment and  RT（0成本）",
+      "why_hot": "来自 Endorphina 的热门活动",
+      "evidence_urls": [
+        "https://galxe.com/Endorphina"
+      ],
+      "category": "web3"
+    },
+    {
+      "conclusion": "[Galxe] Hop in the DeLorean. Win $50 USDT with Asterium（0成本）",
+      "why_hot": "来自 Asterium 的热门活动",
+      "evidence_urls": [
+        "https://galxe.com/Asterium"
+      ],
+      "category": "web3"
+    }
+  ],
+  "top_tweets": [],
+  "github_trending": [
+    {
+      "name": "mattpocock/skills",
+      "owner": "mattpocock",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 339858,
+      "forks": 28772,
+      "stars_24h": 694,
+      "created_at": "2026-02-03T11:15:53+00:00",
+      "language": "Shell",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 1717,
+      "open_issues": 247
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "owner": "bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "stars": 91131,
+      "forks": 39568,
+      "stars_24h": 49,
+      "created_at": "2010-12-19T15:16:43+00:00",
+      "language": "C++",
+      "topics": [
+        "bitcoin",
+        "c-plus-plus",
+        "cryptocurrency",
+        "cryptography",
+        "p2p"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 4064,
+      "open_issues": 882
+    },
+    {
+      "name": "thesysdev/openui",
+      "owner": "thesysdev",
+      "description": "The Open Standard for Generative UI",
+      "stars": 17512,
+      "forks": 1236,
+      "stars_24h": 231,
+      "created_at": "2024-12-02T10:40:06+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 55,
+      "open_issues": 227
+    },
+    {
+      "name": "andrewyng/openworker",
+      "owner": "andrewyng",
+      "description": "",
+      "stars": 20563,
+      "forks": 2993,
+      "stars_24h": 297,
+      "created_at": "2026-07-20T01:52:32+00:00",
+      "language": "Python",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 139,
+      "open_issues": 461
+    },
+    {
+      "name": "Universidade-Livre/ciencia-da-computacao",
+      "owner": "Universidade-Livre",
+      "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+      "stars": 21365,
+      "forks": 1768,
+      "stars_24h": 59,
+      "created_at": "2021-06-27T19:16:24+00:00",
+      "language": "",
+      "topics": [
+        "awesome-list",
+        "brasil",
+        "ciencia-da-computacao",
+        "computer-science",
+        "curriculo",
+        "cursos",
+        "hacktoberfest"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 651,
+      "open_issues": 10
+    },
+    {
+      "name": "ravindu644/Droidspaces-OSS",
+      "owner": "ravindu644",
+      "description": "A lightweight, LXC-like container runtime for Android and Linux. Run full Linux distributions natively with zero performance penalty",
+      "stars": 3213,
+      "forks": 399,
+      "stars_24h": 135,
+      "created_at": "2026-02-18T13:42:14+00:00",
+      "language": "Kotlin",
+      "topics": [
+        "android",
+        "containerization",
+        "docker",
+        "droidspaces",
+        "kernelsu",
+        "lxc",
+        "namespaces",
+        "rooting"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 16,
+      "open_issues": 5
+    },
+    {
+      "name": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 7347,
+      "forks": 1485,
+      "stars_24h": 28,
+      "created_at": "2025-06-06T12:55:02+00:00",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 48,
+      "open_issues": 15
+    },
+    {
+      "name": "Infisical/infisical",
+      "owner": "Infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": 31524,
+      "forks": 2616,
+      "stars_24h": 66,
+      "created_at": "2022-08-05T13:50:00+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "acme",
+        "agents",
+        "ai-agents",
+        "certificate-management",
+        "devsecops",
+        "environment-variables",
+        "kubernetes",
+        "open-source",
+        "pam",
+        "pki",
+        "postgres",
+        "private-ca",
+        "privileged-access-management",
+        "secret-management",
+        "secret-manager",
+        "secrets",
+        "secrets-management",
+        "security",
+        "security-tools",
+        "vault"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 74,
+      "open_issues": 890
+    },
+    {
+      "name": "cursor/plugins",
+      "owner": "cursor",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": 21742,
+      "forks": 2670,
+      "stars_24h": 279,
+      "created_at": "2026-01-23T01:57:42+00:00",
+      "language": "TypeScript",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "IDE"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 95,
+      "open_issues": 755
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "description": "Chrome DevTools for coding agents",
+      "stars": 60720,
+      "forks": 4948,
+      "stars_24h": 158,
+      "created_at": "2025-09-11T10:39:55+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 254,
+      "open_issues": 77
+    },
+    {
+      "name": "TauricResearch/TradingAgents",
+      "owner": "TauricResearch",
+      "description": "TradingAgents: Towards Agentic Finance Research",
+      "stars": 125336,
+      "forks": 23968,
+      "stars_24h": 215,
+      "created_at": "2024-12-28T03:31:08+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "finance",
+        "llm",
+        "multiagent",
+        "trading"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 928,
+      "open_issues": 159
+    },
+    {
+      "name": "ethanplusai/sellbird",
+      "owner": "ethanplusai",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "stars": 8402,
+      "forks": 1766,
+      "stars_24h": 291,
+      "created_at": "2026-03-12T01:24:50+00:00",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "autonomous-agent",
+        "claude",
+        "claude-code",
+        "codex",
+        "cold-email",
+        "email-verification",
+        "grok",
+        "grok-bot",
+        "harvey",
+        "lead-generation",
+        "outreach",
+        "prospecting",
+        "python",
+        "sales-agent",
+        "sales-automation",
+        "sellbird"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "workflow"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 41,
+      "open_issues": 124
+    },
+    {
+      "name": "vllm-project/vllm",
+      "owner": "vllm-project",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "stars": 98236,
+      "forks": 25752,
+      "stars_24h": 81,
+      "created_at": "2023-02-09T11:23:20+00:00",
+      "language": "Python",
+      "topics": [
+        "amd",
+        "blackwell",
+        "cuda",
+        "deepseek",
+        "deepseek-v3",
+        "gpt",
+        "gpt-oss",
+        "inference",
+        "kimi",
+        "llama",
+        "llm",
+        "llm-serving",
+        "model-serving",
+        "moe",
+        "openai",
+        "pytorch",
+        "qwen",
+        "qwen3",
+        "tpu",
+        "transformer"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 617,
+      "open_issues": 11855
+    },
+    {
+      "name": "Shubhamsaboo/awesome-llm-apps",
+      "owner": "Shubhamsaboo",
+      "description": "100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.",
+      "stars": 146923,
+      "forks": 21687,
+      "stars_24h": 143,
+      "created_at": "2024-04-29T05:30:25+00:00",
+      "language": "Python",
+      "topics": [
+        "agents",
+        "llms",
+        "python",
+        "rag"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "RAG"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 1304,
+      "open_issues": 23
+    },
+    {
+      "name": "airbytehq/airbyte",
+      "owner": "airbytehq",
+      "description": "Open-source data movement for ELT pipelines and AI agents — from APIs, databases & files to warehouses, lakes, and AI applications. Both self-hosted and Cloud.",
+      "stars": 22479,
+      "forks": 5539,
+      "stars_24h": 5,
+      "created_at": "2020-07-27T23:55:54+00:00",
+      "language": "Python",
+      "topics": [
+        "bigquery",
+        "change-data-capture",
+        "data",
+        "data-analysis",
+        "data-collection",
+        "data-engineering",
+        "data-integration",
+        "data-pipeline",
+        "elt",
+        "etl",
+        "java",
+        "mssql",
+        "mysql",
+        "pipeline",
+        "postgresql",
+        "python",
+        "redshift",
+        "s3",
+        "self-hosted",
+        "snowflake"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "workflow"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 179,
+      "open_issues": 2830
+    }
+  ],
+  "github_new": [],
+  "clusters": [],
+  "quests": [
+    {
+      "platform": "Galxe",
+      "title": "like,c omment and  RT",
+      "task_type": "积分任务",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": 1794006000,
+      "url": "https://galxe.com/Endorphina",
+      "note": "来自 Endorphina 的热门活动"
+    },
+    {
+      "platform": "Galxe",
+      "title": "Hop in the DeLorean. Win $50 USDT with Asterium",
+      "task_type": "测试网",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": 1793473200,
+      "url": "https://galxe.com/Asterium",
+      "note": "来自 Asterium 的热门活动"
+    },
+    {
+      "platform": "Galxe",
+      "title": "Open M.EDGE TestFlight",
+      "task_type": "测试网",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": 1796428800,
+      "url": "https://galxe.com/M.EDGE",
+      "note": "来自 M.EDGE 的热门活动"
+    }
+  ],
+  "markets": [
+    {
+      "title": "Counter-Strike: Nemiga vs Legacy (BO3) - PGL Major Singapore Stage 3",
+      "summary": "This market refers to the Counter-Strike Round 4 match between Nemiga and Legacy in the PGL Major Singapore Stage 3, ini",
+      "volume": "$1,720,748",
+      "odds_change": null,
+      "url": "https://polymarket.com/event/cs2-nemi1-lgc-2026-12-05"
+    },
+    {
+      "title": "Counter-Strike: Nemiga vs Legacy - Map 2 Winner",
+      "summary": "This market refers to the Counter-Strike Round 4 match between Nemiga and Legacy in the PGL Major Singapore Stage 3, ini",
+      "volume": "$1,324,436",
+      "odds_change": null,
+      "url": "https://polymarket.com/event/cs2-nemi1-lgc-2026-12-05-game2"
+    }
+  ],
+  "leaderboards": {
+    "daily": [
+      {
+        "name": "cursor/plugins",
+        "stars": 21742,
+        "growth": 362,
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "topics": [],
+        "forks": 2670,
+        "stars_24h": 279
+      }
+    ],
+    "weekly": [
+      {
+        "name": "cursor/plugins",
+        "stars": 21742,
+        "growth": 1669,
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "topics": [],
+        "forks": 2670,
+        "stars_24h": 279
+      }
+    ],
+    "monthly": [
+      {
+        "name": "mattpocock/skills",
+        "stars": 339858,
+        "growth": 26095,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "forks": 28772,
+        "stars_24h": 694
+      }
+    ],
+    "3month": [
+      {
+        "name": "mattpocock/skills",
+        "stars": 339858,
+        "growth": 84837,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "forks": 28772,
+        "stars_24h": 694
+      },
+      {
+        "name": "TauricResearch/TradingAgents",
+        "stars": 125336,
+        "growth": 21195,
+        "description": "TradingAgents: Towards Agentic Finance Research",
+        "language": "TypeScript",
+        "topics": [
+          "agent",
+          "finance",
+          "llm",
+          "multiagent",
+          "trading"
+        ],
+        "forks": 23968,
+        "stars_24h": 215
+      }
+    ],
+    "6month": [],
+    "9month": [],
+    "yearly": []
+  },
+  "meta": {
+    "degraded": false,
+    "degraded_modules": [],
+    "message": ""
+  }
+}
