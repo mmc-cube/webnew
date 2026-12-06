@@ -1,0 +1,693 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-06T08:20:34.090356",
+  "brief": [
+    {
+      "conclusion": "VoltAgent/awesome-design-md 24h +1600 stars — A collection of DESIGN.md files analysis by popular brand de",
+      "why_hot": "新项目爆发，语言: ，总 stars: 135,203",
+      "evidence_urls": [
+        "https://github.com/VoltAgent/awesome-design-md"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "mattpocock/skills 24h +1125 stars — Skills for Real Engineers. Straight from my .agents director",
+      "why_hot": "新项目爆发，语言: Shell，总 stars: 340,757",
+      "evidence_urls": [
+        "https://github.com/mattpocock/skills"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "thesysdev/openui 24h +964 stars — The Open Standard for Generative UI",
+      "why_hot": "新项目爆发，语言: TypeScript，总 stars: 18,545",
+      "evidence_urls": [
+        "https://github.com/thesysdev/openui"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "[Galxe] like,c omment and  RT（0成本）",
+      "why_hot": "来自 Endorphina 的热门活动",
+      "evidence_urls": [
+        "https://galxe.com/Endorphina"
+      ],
+      "category": "web3"
+    },
+    {
+      "conclusion": "[Galxe] Hop in the DeLorean. Win $50 USDT with Asterium（0成本）",
+      "why_hot": "来自 Asterium 的热门活动",
+      "evidence_urls": [
+        "https://galxe.com/Asterium"
+      ],
+      "category": "web3"
+    }
+  ],
+  "top_tweets": [],
+  "github_trending": [
+    {
+      "name": "Infisical/infisical",
+      "owner": "Infisical",
+      "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+      "stars": 32171,
+      "forks": 2736,
+      "stars_24h": 499,
+      "created_at": "2022-08-05T13:50:00+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "acme",
+        "agents",
+        "ai-agents",
+        "certificate-management",
+        "devsecops",
+        "environment-variables",
+        "kubernetes",
+        "open-source",
+        "pam",
+        "pki",
+        "postgres",
+        "private-ca",
+        "privileged-access-management",
+        "secret-management",
+        "secret-manager",
+        "secrets",
+        "secrets-management",
+        "security",
+        "security-tools",
+        "vault"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 75,
+      "open_issues": 903
+    },
+    {
+      "name": "jundot/omlx",
+      "owner": "jundot",
+      "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+      "stars": 24568,
+      "forks": 2364,
+      "stars_24h": 81,
+      "created_at": "2026-02-13T14:13:27+00:00",
+      "language": "Python",
+      "topics": [
+        "apple-silicon",
+        "inference-server",
+        "llm",
+        "macos",
+        "mlx",
+        "openai-api"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 117,
+      "open_issues": 486
+    },
+    {
+      "name": "unslothai/unsloth",
+      "owner": "unslothai",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars": 81354,
+      "forks": 7684,
+      "stars_24h": 181,
+      "created_at": "2023-11-29T16:50:09+00:00",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 380,
+      "open_issues": 800
+    },
+    {
+      "name": "mattpocock/skills",
+      "owner": "mattpocock",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 340757,
+      "forks": 28912,
+      "stars_24h": 1125,
+      "created_at": "2026-02-03T11:15:53+00:00",
+      "language": "Shell",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 1717,
+      "open_issues": 246
+    },
+    {
+      "name": "bitcoin/bitcoin",
+      "owner": "bitcoin",
+      "description": "Bitcoin Core integration/staging tree",
+      "stars": 91378,
+      "forks": 39668,
+      "stars_24h": 307,
+      "created_at": "2010-12-19T15:16:43+00:00",
+      "language": "C++",
+      "topics": [
+        "bitcoin",
+        "c-plus-plus",
+        "cryptocurrency",
+        "cryptography",
+        "p2p"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 4069,
+      "open_issues": 882
+    },
+    {
+      "name": "Niko1221/Strata",
+      "owner": "Niko1221",
+      "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+      "stars": 52372,
+      "forks": 6063,
+      "stars_24h": 804,
+      "created_at": "2026-09-24T16:40:20+00:00",
+      "language": "C++",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 241,
+      "open_issues": 2254
+    },
+    {
+      "name": "ggml-org/llama.cpp",
+      "owner": "ggml-org",
+      "description": "LLM inference in C/C++",
+      "stars": 137761,
+      "forks": 26696,
+      "stars_24h": 173,
+      "created_at": "2023-03-10T18:58:00+00:00",
+      "language": "C++",
+      "topics": [
+        "ggml"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 901,
+      "open_issues": 2866
+    },
+    {
+      "name": "cursor/plugins",
+      "owner": "cursor",
+      "description": "Cursor plugin specification and official plugins",
+      "stars": 21982,
+      "forks": 2767,
+      "stars_24h": 274,
+      "created_at": "2026-01-23T01:57:42+00:00",
+      "language": "TypeScript",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "IDE"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 98,
+      "open_issues": 762
+    },
+    {
+      "name": "thesysdev/openui",
+      "owner": "thesysdev",
+      "description": "The Open Standard for Generative UI",
+      "stars": 18545,
+      "forks": 1353,
+      "stars_24h": 964,
+      "created_at": "2024-12-02T10:40:06+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 58,
+      "open_issues": 228
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "owner": "Alishahryar1",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "stars": 77540,
+      "forks": 12115,
+      "stars_24h": 397,
+      "created_at": "2026-01-28T19:02:30+00:00",
+      "language": "Python",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "IDE"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 507,
+      "open_issues": 462
+    },
+    {
+      "name": "figma/mcp-server-guide",
+      "owner": "figma",
+      "description": "A guide on how to use the Figma MCP server",
+      "stars": 2454,
+      "forks": 309,
+      "stars_24h": 14,
+      "created_at": "2025-08-05T09:28:24+00:00",
+      "language": "Python",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "IDE"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 33,
+      "open_issues": 18
+    },
+    {
+      "name": "ChromeDevTools/chrome-devtools-mcp",
+      "owner": "ChromeDevTools",
+      "description": "Chrome DevTools for coding agents",
+      "stars": 61107,
+      "forks": 5053,
+      "stars_24h": 345,
+      "created_at": "2025-09-11T10:39:55+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "browser",
+        "chrome",
+        "chrome-devtools",
+        "debugging",
+        "devtools",
+        "mcp",
+        "mcp-server",
+        "puppeteer"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 254,
+      "open_issues": 78
+    },
+    {
+      "name": "VoltAgent/awesome-design-md",
+      "owner": "VoltAgent",
+      "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+      "stars": 135203,
+      "forks": 14853,
+      "stars_24h": 1600,
+      "created_at": "2026-03-31T16:37:01+00:00",
+      "language": "",
+      "topics": [
+        "awesome-list",
+        "design-md",
+        "design-system",
+        "design-tokens",
+        "figma",
+        "landing-page",
+        "vibe-coding",
+        "vibe-design",
+        "vibecoding"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 489,
+      "open_issues": 303
+    },
+    {
+      "name": "ArnasDon/wacrm",
+      "owner": "ArnasDon",
+      "description": "Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.",
+      "stars": 3357,
+      "forks": 7376,
+      "stars_24h": 167,
+      "created_at": "2026-04-16T14:04:40+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "crm",
+        "crm-template",
+        "mcp-server",
+        "nextjs",
+        "no-code",
+        "open-source-crm",
+        "sales-pipeline",
+        "self-hosted",
+        "shared-inbox",
+        "supabase",
+        "team-inbox",
+        "typescript",
+        "whatsapp",
+        "whatsapp-business-api",
+        "whatsapp-cloud-api",
+        "whatsapp-crm"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "workflow"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 37,
+      "open_issues": 38
+    },
+    {
+      "name": "andrewyng/openworker",
+      "owner": "andrewyng",
+      "description": "",
+      "stars": 21009,
+      "forks": 3049,
+      "stars_24h": 423,
+      "created_at": "2026-07-20T01:52:32+00:00",
+      "language": "Python",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 140,
+      "open_issues": 462
+    }
+  ],
+  "github_new": [],
+  "clusters": [],
+  "quests": [
+    {
+      "platform": "Galxe",
+      "title": "like,c omment and  RT",
+      "task_type": "积分任务",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": 1794006000,
+      "url": "https://galxe.com/Endorphina",
+      "note": "来自 Endorphina 的热门活动"
+    },
+    {
+      "platform": "Galxe",
+      "title": "Hop in the DeLorean. Win $50 USDT with Asterium",
+      "task_type": "测试网",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": 1793473200,
+      "url": "https://galxe.com/Asterium",
+      "note": "来自 Asterium 的热门活动"
+    },
+    {
+      "platform": "Galxe",
+      "title": "Open M.EDGE TestFlight",
+      "task_type": "测试网",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": 1796428800,
+      "url": "https://galxe.com/M.EDGE",
+      "note": "来自 M.EDGE 的热门活动"
+    }
+  ],
+  "markets": [
+    {
+      "title": "Will Satoshi move any Bitcoin in 2026?",
+      "summary": "This market will resolve to “Yes” if any wallet labeled as belonging to Satoshi Nakamoto on Arkham’s Intel Explorer show",
+      "volume": "$10,682,835",
+      "odds_change": null,
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026"
+    },
+    {
+      "title": "Counter-Strike: NIP vs Legacy (BO3) - PGL Major Singapore Stage 3",
+      "summary": "This market refers to the Counter-Strike Round 5 match between NIP and Legacy in the PGL Major Singapore Stage 3, initia",
+      "volume": "$1,436,867",
+      "odds_change": null,
+      "url": "https://polymarket.com/event/cs2-nip-lgc-2026-12-06"
+    }
+  ],
+  "leaderboards": {
+    "daily": [
+      {
+        "name": "thesysdev/openui",
+        "stars": 18545,
+        "growth": 1033,
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "topics": [
+          "ag-ui",
+          "agent",
+          "agents",
+          "ai",
+          "generative-ui",
+          "javascript",
+          "langchain",
+          "llm",
+          "mastra",
+          "react"
+        ],
+        "forks": 1353,
+        "stars_24h": 964
+      },
+      {
+        "name": "mattpocock/skills",
+        "stars": 340757,
+        "growth": 899,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "forks": 28912,
+        "stars_24h": 1125
+      },
+      {
+        "name": "Infisical/infisical",
+        "stars": 32171,
+        "growth": 647,
+        "description": "Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+        "language": "TypeScript",
+        "topics": [
+          "acme",
+          "agents",
+          "ai-agents",
+          "certificate-management",
+          "devsecops",
+          "environment-variables",
+          "kubernetes",
+          "open-source",
+          "pam",
+          "pki",
+          "postgres",
+          "private-ca",
+          "privileged-access-management",
+          "secret-management",
+          "secret-manager",
+          "secrets",
+          "secrets-management",
+          "security",
+          "security-tools",
+          "vault"
+        ],
+        "forks": 2736,
+        "stars_24h": 499
+      },
+      {
+        "name": "andrewyng/openworker",
+        "stars": 21009,
+        "growth": 446,
+        "description": "",
+        "language": "Python",
+        "topics": [],
+        "forks": 3049,
+        "stars_24h": 423
+      },
+      {
+        "name": "ChromeDevTools/chrome-devtools-mcp",
+        "stars": 61107,
+        "growth": 387,
+        "description": "Chrome DevTools for coding agents",
+        "language": "TypeScript",
+        "topics": [
+          "browser",
+          "chrome",
+          "chrome-devtools",
+          "debugging",
+          "devtools",
+          "mcp",
+          "mcp-server",
+          "puppeteer"
+        ],
+        "forks": 5053,
+        "stars_24h": 345
+      },
+      {
+        "name": "bitcoin/bitcoin",
+        "stars": 91378,
+        "growth": 247,
+        "description": "Bitcoin Core integration/staging tree",
+        "language": "C++",
+        "topics": [
+          "bitcoin",
+          "c-plus-plus",
+          "cryptocurrency",
+          "cryptography",
+          "p2p"
+        ],
+        "forks": 39668,
+        "stars_24h": 307
+      },
+      {
+        "name": "cursor/plugins",
+        "stars": 21982,
+        "growth": 240,
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "topics": [],
+        "forks": 2767,
+        "stars_24h": 274
+      }
+    ],
+    "weekly": [
+      {
+        "name": "cursor/plugins",
+        "stars": 21982,
+        "growth": 1741,
+        "description": "Cursor plugin specification and official plugins",
+        "language": "TypeScript",
+        "topics": [],
+        "forks": 2767,
+        "stars_24h": 274
+      }
+    ],
+    "monthly": [
+      {
+        "name": "mattpocock/skills",
+        "stars": 340757,
+        "growth": 24992,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "forks": 28912,
+        "stars_24h": 1125
+      }
+    ],
+    "3month": [
+      {
+        "name": "mattpocock/skills",
+        "stars": 340757,
+        "growth": 85736,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "forks": 28912,
+        "stars_24h": 1125
+      },
+      {
+        "name": "Alishahryar1/free-claude-code",
+        "stars": 77540,
+        "growth": 23311,
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "language": "Python",
+        "topics": [],
+        "forks": 12115,
+        "stars_24h": 397
+      }
+    ],
+    "6month": [
+      {
+        "name": "ggml-org/llama.cpp",
+        "stars": 137761,
+        "growth": 22336,
+        "description": "LLM inference in C/C++",
+        "language": "C++",
+        "topics": [
+          "ggml"
+        ],
+        "forks": 26696,
+        "stars_24h": 173
+      }
+    ],
+    "9month": [],
+    "yearly": []
+  },
+  "meta": {
+    "degraded": false,
+    "degraded_modules": [],
+    "message": ""
+  }
+}
