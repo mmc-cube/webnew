@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-07",
-  "generated_at": "2026-12-08T11:26:20.313548",
+  "date": "2026-12-08",
+  "generated_at": "2026-12-09T12:07:27.138870",
   "brief": [
     {
-      "conclusion": "RinDig/icm-architect 24h +1704 stars — Agent skill: design any process, idea, or problem into an IC",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 9,551",
-      "evidence_urls": [
-        "https://github.com/RinDig/icm-architect"
-      ],
-      "category": "github"
-    },
-    {
-      "conclusion": "magnitudedev/magnitude 24h +1416 stars — Open source inference engine that spreads models across your",
-      "why_hot": "新项目爆发，语言: Rust，总 stars: 12,361",
+      "conclusion": "magnitudedev/magnitude 24h +1585 stars — Open source inference engine that spreads models across your",
+      "why_hot": "新项目爆发，语言: Rust，总 stars: 13,994",
       "evidence_urls": [
         "https://github.com/magnitudedev/magnitude"
       ],
       "category": "github"
     },
     {
-      "conclusion": "thesysdev/openui 24h +1182 stars — The Open Standard for Generative UI",
-      "why_hot": "新项目爆发，语言: TypeScript，总 stars: 21,145",
+      "conclusion": "hindsightai/hindsight 24h +1563 stars — Hindsight: Agent Memory That Learns",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 66,944",
       "evidence_urls": [
-        "https://github.com/thesysdev/openui"
+        "https://github.com/hindsightai/hindsight"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "BitterSecurity/Decepticon 24h +602 stars — Autonomous Hacking Agent for Red Team",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 9,496",
+      "evidence_urls": [
+        "https://github.com/BitterSecurity/Decepticon"
       ],
       "category": "github"
     },
@@ -49,9 +49,9 @@
       "name": "ChromeDevTools/chrome-devtools-mcp",
       "owner": "ChromeDevTools",
       "description": "Chrome DevTools for coding agents",
-      "stars": 61976,
-      "forks": 5241,
-      "stars_24h": 400,
+      "stars": 62584,
+      "forks": 5275,
+      "stars_24h": 577,
       "created_at": "2025-09-11T10:39:55+00:00",
       "language": "TypeScript",
       "topics": [
@@ -72,25 +72,19 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 253,
-      "open_issues": 79
+      "watchers": 255,
+      "open_issues": 78
     },
     {
-      "name": "helm/helm",
-      "owner": "helm",
-      "description": "The Kubernetes Package Manager",
-      "stars": 30644,
-      "forks": 7968,
-      "stars_24h": 17,
-      "created_at": "2015-10-06T01:07:32+00:00",
-      "language": "Go",
-      "topics": [
-        "chart",
-        "charts",
-        "cncf",
-        "helm",
-        "kubernetes"
-      ],
+      "name": "magnitudedev/magnitude",
+      "owner": "magnitudedev",
+      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+      "stars": 13994,
+      "forks": 1180,
+      "stars_24h": 1585,
+      "created_at": "2026-06-12T09:06:26+00:00",
+      "language": "Rust",
+      "topics": [],
       "readme_summary": "",
       "relevance_tags": [
         "tooling"
@@ -98,37 +92,115 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 523,
-      "open_issues": 537
+      "watchers": 60,
+      "open_issues": 87
     },
     {
-      "name": "RinDig/icm-architect",
-      "owner": "RinDig",
-      "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-      "stars": 9551,
-      "forks": 902,
-      "stars_24h": 1704,
-      "created_at": "2026-07-18T14:11:04+00:00",
+      "name": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 9496,
+      "forks": 1860,
+      "stars_24h": 602,
+      "created_at": "2025-06-06T12:55:02+00:00",
       "language": "Python",
-      "topics": [],
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
       "readme_summary": "",
       "relevance_tags": [
-        "coding agent",
-        "IDE"
+        "coding agent"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 126,
+      "watchers": 61,
       "open_issues": 25
+    },
+    {
+      "name": "unslothai/unsloth",
+      "owner": "unslothai",
+      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+      "stars": 82677,
+      "forks": 7957,
+      "stars_24h": 344,
+      "created_at": "2023-11-29T16:50:09+00:00",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "chatgpt",
+        "deepseek",
+        "fine-tuning",
+        "gemma",
+        "image-generation",
+        "llama",
+        "llm",
+        "llms",
+        "openai",
+        "python",
+        "qwen",
+        "reinforcement-learning",
+        "self-hosted",
+        "stable-diffusion",
+        "text-to-speech",
+        "tts",
+        "ui",
+        "unsloth"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 387,
+      "open_issues": 737
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "owner": "hindsightai",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": 66944,
+      "forks": 7886,
+      "stars_24h": 1563,
+      "created_at": "2025-10-30T11:49:48+00:00",
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 127,
+      "open_issues": 204
     },
     {
       "name": "ruvnet/ruflo",
       "owner": "ruvnet",
       "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
-      "stars": 83174,
-      "forks": 9819,
-      "stars_24h": 135,
+      "stars": 83624,
+      "forks": 9875,
+      "stars_24h": 470,
       "created_at": "2025-06-02T21:24:20+00:00",
       "language": "TypeScript",
       "topics": [
@@ -162,302 +234,182 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 482,
-      "open_issues": 596
+      "watchers": 485,
+      "open_issues": 603
     },
     {
-      "name": "prettier/prettier",
-      "owner": "prettier",
-      "description": "Prettier is an opinionated code formatter.",
-      "stars": 52530,
-      "forks": 5079,
-      "stars_24h": 17,
-      "created_at": "2016-11-29T17:13:37+00:00",
+      "name": "mksglu/context-mode",
+      "owner": "mksglu",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": 35213,
+      "forks": 2429,
+      "stars_24h": 117,
+      "created_at": "2026-02-23T05:56:28+00:00",
       "language": "JavaScript",
       "topics": [
-        "angular",
-        "ast",
-        "css",
-        "flow",
-        "formatter",
-        "graphql",
-        "html",
-        "javascript",
-        "json",
-        "jsx",
-        "less",
-        "markdown",
-        "prettier",
-        "printer",
-        "scss",
-        "typescript",
-        "vue",
-        "yaml"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 453,
-      "open_issues": 1515
-    },
-    {
-      "name": "fluxcd/flux2",
-      "owner": "fluxcd",
-      "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
-      "stars": 8596,
-      "forks": 842,
-      "stars_24h": 5,
-      "created_at": "2020-04-24T09:38:21+00:00",
-      "language": "Go",
-      "topics": [
-        "continuous-delivery",
-        "gitops",
-        "gitops-toolkit",
-        "helm",
-        "kubernetes",
-        "kustomize"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 90,
-      "open_issues": 253
-    },
-    {
-      "name": "rohitg00/ai-engineering-from-scratch",
-      "owner": "rohitg00",
-      "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-      "stars": 82126,
-      "forks": 14832,
-      "stars_24h": 219,
-      "created_at": "2026-03-18T18:38:02+00:00",
-      "language": "Python",
-      "topics": [
-        "agents",
-        "ai",
-        "ai-agents",
-        "ai-engineering",
-        "computer-vision",
-        "course",
-        "deep-learning",
-        "dsh",
-        "from-scratch",
-        "generative-ai",
-        "llm",
-        "machine-learning",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex",
+        "codex-cli",
+        "context-mode",
+        "copilot",
+        "cursor-plugin",
+        "kiro",
         "mcp",
-        "python",
-        "rea",
-        "reinforcement-learning",
-        "rust",
-        "transformers",
-        "tutorial",
-        "typescript"
+        "mcp-server",
+        "mcp-tools",
+        "openclaw",
+        "opencode",
+        "pi-agent",
+        "skills",
+        "zed-extension"
       ],
       "readme_summary": "",
       "relevance_tags": [
-        "coding agent"
+        "coding agent",
+        "IDE",
+        "tooling"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 483,
-      "open_issues": 73
+      "watchers": 115,
+      "open_issues": 10
     },
     {
-      "name": "thesysdev/openui",
-      "owner": "thesysdev",
-      "description": "The Open Standard for Generative UI",
-      "stars": 21145,
-      "forks": 1670,
-      "stars_24h": 1182,
-      "created_at": "2024-12-02T10:40:06+00:00",
+      "name": "PurpleDoubleD/locally-uncensored",
+      "owner": "PurpleDoubleD",
+      "description": "The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.",
+      "stars": 5748,
+      "forks": 904,
+      "stars_24h": 463,
+      "created_at": "2026-03-24T21:52:47+00:00",
       "language": "TypeScript",
       "topics": [
-        "ag-ui",
         "agent",
-        "agents",
-        "ai",
-        "generative-ui",
-        "javascript",
-        "langchain",
-        "llm",
-        "mastra",
-        "react"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 70,
-      "open_issues": 231
-    },
-    {
-      "name": "elastic/elasticsearch",
-      "owner": "elastic",
-      "description": "Free and Open Source, Distributed, RESTful Search Engine",
-      "stars": 78999,
-      "forks": 26138,
-      "stars_24h": 40,
-      "created_at": "2010-02-08T13:20:56+00:00",
-      "language": "Java",
-      "topics": [
-        "elasticsearch",
-        "java",
-        "search-engine"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 2640,
-      "open_issues": 6786
-    },
-    {
-      "name": "nodejs/node",
-      "owner": "nodejs",
-      "description": "Node.js JavaScript runtime ✨🐢🚀✨",
-      "stars": 123672,
-      "forks": 37967,
-      "stars_24h": 79,
-      "created_at": "2014-11-26T19:57:11+00:00",
-      "language": "JavaScript",
-      "topics": [
-        "javascript",
-        "js",
+        "ai-chat",
+        "ai-studio",
+        "all-in-one",
+        "coding-agent",
+        "desktop-app",
+        "flux",
+        "image-generation",
         "linux",
-        "macos",
-        "mit",
-        "node",
-        "nodejs",
-        "runtime",
+        "llm",
+        "local-ai",
+        "local-llm",
+        "open-source",
+        "privacy",
+        "self-hosted",
+        "stable-diffusion",
+        "uncensored",
+        "uncensored-ai",
+        "video-generation",
         "windows"
       ],
       "readme_summary": "",
       "relevance_tags": [
-        "tooling"
+        "coding agent",
+        "IDE"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 3056,
-      "open_issues": 1313
+      "watchers": 65,
+      "open_issues": 40
     },
     {
-      "name": "magnitudedev/magnitude",
-      "owner": "magnitudedev",
-      "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-      "stars": 12361,
-      "forks": 1032,
-      "stars_24h": 1416,
-      "created_at": "2026-06-12T09:06:26+00:00",
-      "language": "Rust",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 56,
-      "open_issues": 76
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "owner": "BitterSecurity",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "stars": 8884,
-      "forks": 1788,
-      "stars_24h": 713,
-      "created_at": "2025-06-06T12:55:02+00:00",
+      "name": "langbot-app/LangBot",
+      "owner": "langbot-app",
+      "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, deerflow",
+      "stars": 20272,
+      "forks": 1923,
+      "stars_24h": 282,
+      "created_at": "2022-12-07T08:48:02+00:00",
       "language": "Python",
       "topics": [
         "agent",
-        "ai",
-        "ai-penetration-testing",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 56,
-      "open_issues": 24
-    },
-    {
-      "name": "unslothai/unsloth",
-      "owner": "unslothai",
-      "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-      "stars": 82343,
-      "forks": 7921,
-      "stars_24h": 464,
-      "created_at": "2023-11-29T16:50:09+00:00",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
-        "chatgpt",
+        "coze",
         "deepseek",
-        "fine-tuning",
-        "gemma",
-        "image-generation",
-        "llama",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark",
+        "line",
         "llm",
-        "llms",
+        "n8n",
+        "ollama",
         "openai",
-        "python",
-        "qwen",
-        "reinforcement-learning",
-        "self-hosted",
-        "stable-diffusion",
-        "text-to-speech",
-        "tts",
-        "ui",
-        "unsloth"
+        "plugins",
+        "qq",
+        "rag",
+        "telegram",
+        "wechat"
       ],
       "readme_summary": "",
       "relevance_tags": [
-        "coding agent"
+        "coding agent",
+        "RAG"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 383,
-      "open_issues": 767
+      "watchers": 217,
+      "open_issues": 70
+    },
+    {
+      "name": "ethanplusai/sellbird",
+      "owner": "ethanplusai",
+      "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+      "stars": 9355,
+      "forks": 1966,
+      "stars_24h": 241,
+      "created_at": "2026-03-12T01:24:50+00:00",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "autonomous-agent",
+        "claude",
+        "claude-code",
+        "codex",
+        "cold-email",
+        "email-verification",
+        "grok",
+        "grok-bot",
+        "harvey",
+        "lead-generation",
+        "outreach",
+        "prospecting",
+        "python",
+        "sales-agent",
+        "sales-automation",
+        "sellbird"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "workflow"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 53,
+      "open_issues": 144
     },
     {
       "name": "rancher/rancher",
       "owner": "rancher",
       "description": "Complete container management platform",
-      "stars": 26131,
-      "forks": 3254,
-      "stars_24h": 2,
+      "stars": 26298,
+      "forks": 3280,
+      "stars_24h": 168,
       "created_at": "2014-11-07T20:49:31+00:00",
       "language": "Go",
       "topics": [
@@ -475,31 +427,46 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 624,
-      "open_issues": 3418
+      "watchers": 628,
+      "open_issues": 3425
     },
     {
-      "name": "goharbor/harbor",
-      "owner": "goharbor",
-      "description": "Harbor is a CNCF graduated open-source container registry to manage container images and other OCI artifacts securely with policies, role-based access control, vulnerability scans and signing.",
-      "stars": 29883,
-      "forks": 5468,
-      "stars_24h": 22,
-      "created_at": "2016-01-28T21:10:28+00:00",
-      "language": "Go",
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "owner": "XiaomingX",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "stars": 9314,
+      "forks": 864,
+      "stars_24h": 217,
+      "created_at": "2024-11-12T09:39:58+00:00",
+      "language": "CSS",
       "topics": [
-        "cloud-native",
-        "cncf",
-        "cncf-project",
-        "container",
-        "container-management",
-        "container-registry",
-        "containers",
-        "docker",
-        "hacktoberfest",
-        "helm",
-        "kubernetes",
-        "registry"
+        "awesome",
+        "jobleap"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "IDE",
+        "RAG"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 37,
+      "open_issues": 17
+    },
+    {
+      "name": "elastic/elasticsearch",
+      "owner": "elastic",
+      "description": "Free and Open Source, Distributed, RESTful Search Engine",
+      "stars": 79197,
+      "forks": 26182,
+      "stars_24h": 196,
+      "created_at": "2010-02-08T13:20:56+00:00",
+      "language": "Java",
+      "topics": [
+        "elasticsearch",
+        "java",
+        "search-engine"
       ],
       "readme_summary": "",
       "relevance_tags": [
@@ -508,8 +475,71 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 544,
-      "open_issues": 1111
+      "watchers": 2644,
+      "open_issues": 6834
+    },
+    {
+      "name": "volcengine/OpenViking",
+      "owner": "volcengine",
+      "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+      "stars": 43417,
+      "forks": 3662,
+      "stars_24h": 50,
+      "created_at": "2026-01-05T07:11:17+00:00",
+      "language": "Python",
+      "topics": [
+        "agent-context",
+        "agent-memory",
+        "agent-plugins",
+        "agentic-rag",
+        "context-database",
+        "dsh-plugin",
+        "knowledge-base",
+        "memory",
+        "memory-management",
+        "self-evolving",
+        "vector-database"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "RAG"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 114,
+      "open_issues": 1836
+    },
+    {
+      "name": "cactus-compute/cactus",
+      "owner": "cactus-compute",
+      "description": "Sub-50mb agentic, voice and vision intelligence for consumer devices.",
+      "stars": 15308,
+      "forks": 1114,
+      "stars_24h": 66,
+      "created_at": "2026-02-24T04:50:47+00:00",
+      "language": "Python",
+      "topics": [
+        "cactus",
+        "edge-ai",
+        "foundation-model",
+        "function-calling",
+        "llm",
+        "on-device-ai",
+        "tinyml",
+        "tool-calling"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 86,
+      "open_issues": 18
     }
   ],
   "github_new": [],
@@ -548,57 +578,36 @@
   ],
   "markets": [
     {
-      "title": "Will Satoshi move any Bitcoin in 2026?",
-      "summary": "This market will resolve to “Yes” if any wallet labeled as belonging to Satoshi Nakamoto on Arkham’s Intel Explorer show",
-      "volume": "$463,853",
+      "title": "Dota 2: 1win vs Xtreme Gaming - Game 1 Winner",
+      "summary": "This market refers to the Dota 2 Upper Bracket Quarterfinal 2 match between 1win and Xtreme Gaming in the DreamLeague Pl",
+      "volume": "$700,525",
       "odds_change": null,
-      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026"
+      "url": "https://polymarket.com/event/dota2-1win-xtreme-2026-12-09-game1"
     },
     {
-      "title": "US announces end of Iranian blockade by December 31, 2026?",
-      "summary": "On July 13, 2026, Trump announced the United States would reinstate its naval blockade of Iran, targeting Iranian ships ",
-      "volume": "$405,261",
+      "title": "Will Shawn Fain win the 2028 Democratic presidential nomination?",
+      "summary": "This market will resolve to “Yes” if the named individual wins and accepts the 2028 nomination of the Democratic Party f",
+      "volume": "$545,646",
       "odds_change": null,
-      "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-by-december-31-2026-20260727171803489-375-949-645-919-269-157-255-857"
+      "url": "https://polymarket.com/event/will-shawn-fain-win-the-2028-democratic-presidential-nomination"
     }
   ],
   "leaderboards": {
     "daily": [
       {
-        "name": "RinDig/icm-architect",
-        "stars": 9551,
-        "growth": 1802,
-        "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
-        "language": "Python",
+        "name": "magnitudedev/magnitude",
+        "stars": 13994,
+        "growth": 1633,
+        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+        "language": "Rust",
         "topics": [],
-        "forks": 902,
-        "stars_24h": 1704
-      },
-      {
-        "name": "thesysdev/openui",
-        "stars": 21145,
-        "growth": 1310,
-        "description": "The Open Standard for Generative UI",
-        "language": "TypeScript",
-        "topics": [
-          "ag-ui",
-          "agent",
-          "agents",
-          "ai",
-          "generative-ui",
-          "javascript",
-          "langchain",
-          "llm",
-          "mastra",
-          "react"
-        ],
-        "forks": 1670,
-        "stars_24h": 1182
+        "forks": 1180,
+        "stars_24h": 1585
       },
       {
         "name": "BitterSecurity/Decepticon",
-        "stars": 8884,
-        "growth": 773,
+        "stars": 9496,
+        "growth": 612,
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "topics": [
@@ -615,44 +624,13 @@
           "pentest",
           "pentesting"
         ],
-        "forks": 1788,
-        "stars_24h": 713
-      },
-      {
-        "name": "unslothai/unsloth",
-        "stars": 82343,
-        "growth": 500,
-        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
-        "language": "Python",
-        "topics": [
-          "agent",
-          "ai",
-          "chatgpt",
-          "deepseek",
-          "fine-tuning",
-          "gemma",
-          "image-generation",
-          "llama",
-          "llm",
-          "llms",
-          "openai",
-          "python",
-          "qwen",
-          "reinforcement-learning",
-          "self-hosted",
-          "stable-diffusion",
-          "text-to-speech",
-          "tts",
-          "ui",
-          "unsloth"
-        ],
-        "forks": 7921,
-        "stars_24h": 464
+        "forks": 1860,
+        "stars_24h": 602
       },
       {
         "name": "ChromeDevTools/chrome-devtools-mcp",
-        "stars": 61976,
-        "growth": 443,
+        "stars": 62584,
+        "growth": 608,
         "description": "Chrome DevTools for coding agents",
         "language": "TypeScript",
         "topics": [
@@ -665,80 +643,13 @@
           "mcp-server",
           "puppeteer"
         ],
-        "forks": 5241,
-        "stars_24h": 400
-      }
-    ],
-    "weekly": [],
-    "monthly": [
-      {
-        "name": "rohitg00/ai-engineering-from-scratch",
-        "stars": 82126,
-        "growth": 3937,
-        "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-        "language": "Python",
-        "topics": [
-          "agents",
-          "ai",
-          "ai-agents",
-          "ai-engineering",
-          "computer-vision",
-          "course",
-          "deep-learning",
-          "dsh",
-          "from-scratch",
-          "generative-ai",
-          "llm",
-          "machine-learning",
-          "mcp",
-          "python",
-          "rea",
-          "reinforcement-learning",
-          "rust",
-          "transformers",
-          "tutorial",
-          "typescript"
-        ],
-        "forks": 14832,
-        "stars_24h": 219
-      }
-    ],
-    "3month": [
-      {
-        "name": "rohitg00/ai-engineering-from-scratch",
-        "stars": 82126,
-        "growth": 28291,
-        "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
-        "language": "Python",
-        "topics": [
-          "agents",
-          "ai",
-          "ai-agents",
-          "ai-engineering",
-          "computer-vision",
-          "course",
-          "deep-learning",
-          "dsh",
-          "from-scratch",
-          "generative-ai",
-          "llm",
-          "machine-learning",
-          "mcp",
-          "python",
-          "rea",
-          "reinforcement-learning",
-          "rust",
-          "transformers",
-          "tutorial",
-          "typescript"
-        ],
-        "forks": 14832,
-        "stars_24h": 219
+        "forks": 5275,
+        "stars_24h": 577
       },
       {
         "name": "ruvnet/ruflo",
-        "stars": 83174,
-        "growth": 11701,
+        "stars": 83624,
+        "growth": 450,
         "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
         "language": "TypeScript",
         "topics": [
@@ -763,22 +674,234 @@
           "typescript",
           "vector-search"
         ],
-        "forks": 9819,
-        "stars_24h": 135
+        "forks": 9875,
+        "stars_24h": 470
       },
       {
-        "name": "magnitudedev/magnitude",
-        "stars": 12361,
-        "growth": 8581,
-        "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
-        "language": "Rust",
-        "topics": [],
-        "forks": 1032,
-        "stars_24h": 1416
+        "name": "unslothai/unsloth",
+        "stars": 82677,
+        "growth": 334,
+        "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "chatgpt",
+          "deepseek",
+          "fine-tuning",
+          "gemma",
+          "image-generation",
+          "llama",
+          "llm",
+          "llms",
+          "openai",
+          "python",
+          "qwen",
+          "reinforcement-learning",
+          "self-hosted",
+          "stable-diffusion",
+          "text-to-speech",
+          "tts",
+          "ui",
+          "unsloth"
+        ],
+        "forks": 7957,
+        "stars_24h": 344
+      },
+      {
+        "name": "elastic/elasticsearch",
+        "stars": 79197,
+        "growth": 198,
+        "description": "Free and Open Source, Distributed, RESTful Search Engine",
+        "language": "Java",
+        "topics": [
+          "elasticsearch",
+          "java",
+          "search-engine"
+        ],
+        "forks": 26182,
+        "stars_24h": 196
+      },
+      {
+        "name": "rancher/rancher",
+        "stars": 26298,
+        "growth": 167,
+        "description": "Complete container management platform",
+        "language": "Go",
+        "topics": [
+          "cattle",
+          "containers",
+          "docker",
+          "kubernetes",
+          "orchestration",
+          "rancher"
+        ],
+        "forks": 3280,
+        "stars_24h": 168
+      }
+    ],
+    "weekly": [
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 9496,
+        "growth": 2149,
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ],
+        "forks": 1860,
+        "stars_24h": 602
+      },
+      {
+        "name": "ChromeDevTools/chrome-devtools-mcp",
+        "stars": 62584,
+        "growth": 1864,
+        "description": "Chrome DevTools for coding agents",
+        "language": "TypeScript",
+        "topics": [
+          "browser",
+          "chrome",
+          "chrome-devtools",
+          "debugging",
+          "devtools",
+          "mcp",
+          "mcp-server",
+          "puppeteer"
+        ],
+        "forks": 5275,
+        "stars_24h": 577
+      },
+      {
+        "name": "ethanplusai/sellbird",
+        "stars": 9355,
+        "growth": 953,
+        "description": "Sellbird (formerly Harvey): the open-source outreach platform that runs on your Claude or ChatGPT plan. Finds companies and decision makers, verifies emails, writes personal cold email, sends it and handles the replies.",
+        "language": "Python",
+        "topics": [
+          "ai-agent",
+          "autonomous-agent",
+          "claude",
+          "claude-code",
+          "codex",
+          "cold-email",
+          "email-verification",
+          "grok",
+          "grok-bot",
+          "harvey",
+          "lead-generation",
+          "outreach",
+          "prospecting",
+          "python",
+          "sales-agent",
+          "sales-automation",
+          "sellbird"
+        ],
+        "forks": 1966,
+        "stars_24h": 241
+      }
+    ],
+    "monthly": [],
+    "3month": [
+      {
+        "name": "mksglu/context-mode",
+        "stars": 35213,
+        "growth": 13734,
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "topics": [
+          "antigravity",
+          "claude",
+          "claude-code",
+          "claude-code-hooks",
+          "claude-code-plugins",
+          "claude-code-skill",
+          "codex",
+          "codex-cli",
+          "context-mode",
+          "copilot",
+          "cursor-plugin",
+          "kiro",
+          "mcp",
+          "mcp-server",
+          "mcp-tools",
+          "openclaw",
+          "opencode",
+          "pi-agent",
+          "skills",
+          "zed-extension"
+        ],
+        "forks": 2429,
+        "stars_24h": 117
+      },
+      {
+        "name": "ruvnet/ruflo",
+        "stars": 83624,
+        "growth": 12151,
+        "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+        "language": "TypeScript",
+        "topics": [
+          "agent-memory",
+          "agent-orchestration",
+          "agentic-ai",
+          "agentic-workflow",
+          "ai-agents",
+          "autonomous-agents",
+          "claude",
+          "claude-code",
+          "codex",
+          "hnsw",
+          "mcp",
+          "mcp-server",
+          "multi-agent",
+          "multi-agent-systems",
+          "plugins",
+          "rvf",
+          "swarm",
+          "swarm-intelligence",
+          "typescript",
+          "vector-search"
+        ],
+        "forks": 9875,
+        "stars_24h": 470
       }
     ],
     "6month": [],
-    "9month": [],
+    "9month": [
+      {
+        "name": "volcengine/OpenViking",
+        "stars": 43417,
+        "growth": 32623,
+        "description": "Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.",
+        "language": "Python",
+        "topics": [
+          "agent-context",
+          "agent-memory",
+          "agent-plugins",
+          "agentic-rag",
+          "context-database",
+          "dsh-plugin",
+          "knowledge-base",
+          "memory",
+          "memory-management",
+          "self-evolving",
+          "vector-database"
+        ],
+        "forks": 3662,
+        "stars_24h": 50
+      }
+    ],
     "yearly": []
   },
   "meta": {
