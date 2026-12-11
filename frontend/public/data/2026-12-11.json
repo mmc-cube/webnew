@@ -1,0 +1,719 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-11T15:55:03.116769",
+  "brief": [
+    {
+      "conclusion": "langbot-app/LangBot 24h +1555 stars — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、A",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 22,781",
+      "evidence_urls": [
+        "https://github.com/langbot-app/LangBot"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "XiaomingX/ai-money-maker-handbook 24h +1312 stars — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Mak",
+      "why_hot": "新项目爆发，语言: CSS，总 stars: 11,945",
+      "evidence_urls": [
+        "https://github.com/XiaomingX/ai-money-maker-handbook"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "hindsightai/hindsight 24h +1288 stars — Hindsight: Agent Memory That Learns",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 70,499",
+      "evidence_urls": [
+        "https://github.com/hindsightai/hindsight"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "[Galxe] Lendary Early Bird Quest: Join the LRY Waitlist & Win USD 750（0成本）",
+      "why_hot": "来自 Lendary 的热门活动",
+      "evidence_urls": [
+        "https://galxe.com/XsyfqLi8K9bLmTSWRbbnkK"
+      ],
+      "category": "web3"
+    },
+    {
+      "conclusion": "[Galxe] Breath20: 3,000 whitelist spots（0成本）",
+      "why_hot": "来自 BreathFi20 的热门活动",
+      "evidence_urls": [
+        "https://galxe.com/hnWEbSJL7KoqxDzPyGr3Bs"
+      ],
+      "category": "web3"
+    }
+  ],
+  "top_tweets": [],
+  "github_trending": [
+    {
+      "name": "mksglu/context-mode",
+      "owner": "mksglu",
+      "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+      "stars": 36348,
+      "forks": 2470,
+      "stars_24h": 469,
+      "created_at": "2026-02-23T05:56:28+00:00",
+      "language": "JavaScript",
+      "topics": [
+        "antigravity",
+        "claude",
+        "claude-code",
+        "claude-code-hooks",
+        "claude-code-plugins",
+        "claude-code-skill",
+        "codex",
+        "codex-cli",
+        "context-mode",
+        "copilot",
+        "cursor-plugin",
+        "kiro",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "openclaw",
+        "opencode",
+        "pi-agent",
+        "skills",
+        "zed-extension"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "IDE",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 119,
+      "open_issues": 15
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "owner": "cloudflare",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars": 84718,
+      "forks": 5830,
+      "stars_24h": 453,
+      "created_at": "2026-06-18T14:08:44+00:00",
+      "language": "JavaScript",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 293,
+      "open_issues": 160
+    },
+    {
+      "name": "langbot-app/LangBot",
+      "owner": "langbot-app",
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "stars": 22781,
+      "forks": 2179,
+      "stars_24h": 1555,
+      "created_at": "2022-12-07T08:48:02+00:00",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "coze",
+        "deepseek",
+        "dify",
+        "dingtalk",
+        "discord",
+        "feishu",
+        "kook",
+        "langbot",
+        "lark",
+        "line",
+        "llm",
+        "n8n",
+        "ollama",
+        "openai",
+        "plugins",
+        "qq",
+        "rag",
+        "telegram",
+        "wechat"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "workflow",
+        "RAG"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 247,
+      "open_issues": 75
+    },
+    {
+      "name": "koala73/worldmonitor",
+      "owner": "koala73",
+      "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+      "stars": 92755,
+      "forks": 14551,
+      "stars_24h": 673,
+      "created_at": "2026-01-08T17:26:06+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "agent",
+        "ai",
+        "dashboard",
+        "gemini-cli-extension",
+        "geopolitics",
+        "mcp",
+        "mcp-server",
+        "monitoring",
+        "news",
+        "opensource",
+        "osint",
+        "palantir",
+        "situation"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 522,
+      "open_issues": 357
+    },
+    {
+      "name": "KKKKhazix/khazix-skills",
+      "owner": "KKKKhazix",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "stars": 23379,
+      "forks": 2459,
+      "stars_24h": 175,
+      "created_at": "2026-04-06T07:37:02+00:00",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "llm",
+        "skills",
+        "vibe-coding"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "RAG",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 117,
+      "open_issues": 9
+    },
+    {
+      "name": "hindsightai/hindsight",
+      "owner": "hindsightai",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": 70499,
+      "forks": 8638,
+      "stars_24h": 1288,
+      "created_at": "2025-10-30T11:49:48+00:00",
+      "language": "Python",
+      "topics": [
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 133,
+      "open_issues": 207
+    },
+    {
+      "name": "forcedotcom/sf-skills",
+      "owner": "forcedotcom",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "stars": 1456,
+      "forks": 513,
+      "stars_24h": 213,
+      "created_at": "2025-11-07T17:10:54+00:00",
+      "language": "Python",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 37,
+      "open_issues": 104
+    },
+    {
+      "name": "MiniMax-AI/minimax-code",
+      "owner": "MiniMax-AI",
+      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+      "stars": 3253,
+      "forks": 466,
+      "stars_24h": 413,
+      "created_at": "2026-06-01T12:39:40+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "coding-agents",
+        "harness",
+        "minimax"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 15,
+      "open_issues": 225
+    },
+    {
+      "name": "MervinPraison/PraisonAI",
+      "owner": "MervinPraison",
+      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+      "stars": 9979,
+      "forks": 1725,
+      "stars_24h": 24,
+      "created_at": "2024-03-19T16:45:25+00:00",
+      "language": "Python",
+      "topics": [
+        "agents",
+        "ai",
+        "ai-agent-framework",
+        "ai-agent-sdk",
+        "ai-agents",
+        "ai-agents-sdk",
+        "aiagents",
+        "air-gapped",
+        "framework",
+        "llm",
+        "multi-agent",
+        "multi-agent-system",
+        "multi-agents",
+        "on-premise",
+        "openclaw",
+        "private-ai",
+        "python",
+        "regulated-industries",
+        "self-hosted"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 75,
+      "open_issues": 179
+    },
+    {
+      "name": "DietrichGebert/ponytail",
+      "owner": "DietrichGebert",
+      "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+      "stars": 209043,
+      "forks": 12174,
+      "stars_24h": 645,
+      "created_at": "2026-06-12T00:52:37+00:00",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "claude-code-plugin",
+        "cursor-rules",
+        "developer-tools",
+        "llm",
+        "prompt-engineering",
+        "yagni"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "IDE",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 487,
+      "open_issues": 339
+    },
+    {
+      "name": "weave-os/router",
+      "owner": "weave-os",
+      "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+      "stars": 5906,
+      "forks": 301,
+      "stars_24h": 65,
+      "created_at": "2026-04-27T17:56:27+00:00",
+      "language": "Go",
+      "topics": [
+        "agentic-coding",
+        "ai-gateway",
+        "anthropic",
+        "claude-code",
+        "codex",
+        "model-router",
+        "openai-compatible"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 4,
+      "open_issues": 532
+    },
+    {
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "owner": "PathOfBuildingCommunity",
+      "description": "",
+      "stars": 2056,
+      "forks": 587,
+      "stars_24h": 12,
+      "created_at": "2024-12-02T13:05:35+00:00",
+      "language": "Lua",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 29,
+      "open_issues": 244
+    },
+    {
+      "name": "XiaomingX/ai-money-maker-handbook",
+      "owner": "XiaomingX",
+      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+      "stars": 11945,
+      "forks": 1102,
+      "stars_24h": 1312,
+      "created_at": "2024-11-12T09:39:58+00:00",
+      "language": "CSS",
+      "topics": [
+        "awesome",
+        "jobleap"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "IDE",
+        "RAG"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 51,
+      "open_issues": 19
+    },
+    {
+      "name": "zed-industries/gpui",
+      "owner": "zed-industries",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "stars": 5201,
+      "forks": 223,
+      "stars_24h": 1078,
+      "created_at": "2022-06-20T19:43:39+00:00",
+      "language": "Rust",
+      "topics": [
+        "cross-platform",
+        "desktop",
+        "framework",
+        "gpu",
+        "gpu-acceleration",
+        "gpui",
+        "gui",
+        "mobile",
+        "rust",
+        "web"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 32,
+      "open_issues": 262
+    },
+    {
+      "name": "xtool-org/xtool",
+      "owner": "xtool-org",
+      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
+      "stars": 17279,
+      "forks": 1153,
+      "stars_24h": 531,
+      "created_at": "2024-11-17T08:18:44+00:00",
+      "language": "Swift",
+      "topics": [
+        "ios",
+        "linux",
+        "swift",
+        "swift-package-manager",
+        "windows",
+        "xcode"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 56,
+      "open_issues": 142
+    }
+  ],
+  "github_new": [],
+  "clusters": [],
+  "quests": [
+    {
+      "platform": "Galxe",
+      "title": "Lendary Early Bird Quest: Join the LRY Waitlist & Win USD 750",
+      "task_type": "测试网",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": 1795107540,
+      "url": "https://galxe.com/XsyfqLi8K9bLmTSWRbbnkK",
+      "note": "来自 Lendary 的热门活动"
+    },
+    {
+      "platform": "Galxe",
+      "title": "Breath20: 3,000 whitelist spots",
+      "task_type": "积分任务",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": null,
+      "url": "https://galxe.com/hnWEbSJL7KoqxDzPyGr3Bs",
+      "note": "来自 BreathFi20 的热门活动"
+    },
+    {
+      "platform": "Galxe",
+      "title": "Breath20: 3,000 whitelist spots",
+      "task_type": "积分任务",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": null,
+      "url": "https://galxe.com/hnWEbSJL7KoqxDzPyGr3Bs",
+      "note": "来自 BreathFi20 的热门活动"
+    }
+  ],
+  "markets": [
+    {
+      "title": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
+      "summary": "This market refers to the Counter-Strike Quarterfinal 1 match between FURIA and Spirit in the PGL Major Singapore Playof",
+      "volume": "$7,461,406",
+      "odds_change": null,
+      "url": "https://polymarket.com/event/cs2-furia-ts7-2026-12-11"
+    },
+    {
+      "title": "Counter-Strike: FURIA vs Spirit - Map 2 Winner",
+      "summary": "This market refers to the Counter-Strike Quarterfinal 1 match between FURIA and Spirit in the PGL Major Singapore Playof",
+      "volume": "$2,854,001",
+      "odds_change": null,
+      "url": "https://polymarket.com/event/cs2-furia-ts7-2026-12-11-game2"
+    }
+  ],
+  "leaderboards": {
+    "daily": [
+      {
+        "name": "langbot-app/LangBot",
+        "stars": 22781,
+        "growth": 1482,
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "coze",
+          "deepseek",
+          "dify",
+          "dingtalk",
+          "discord",
+          "feishu",
+          "kook",
+          "langbot",
+          "lark",
+          "line",
+          "llm",
+          "n8n",
+          "ollama",
+          "openai",
+          "plugins",
+          "qq",
+          "rag",
+          "telegram",
+          "wechat"
+        ],
+        "forks": 2179,
+        "stars_24h": 1555
+      },
+      {
+        "name": "XiaomingX/ai-money-maker-handbook",
+        "stars": 11945,
+        "growth": 1287,
+        "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+        "language": "CSS",
+        "topics": [
+          "awesome",
+          "jobleap"
+        ],
+        "forks": 1102,
+        "stars_24h": 1312
+      },
+      {
+        "name": "hindsightai/hindsight",
+        "stars": 70499,
+        "growth": 1247,
+        "description": "Hindsight: Agent Memory That Learns",
+        "language": "Python",
+        "topics": [
+          "agentic-ai",
+          "agents",
+          "ai-memory",
+          "memory"
+        ],
+        "forks": 8638,
+        "stars_24h": 1288
+      },
+      {
+        "name": "zed-industries/gpui",
+        "stars": 5201,
+        "growth": 1019,
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "language": "Rust",
+        "topics": [
+          "cross-platform",
+          "desktop",
+          "framework",
+          "gpu",
+          "gpu-acceleration",
+          "gpui",
+          "gui",
+          "mobile",
+          "rust",
+          "web"
+        ],
+        "forks": 223,
+        "stars_24h": 1078
+      },
+      {
+        "name": "koala73/worldmonitor",
+        "stars": 92755,
+        "growth": 679,
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+        "language": "TypeScript",
+        "topics": [
+          "agent",
+          "ai",
+          "dashboard",
+          "gemini-cli-extension",
+          "geopolitics",
+          "mcp",
+          "mcp-server",
+          "monitoring",
+          "news",
+          "opensource",
+          "osint",
+          "palantir",
+          "situation"
+        ],
+        "forks": 14551,
+        "stars_24h": 673
+      },
+      {
+        "name": "mksglu/context-mode",
+        "stars": 36348,
+        "growth": 632,
+        "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
+        "language": "JavaScript",
+        "topics": [
+          "antigravity",
+          "claude",
+          "claude-code",
+          "claude-code-hooks",
+          "claude-code-plugins",
+          "claude-code-skill",
+          "codex",
+          "codex-cli",
+          "context-mode",
+          "copilot",
+          "cursor-plugin",
+          "kiro",
+          "mcp",
+          "mcp-server",
+          "mcp-tools",
+          "openclaw",
+          "opencode",
+          "pi-agent",
+          "skills",
+          "zed-extension"
+        ],
+        "forks": 2470,
+        "stars_24h": 469
+      },
+      {
+        "name": "MiniMax-AI/minimax-code",
+        "stars": 3253,
+        "growth": 403,
+        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "language": "TypeScript",
+        "topics": [
+          "coding-agents",
+          "harness",
+          "minimax"
+        ],
+        "forks": 466,
+        "stars_24h": 413
+      },
+      {
+        "name": "forcedotcom/sf-skills",
+        "stars": 1456,
+        "growth": 186,
+        "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+        "language": "Python",
+        "topics": [],
+        "forks": 513,
+        "stars_24h": 213
+      }
+    ],
+    "weekly": [],
+    "monthly": [],
+    "3month": [],
+    "6month": [],
+    "9month": [],
+    "yearly": []
+  },
+  "meta": {
+    "degraded": false,
+    "degraded_modules": [],
+    "message": ""
+  }
+}
