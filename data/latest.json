@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-11T15:55:03.116769",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-12T15:10:09.965183",
   "brief": [
     {
-      "conclusion": "langbot-app/LangBot 24h +1555 stars — AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、A",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 22,781",
+      "conclusion": "twobirdsfly/Hentai-Park 24h +1638 stars — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护",
+      "why_hot": "新项目爆发，语言: TypeScript，总 stars: 9,341",
       "evidence_urls": [
-        "https://github.com/langbot-app/LangBot"
+        "https://github.com/twobirdsfly/Hentai-Park"
       ],
       "category": "github"
     },
     {
-      "conclusion": "XiaomingX/ai-money-maker-handbook 24h +1312 stars — ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Mak",
-      "why_hot": "新项目爆发，语言: CSS，总 stars: 11,945",
+      "conclusion": "BaaRai/ARTEX 24h +1501 stars — ARTEX: AI autonomous penetration testing system. Self-hosted",
+      "why_hot": "新项目爆发，语言: Go，总 stars: 38,711",
       "evidence_urls": [
-        "https://github.com/XiaomingX/ai-money-maker-handbook"
+        "https://github.com/BaaRai/ARTEX"
       ],
       "category": "github"
     },
     {
-      "conclusion": "hindsightai/hindsight 24h +1288 stars — Hindsight: Agent Memory That Learns",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 70,499",
+      "conclusion": "cloudflare/security-audit-skill 24h +1418 stars — A coding-agent skill for multi-phase security audits with in",
+      "why_hot": "新项目爆发，语言: JavaScript，总 stars: 85,947",
       "evidence_urls": [
-        "https://github.com/hindsightai/hindsight"
+        "https://github.com/cloudflare/security-audit-skill"
       ],
       "category": "github"
     },
@@ -49,9 +49,9 @@
       "name": "mksglu/context-mode",
       "owner": "mksglu",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "stars": 36348,
-      "forks": 2470,
-      "stars_24h": 469,
+      "stars": 37523,
+      "forks": 2518,
+      "stars_24h": 1273,
       "created_at": "2026-02-23T05:56:28+00:00",
       "language": "JavaScript",
       "topics": [
@@ -85,36 +85,47 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 119,
-      "open_issues": 15
+      "watchers": 126,
+      "open_issues": 20
     },
     {
-      "name": "cloudflare/security-audit-skill",
-      "owner": "cloudflare",
-      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
-      "stars": 84718,
-      "forks": 5830,
-      "stars_24h": 453,
-      "created_at": "2026-06-18T14:08:44+00:00",
-      "language": "JavaScript",
-      "topics": [],
+      "name": "zed-industries/gpui",
+      "owner": "zed-industries",
+      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+      "stars": 5771,
+      "forks": 348,
+      "stars_24h": 648,
+      "created_at": "2022-06-20T19:43:39+00:00",
+      "language": "Rust",
+      "topics": [
+        "cross-platform",
+        "desktop",
+        "framework",
+        "gpu",
+        "gpu-acceleration",
+        "gpui",
+        "gui",
+        "mobile",
+        "rust",
+        "web"
+      ],
       "readme_summary": "",
       "relevance_tags": [
-        "coding agent"
+        "tooling"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 293,
-      "open_issues": 160
+      "watchers": 30,
+      "open_issues": 275
     },
     {
       "name": "langbot-app/LangBot",
       "owner": "langbot-app",
-      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-      "stars": 22781,
-      "forks": 2179,
-      "stars_24h": 1555,
+      "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+      "stars": 23649,
+      "forks": 2319,
+      "stars_24h": 926,
       "created_at": "2022-12-07T08:48:02+00:00",
       "language": "Python",
       "topics": [
@@ -148,16 +159,99 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 247,
-      "open_issues": 75
+      "watchers": 251,
+      "open_issues": 84
+    },
+    {
+      "name": "BaaRai/ARTEX",
+      "owner": "BaaRai",
+      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+      "stars": 38711,
+      "forks": 14007,
+      "stars_24h": 1501,
+      "created_at": "2026-10-08T21:14:39+00:00",
+      "language": "Go",
+      "topics": [
+        "ai",
+        "ai-agents",
+        "artex",
+        "autonomous-agents",
+        "bug-bounty",
+        "docker",
+        "golang",
+        "linux",
+        "llm",
+        "mcp",
+        "nextjs",
+        "penetration-testing",
+        "pentest",
+        "postgresql",
+        "rea",
+        "red-team",
+        "security",
+        "security-automation",
+        "sqlite",
+        "typescript"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "IDE",
+        "workflow"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 241,
+      "open_issues": 184
+    },
+    {
+      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "owner": "PathOfBuildingCommunity",
+      "description": "",
+      "stars": 2155,
+      "forks": 682,
+      "stars_24h": 108,
+      "created_at": "2024-12-02T13:05:35+00:00",
+      "language": "Lua",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 30,
+      "open_issues": 238
+    },
+    {
+      "name": "cloudflare/security-audit-skill",
+      "owner": "cloudflare",
+      "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+      "stars": 85947,
+      "forks": 5998,
+      "stars_24h": 1418,
+      "created_at": "2026-06-18T14:08:44+00:00",
+      "language": "JavaScript",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 301,
+      "open_issues": 167
     },
     {
       "name": "koala73/worldmonitor",
       "owner": "koala73",
       "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-      "stars": 92755,
-      "forks": 14551,
-      "stars_24h": 673,
+      "stars": 93292,
+      "forks": 14660,
+      "stars_24h": 608,
       "created_at": "2026-01-08T17:26:06+00:00",
       "language": "TypeScript",
       "topics": [
@@ -182,55 +276,63 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 522,
-      "open_issues": 357
+      "watchers": 525,
+      "open_issues": 354
     },
     {
-      "name": "KKKKhazix/khazix-skills",
-      "owner": "KKKKhazix",
-      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
-      "stars": 23379,
-      "forks": 2459,
-      "stars_24h": 175,
-      "created_at": "2026-04-06T07:37:02+00:00",
+      "name": "CopilotKit/OpenBot",
+      "owner": "CopilotKit",
+      "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+      "stars": 15369,
+      "forks": 1994,
+      "stars_24h": 223,
+      "created_at": "2026-08-17T00:44:59+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "ag-ui",
+        "agent-governance",
+        "ai-agents",
+        "browser-automation",
+        "copilotkit",
+        "generative-ui",
+        "mcp"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "IDE",
+        "workflow",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 56,
+      "open_issues": 420
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "owner": "NousResearch",
+      "description": "The agent that grows with you",
+      "stars": 270917,
+      "forks": 61939,
+      "stars_24h": 336,
+      "created_at": "2025-07-22T22:22:28+00:00",
       "language": "Python",
       "topics": [
-        "agent-skills",
+        "ai",
+        "ai-agent",
         "ai-agents",
+        "anthropic",
+        "chatgpt",
         "claude",
         "claude-code",
         "codex",
-        "developer-tools",
+        "hermes",
+        "hermes-agent",
         "llm",
-        "skills",
-        "vibe-coding"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
-        "RAG",
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 117,
-      "open_issues": 9
-    },
-    {
-      "name": "hindsightai/hindsight",
-      "owner": "hindsightai",
-      "description": "Hindsight: Agent Memory That Learns",
-      "stars": 70499,
-      "forks": 8638,
-      "stars_24h": 1288,
-      "created_at": "2025-10-30T11:49:48+00:00",
-      "language": "Python",
-      "topics": [
-        "agentic-ai",
-        "agents",
-        "ai-memory",
-        "memory"
+        "nous-research",
+        "openai"
       ],
       "readme_summary": "",
       "relevance_tags": [
@@ -239,102 +341,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 133,
-      "open_issues": 207
-    },
-    {
-      "name": "forcedotcom/sf-skills",
-      "owner": "forcedotcom",
-      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
-      "stars": 1456,
-      "forks": 513,
-      "stars_24h": 213,
-      "created_at": "2025-11-07T17:10:54+00:00",
-      "language": "Python",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 37,
-      "open_issues": 104
-    },
-    {
-      "name": "MiniMax-AI/minimax-code",
-      "owner": "MiniMax-AI",
-      "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
-      "stars": 3253,
-      "forks": 466,
-      "stars_24h": 413,
-      "created_at": "2026-06-01T12:39:40+00:00",
-      "language": "TypeScript",
-      "topics": [
-        "coding-agents",
-        "harness",
-        "minimax"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 15,
-      "open_issues": 225
-    },
-    {
-      "name": "MervinPraison/PraisonAI",
-      "owner": "MervinPraison",
-      "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
-      "stars": 9979,
-      "forks": 1725,
-      "stars_24h": 24,
-      "created_at": "2024-03-19T16:45:25+00:00",
-      "language": "Python",
-      "topics": [
-        "agents",
-        "ai",
-        "ai-agent-framework",
-        "ai-agent-sdk",
-        "ai-agents",
-        "ai-agents-sdk",
-        "aiagents",
-        "air-gapped",
-        "framework",
-        "llm",
-        "multi-agent",
-        "multi-agent-system",
-        "multi-agents",
-        "on-premise",
-        "openclaw",
-        "private-ai",
-        "python",
-        "regulated-industries",
-        "self-hosted"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 75,
-      "open_issues": 179
+      "watchers": 1035,
+      "open_issues": 55461
     },
     {
       "name": "DietrichGebert/ponytail",
       "owner": "DietrichGebert",
       "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
-      "stars": 209043,
-      "forks": 12174,
-      "stars_24h": 645,
+      "stars": 210121,
+      "forks": 12352,
+      "stars_24h": 1110,
       "created_at": "2026-06-12T00:52:37+00:00",
       "language": "JavaScript",
       "topics": [
@@ -358,16 +374,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 487,
-      "open_issues": 339
+      "watchers": 486,
+      "open_issues": 343
     },
     {
       "name": "weave-os/router",
       "owner": "weave-os",
       "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
-      "stars": 5906,
-      "forks": 301,
-      "stars_24h": 65,
+      "stars": 6183,
+      "forks": 315,
+      "stars_24h": 293,
       "created_at": "2026-04-27T17:56:27+00:00",
       "language": "Go",
       "topics": [
@@ -386,110 +402,106 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 4,
-      "open_issues": 532
+      "watchers": 5,
+      "open_issues": 536
     },
     {
-      "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "owner": "PathOfBuildingCommunity",
-      "description": "",
-      "stars": 2056,
-      "forks": 587,
-      "stars_24h": 12,
-      "created_at": "2024-12-02T13:05:35+00:00",
-      "language": "Lua",
+      "name": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": 9341,
+      "forks": 977,
+      "stars_24h": 1638,
+      "created_at": "2026-10-11T04:00:54+00:00",
+      "language": "TypeScript",
       "topics": [],
       "readme_summary": "",
       "relevance_tags": [
+        "IDE"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 28,
+      "open_issues": 29
+    },
+    {
+      "name": "forcedotcom/sf-skills",
+      "owner": "forcedotcom",
+      "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+      "stars": 1578,
+      "forks": 602,
+      "stars_24h": 143,
+      "created_at": "2025-11-07T17:10:54+00:00",
+      "language": "Python",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
         "tooling"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 29,
-      "open_issues": 244
+      "watchers": 37,
+      "open_issues": 105
     },
     {
-      "name": "XiaomingX/ai-money-maker-handbook",
-      "owner": "XiaomingX",
-      "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-      "stars": 11945,
-      "forks": 1102,
-      "stars_24h": 1312,
-      "created_at": "2024-11-12T09:39:58+00:00",
-      "language": "CSS",
+      "name": "KKKKhazix/khazix-skills",
+      "owner": "KKKKhazix",
+      "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+      "stars": 23642,
+      "forks": 2525,
+      "stars_24h": 321,
+      "created_at": "2026-04-06T07:37:02+00:00",
+      "language": "Python",
       "topics": [
-        "awesome",
-        "jobleap"
+        "agent-skills",
+        "ai-agents",
+        "claude",
+        "claude-code",
+        "codex",
+        "developer-tools",
+        "llm",
+        "skills",
+        "vibe-coding"
       ],
       "readme_summary": "",
       "relevance_tags": [
-        "IDE",
-        "RAG"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 51,
-      "open_issues": 19
-    },
-    {
-      "name": "zed-industries/gpui",
-      "owner": "zed-industries",
-      "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-      "stars": 5201,
-      "forks": 223,
-      "stars_24h": 1078,
-      "created_at": "2022-06-20T19:43:39+00:00",
-      "language": "Rust",
-      "topics": [
-        "cross-platform",
-        "desktop",
-        "framework",
-        "gpu",
-        "gpu-acceleration",
-        "gpui",
-        "gui",
-        "mobile",
-        "rust",
-        "web"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
+        "coding agent",
+        "RAG",
         "tooling"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 32,
-      "open_issues": 262
+      "watchers": 118,
+      "open_issues": 12
     },
     {
-      "name": "xtool-org/xtool",
-      "owner": "xtool-org",
-      "description": "Cross-platform Xcode replacement. Build and deploy iOS apps with SwiftPM on Linux, Windows, macOS.",
-      "stars": 17279,
-      "forks": 1153,
-      "stars_24h": 531,
-      "created_at": "2024-11-17T08:18:44+00:00",
-      "language": "Swift",
+      "name": "hindsightai/hindsight",
+      "owner": "hindsightai",
+      "description": "Hindsight: Agent Memory That Learns",
+      "stars": 71576,
+      "forks": 8938,
+      "stars_24h": 1059,
+      "created_at": "2025-10-30T11:49:48+00:00",
+      "language": "Python",
       "topics": [
-        "ios",
-        "linux",
-        "swift",
-        "swift-package-manager",
-        "windows",
-        "xcode"
+        "agentic-ai",
+        "agents",
+        "ai-memory",
+        "memory"
       ],
       "readme_summary": "",
       "relevance_tags": [
-        "tooling"
+        "coding agent"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 56,
-      "open_issues": 142
+      "watchers": 134,
+      "open_issues": 218
     }
   ],
   "github_new": [],
@@ -528,130 +540,36 @@
   ],
   "markets": [
     {
-      "title": "Counter-Strike: FURIA vs Spirit (BO3) - PGL Major Singapore Playoffs",
-      "summary": "This market refers to the Counter-Strike Quarterfinal 1 match between FURIA and Spirit in the PGL Major Singapore Playof",
-      "volume": "$7,461,406",
+      "title": "Counter-Strike: THE ONE vs FURIA (BO3) - PGL Major Singapore Playoffs",
+      "summary": "This market refers to the Counter-Strike Semifinal 2 match between THE ONE and FURIA in the PGL Major Singapore Playoffs",
+      "volume": "$3,857,605",
       "odds_change": null,
-      "url": "https://polymarket.com/event/cs2-furia-ts7-2026-12-11"
+      "url": "https://polymarket.com/event/cs2-one6-furia-2026-12-12"
     },
     {
-      "title": "Counter-Strike: FURIA vs Spirit - Map 2 Winner",
-      "summary": "This market refers to the Counter-Strike Quarterfinal 1 match between FURIA and Spirit in the PGL Major Singapore Playof",
-      "volume": "$2,854,001",
+      "title": "Dota 2: 1win vs Team Spirit (BO3) - DreamLeague Playoffs",
+      "summary": "This market refers to the Dota 2 Lower Bracket Quarterfinal 2 match between 1win and Team Spirit in the DreamLeague Play",
+      "volume": "$1,614,307",
       "odds_change": null,
-      "url": "https://polymarket.com/event/cs2-furia-ts7-2026-12-11-game2"
+      "url": "https://polymarket.com/event/dota2-1win-ts8-2026-12-12"
     }
   ],
   "leaderboards": {
     "daily": [
       {
-        "name": "langbot-app/LangBot",
-        "stars": 22781,
-        "growth": 1482,
-        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
-        "language": "Python",
-        "topics": [
-          "agent",
-          "coze",
-          "deepseek",
-          "dify",
-          "dingtalk",
-          "discord",
-          "feishu",
-          "kook",
-          "langbot",
-          "lark",
-          "line",
-          "llm",
-          "n8n",
-          "ollama",
-          "openai",
-          "plugins",
-          "qq",
-          "rag",
-          "telegram",
-          "wechat"
-        ],
-        "forks": 2179,
-        "stars_24h": 1555
-      },
-      {
-        "name": "XiaomingX/ai-money-maker-handbook",
-        "stars": 11945,
-        "growth": 1287,
-        "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
-        "language": "CSS",
-        "topics": [
-          "awesome",
-          "jobleap"
-        ],
-        "forks": 1102,
-        "stars_24h": 1312
-      },
-      {
-        "name": "hindsightai/hindsight",
-        "stars": 70499,
-        "growth": 1247,
-        "description": "Hindsight: Agent Memory That Learns",
-        "language": "Python",
-        "topics": [
-          "agentic-ai",
-          "agents",
-          "ai-memory",
-          "memory"
-        ],
-        "forks": 8638,
-        "stars_24h": 1288
-      },
-      {
-        "name": "zed-industries/gpui",
-        "stars": 5201,
-        "growth": 1019,
-        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
-        "language": "Rust",
-        "topics": [
-          "cross-platform",
-          "desktop",
-          "framework",
-          "gpu",
-          "gpu-acceleration",
-          "gpui",
-          "gui",
-          "mobile",
-          "rust",
-          "web"
-        ],
-        "forks": 223,
-        "stars_24h": 1078
-      },
-      {
-        "name": "koala73/worldmonitor",
-        "stars": 92755,
-        "growth": 679,
-        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
-        "language": "TypeScript",
-        "topics": [
-          "agent",
-          "ai",
-          "dashboard",
-          "gemini-cli-extension",
-          "geopolitics",
-          "mcp",
-          "mcp-server",
-          "monitoring",
-          "news",
-          "opensource",
-          "osint",
-          "palantir",
-          "situation"
-        ],
-        "forks": 14551,
-        "stars_24h": 673
+        "name": "cloudflare/security-audit-skill",
+        "stars": 85947,
+        "growth": 1229,
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "language": "JavaScript",
+        "topics": [],
+        "forks": 5998,
+        "stars_24h": 1418
       },
       {
         "name": "mksglu/context-mode",
-        "stars": 36348,
-        "growth": 632,
+        "stars": 37523,
+        "growth": 1175,
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "topics": [
@@ -676,37 +594,237 @@
           "skills",
           "zed-extension"
         ],
-        "forks": 2470,
-        "stars_24h": 469
+        "forks": 2518,
+        "stars_24h": 1273
       },
       {
-        "name": "MiniMax-AI/minimax-code",
-        "stars": 3253,
-        "growth": 403,
-        "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+        "name": "DietrichGebert/ponytail",
+        "stars": 210121,
+        "growth": 1078,
+        "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+        "language": "JavaScript",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude",
+          "claude-code",
+          "claude-code-plugin",
+          "cursor-rules",
+          "developer-tools",
+          "llm",
+          "prompt-engineering",
+          "yagni"
+        ],
+        "forks": 12352,
+        "stars_24h": 1110
+      },
+      {
+        "name": "hindsightai/hindsight",
+        "stars": 71576,
+        "growth": 1077,
+        "description": "Hindsight: Agent Memory That Learns",
+        "language": "Python",
+        "topics": [
+          "agentic-ai",
+          "agents",
+          "ai-memory",
+          "memory"
+        ],
+        "forks": 8938,
+        "stars_24h": 1059
+      },
+      {
+        "name": "NousResearch/hermes-agent",
+        "stars": 270917,
+        "growth": 946,
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "forks": 61939,
+        "stars_24h": 336
+      },
+      {
+        "name": "langbot-app/LangBot",
+        "stars": 23649,
+        "growth": 868,
+        "description": "AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "coze",
+          "deepseek",
+          "dify",
+          "dingtalk",
+          "discord",
+          "feishu",
+          "kook",
+          "langbot",
+          "lark",
+          "line",
+          "llm",
+          "n8n",
+          "ollama",
+          "openai",
+          "plugins",
+          "qq",
+          "rag",
+          "telegram",
+          "wechat"
+        ],
+        "forks": 2319,
+        "stars_24h": 926
+      },
+      {
+        "name": "zed-industries/gpui",
+        "stars": 5771,
+        "growth": 570,
+        "description": "A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+        "language": "Rust",
+        "topics": [
+          "cross-platform",
+          "desktop",
+          "framework",
+          "gpu",
+          "gpu-acceleration",
+          "gpui",
+          "gui",
+          "mobile",
+          "rust",
+          "web"
+        ],
+        "forks": 348,
+        "stars_24h": 648
+      },
+      {
+        "name": "koala73/worldmonitor",
+        "stars": 93292,
+        "growth": 537,
+        "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
         "language": "TypeScript",
         "topics": [
-          "coding-agents",
-          "harness",
-          "minimax"
+          "agent",
+          "ai",
+          "dashboard",
+          "gemini-cli-extension",
+          "geopolitics",
+          "mcp",
+          "mcp-server",
+          "monitoring",
+          "news",
+          "opensource",
+          "osint",
+          "palantir",
+          "situation"
         ],
-        "forks": 466,
-        "stars_24h": 413
+        "forks": 14660,
+        "stars_24h": 608
+      },
+      {
+        "name": "weave-os/router",
+        "stars": 6183,
+        "growth": 277,
+        "description": "Model router for agentic systems. Routes every prompt to the right model in <50ms. Cut costs 40-70% with just an endpoint change.",
+        "language": "Go",
+        "topics": [
+          "agentic-coding",
+          "ai-gateway",
+          "anthropic",
+          "claude-code",
+          "codex",
+          "model-router",
+          "openai-compatible"
+        ],
+        "forks": 315,
+        "stars_24h": 293
+      },
+      {
+        "name": "KKKKhazix/khazix-skills",
+        "stars": 23642,
+        "growth": 263,
+        "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "ai-agents",
+          "claude",
+          "claude-code",
+          "codex",
+          "developer-tools",
+          "llm",
+          "skills",
+          "vibe-coding"
+        ],
+        "forks": 2525,
+        "stars_24h": 321
       },
       {
         "name": "forcedotcom/sf-skills",
-        "stars": 1456,
-        "growth": 186,
+        "stars": 1578,
+        "growth": 122,
         "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
         "language": "Python",
         "topics": [],
-        "forks": 513,
-        "stars_24h": 213
+        "forks": 602,
+        "stars_24h": 143
+      },
+      {
+        "name": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "stars": 2155,
+        "growth": 99,
+        "description": "",
+        "language": "Lua",
+        "topics": [],
+        "forks": 682,
+        "stars_24h": 108
       }
     ],
     "weekly": [],
-    "monthly": [],
-    "3month": [],
+    "monthly": [
+      {
+        "name": "CopilotKit/OpenBot",
+        "stars": 15369,
+        "growth": 3506,
+        "description": "The open, self-hostable alternative to closed AI bots. Production-ready, fully customizable, and plugs into every stack: any agent, any model, any tool.",
+        "language": "TypeScript",
+        "topics": [
+          "ag-ui",
+          "agent-governance",
+          "ai-agents",
+          "browser-automation",
+          "copilotkit",
+          "generative-ui",
+          "mcp"
+        ],
+        "forks": 1994,
+        "stars_24h": 223
+      }
+    ],
+    "3month": [
+      {
+        "name": "cloudflare/security-audit-skill",
+        "stars": 85947,
+        "growth": 78151,
+        "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+        "language": "JavaScript",
+        "topics": [],
+        "forks": 5998,
+        "stars_24h": 1418
+      }
+    ],
     "6month": [],
     "9month": [],
     "yearly": []
