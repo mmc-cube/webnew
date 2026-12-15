@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-13",
-  "generated_at": "2026-12-14T15:00:02.054453",
+  "date": "2026-12-14",
+  "generated_at": "2026-12-15T19:54:02.922867",
   "brief": [
     {
-      "conclusion": "twobirdsfly/Hentai-Park 24h +3388 stars — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护",
-      "why_hot": "新项目爆发，语言: TypeScript，总 stars: 14,437",
-      "evidence_urls": [
-        "https://github.com/twobirdsfly/Hentai-Park"
-      ],
-      "category": "github"
-    },
-    {
-      "conclusion": "heygen-com/hyperframes 24h +2731 stars — Open-source AI video editor: edit your own footage, or creat",
-      "why_hot": "新项目爆发，语言: TypeScript，总 stars: 103,096",
+      "conclusion": "heygen-com/hyperframes 24h +3188 stars — Open-source AI video editor: edit your own footage, or creat",
+      "why_hot": "新项目爆发，语言: TypeScript，总 stars: 106,437",
       "evidence_urls": [
         "https://github.com/heygen-com/hyperframes"
       ],
       "category": "github"
     },
     {
-      "conclusion": "mksglu/context-mode 24h +1524 stars — Free, local plugin that keeps tool output out of your coding",
-      "why_hot": "新项目爆发，语言: JavaScript，总 stars: 40,002",
+      "conclusion": "twobirdsfly/Hentai-Park 24h +2655 stars — 跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护",
+      "why_hot": "新项目爆发，语言: TypeScript，总 stars: 17,215",
       "evidence_urls": [
-        "https://github.com/mksglu/context-mode"
+        "https://github.com/twobirdsfly/Hentai-Park"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "BitterSecurity/Decepticon 24h +1689 stars — Autonomous Hacking Agent for Red Team",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 15,602",
+      "evidence_urls": [
+        "https://github.com/BitterSecurity/Decepticon"
       ],
       "category": "github"
     },
@@ -46,12 +46,45 @@
   "top_tweets": [],
   "github_trending": [
     {
+      "name": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 15602,
+      "forks": 2799,
+      "stars_24h": 1689,
+      "created_at": "2025-06-06T12:55:02+00:00",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 87,
+      "open_issues": 50
+    },
+    {
       "name": "heygen-com/hyperframes",
       "owner": "heygen-com",
       "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 103096,
-      "forks": 9783,
-      "stars_24h": 2731,
+      "stars": 106437,
+      "forks": 10068,
+      "stars_24h": 3188,
       "created_at": "2026-03-10T01:51:06+00:00",
       "language": "TypeScript",
       "topics": [
@@ -84,16 +117,131 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 234,
-      "open_issues": 287
+      "watchers": 236,
+      "open_issues": 312
+    },
+    {
+      "name": "NousResearch/hermes-agent",
+      "owner": "NousResearch",
+      "description": "The agent that grows with you",
+      "stars": 272897,
+      "forks": 62540,
+      "stars_24h": 671,
+      "created_at": "2025-07-22T22:22:28+00:00",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "nous-research",
+        "openai"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 1040,
+      "open_issues": 56381
+    },
+    {
+      "name": "horizon-rust/horizon",
+      "owner": "horizon-rust",
+      "description": "Minecraft 26.3 rewritten in Rust.",
+      "stars": 13823,
+      "forks": 2547,
+      "stars_24h": 1215,
+      "created_at": "2026-10-03T17:08:48+00:00",
+      "language": "Rust",
+      "topics": [
+        "game-engine",
+        "gamedev",
+        "linux",
+        "minecraft",
+        "minecraft-java",
+        "reimplementation",
+        "rust",
+        "voxel",
+        "vulkan",
+        "wgpu"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 68,
+      "open_issues": 1546
+    },
+    {
+      "name": "twobirdsfly/Hentai-Park",
+      "owner": "twobirdsfly",
+      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+      "stars": 17215,
+      "forks": 2012,
+      "stars_24h": 2655,
+      "created_at": "2026-10-11T04:00:54+00:00",
+      "language": "TypeScript",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "IDE"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 44,
+      "open_issues": 32
+    },
+    {
+      "name": "obra/superpowers",
+      "owner": "obra",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": 338412,
+      "forks": 30200,
+      "stars_24h": 589,
+      "created_at": "2025-10-09T19:45:18+00:00",
+      "language": "Shell",
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 1204,
+      "open_issues": 242
     },
     {
       "name": "mksglu/context-mode",
       "owner": "mksglu",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
-      "stars": 40002,
-      "forks": 2832,
-      "stars_24h": 1524,
+      "stars": 41061,
+      "forks": 2718,
+      "stars_24h": 970,
       "created_at": "2026-02-23T05:56:28+00:00",
       "language": "JavaScript",
       "topics": [
@@ -127,335 +275,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 132,
-      "open_issues": 28
-    },
-    {
-      "name": "abhinavxd/libredesk",
-      "owner": "abhinavxd",
-      "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-      "stars": 4712,
-      "forks": 624,
-      "stars_24h": 773,
-      "created_at": "2024-05-12T12:14:24+00:00",
-      "language": "Go",
-      "topics": [
-        "ai-agent",
-        "chat-widget",
-        "customer-service",
-        "customer-success",
-        "customer-support",
-        "customer-support-automation",
-        "golang",
-        "helpcenter",
-        "helpdesk",
-        "intercom",
-        "knowledge-base",
-        "livechat",
-        "omnichannel",
-        "self-hosted",
-        "support",
-        "ticketing-system",
-        "vue",
-        "zendesk"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
-        "workflow"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 20,
-      "open_issues": 148
-    },
-    {
-      "name": "horizon-rust/horizon",
-      "owner": "horizon-rust",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "stars": 12427,
-      "forks": 2439,
-      "stars_24h": 131,
-      "created_at": "2026-10-03T17:08:48+00:00",
-      "language": "Rust",
-      "topics": [
-        "game-engine",
-        "gamedev",
-        "linux",
-        "minecraft",
-        "minecraft-java",
-        "reimplementation",
-        "rust",
-        "voxel",
-        "vulkan",
-        "wgpu"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 62,
-      "open_issues": 1578
-    },
-    {
-      "name": "openai/skills",
-      "owner": "openai",
-      "description": "Skills Catalog for Codex",
-      "stars": 29700,
-      "forks": 2155,
-      "stars_24h": 99,
-      "created_at": "2025-11-25T06:25:42+00:00",
-      "language": "Python",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 169,
-      "open_issues": 305
-    },
-    {
-      "name": "Alishahryar1/free-claude-code",
-      "owner": "Alishahryar1",
-      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-      "stars": 79725,
-      "forks": 12383,
-      "stars_24h": 500,
-      "created_at": "2026-01-28T19:02:30+00:00",
-      "language": "Python",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "IDE"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 527,
-      "open_issues": 487
-    },
-    {
-      "name": "twobirdsfly/Hentai-Park",
-      "owner": "twobirdsfly",
-      "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
-      "stars": 14437,
-      "forks": 1851,
-      "stars_24h": 3388,
-      "created_at": "2026-10-11T04:00:54+00:00",
-      "language": "TypeScript",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "IDE"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 39,
-      "open_issues": 14
-    },
-    {
-      "name": "AlexsJones/llmfit",
-      "owner": "AlexsJones",
-      "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-      "stars": 40594,
-      "forks": 2857,
-      "stars_24h": 553,
-      "created_at": "2026-02-15T16:11:31+00:00",
-      "language": "Rust",
-      "topics": [
-        "gguf",
-        "llm",
-        "localai",
-        "mlx",
-        "skill",
-        "unsloth"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "IDE"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 115,
-      "open_issues": 78
-    },
-    {
-      "name": "KeygraphHQ/shannon",
-      "owner": "KeygraphHQ",
-      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-      "stars": 53852,
-      "forks": 6557,
-      "stars_24h": 672,
-      "created_at": "2025-09-27T01:51:47+00:00",
-      "language": "TypeScript",
-      "topics": [
-        "ai-penetration-testing",
-        "ai-security",
-        "api-security",
-        "appsec",
-        "ci-cd",
-        "cybersecurity",
-        "devsecops",
-        "ethical-hacking",
-        "offensive-security",
-        "owasp",
-        "penetration-testing",
-        "pentesting",
-        "pentesting-tools",
-        "red-teaming",
-        "sarif",
-        "security",
-        "security-audit",
-        "security-automation",
-        "security-testing",
-        "security-tools"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "IDE",
-        "workflow",
-        "RAG",
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 241,
-      "open_issues": 28
-    },
-    {
-      "name": "NousResearch/hermes-agent",
-      "owner": "NousResearch",
-      "description": "The agent that grows with you",
-      "stars": 272061,
-      "forks": 62556,
-      "stars_24h": 676,
-      "created_at": "2025-07-22T22:22:28+00:00",
-      "language": "Python",
-      "topics": [
-        "ai",
-        "ai-agent",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "hermes",
-        "hermes-agent",
-        "llm",
-        "nous-research",
-        "openai"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 1035,
-      "open_issues": 56080
-    },
-    {
-      "name": "qbittorrent/qBittorrent",
-      "owner": "qbittorrent",
-      "description": "qBittorrent BitTorrent client",
-      "stars": 42511,
-      "forks": 5105,
-      "stars_24h": 40,
-      "created_at": "2012-02-04T09:37:46+00:00",
-      "language": "C++",
-      "topics": [
-        "bittorrent",
-        "bittorrent-client",
-        "c-plus-plus",
-        "crossplatform",
-        "torrent",
-        "torrent-client"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 430,
-      "open_issues": 2823
-    },
-    {
-      "name": "openai/openai-cookbook",
-      "owner": "openai",
-      "description": "Examples and guides for using the OpenAI API",
-      "stars": 77981,
-      "forks": 13177,
-      "stars_24h": 70,
-      "created_at": "2022-03-11T02:08:53+00:00",
-      "language": "Jupyter Notebook",
-      "topics": [
-        "chatgpt",
-        "gpt-4",
-        "openai",
-        "openai-api"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "IDE"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 1016,
-      "open_issues": 423
-    },
-    {
-      "name": "Genymobile/scrcpy",
-      "owner": "Genymobile",
-      "description": "Display and control your Android device",
-      "stars": 157569,
-      "forks": 14443,
-      "stars_24h": 165,
-      "created_at": "2017-11-21T18:00:27+00:00",
-      "language": "C",
-      "topics": [
-        "android",
-        "c",
-        "camera",
-        "ffmpeg",
-        "libav",
-        "mirroring",
-        "recording",
-        "screen",
-        "sdl3",
-        "virtualdisplay"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 1447,
-      "open_issues": 2958
+      "watchers": 131,
+      "open_issues": 51
     },
     {
       "name": "shiyu-coder/Kronos",
       "owner": "shiyu-coder",
       "description": "Kronos: A Foundation Model for the Language of Financial Markets",
-      "stars": 49247,
-      "forks": 8259,
-      "stars_24h": 352,
+      "stars": 49401,
+      "forks": 8273,
+      "stars_24h": 109,
       "created_at": "2025-07-01T02:54:32+00:00",
       "language": "Python",
       "topics": [],
@@ -466,17 +295,143 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 430,
-      "open_issues": 303
+      "watchers": 432,
+      "open_issues": 302
     },
     {
-      "name": "k2-fsa/OmniVoice",
-      "owner": "k2-fsa",
-      "description": "High-Quality Voice Cloning TTS for 600+ Languages",
-      "stars": 18395,
-      "forks": 2703,
-      "stars_24h": 229,
-      "created_at": "2026-03-31T12:00:45+00:00",
+      "name": "mattpocock/skills",
+      "owner": "mattpocock",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 348097,
+      "forks": 29568,
+      "stars_24h": 904,
+      "created_at": "2026-02-03T11:15:53+00:00",
+      "language": "Shell",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 1742,
+      "open_issues": 228
+    },
+    {
+      "name": "danieldaeschle/rusty-teams",
+      "owner": "danieldaeschle",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "stars": 1715,
+      "forks": 205,
+      "stars_24h": 616,
+      "created_at": "2026-10-07T16:00:48+00:00",
+      "language": "Rust",
+      "topics": [
+        "artcraft",
+        "gpui",
+        "ms-teams",
+        "rust"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 11,
+      "open_issues": 183
+    },
+    {
+      "name": "openai/plugins",
+      "owner": "openai",
+      "description": "OpenAI Plugins",
+      "stars": 9080,
+      "forks": 1181,
+      "stars_24h": 232,
+      "created_at": "2026-03-04T21:52:32+00:00",
+      "language": "JavaScript",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 55,
+      "open_issues": 71
+    },
+    {
+      "name": "microsoft/markitdown",
+      "owner": "microsoft",
+      "description": "Python tool for converting files and office documents to Markdown.",
+      "stars": 202091,
+      "forks": 15488,
+      "stars_24h": 299,
+      "created_at": "2024-11-13T19:56:40+00:00",
+      "language": "Python",
+      "topics": [
+        "autogen",
+        "autogen-extension",
+        "langchain",
+        "markdown",
+        "microsoft-office",
+        "openai",
+        "pdf"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 618,
+      "open_issues": 948
+    },
+    {
+      "name": "Anjok07/ultimatevocalremovergui",
+      "owner": "Anjok07",
+      "description": " GUI for a Vocal Remover that uses Deep Neural Networks.",
+      "stars": 27982,
+      "forks": 2160,
+      "stars_24h": 106,
+      "created_at": "2020-07-20T21:29:01+00:00",
+      "language": "Python",
+      "topics": [
+        "audio",
+        "instrumental",
+        "karaoke",
+        "kareokee",
+        "music",
+        "pytorch",
+        "separation",
+        "source",
+        "spectrogram",
+        "vocal",
+        "vocal-remover",
+        "vocals"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 213,
+      "open_issues": 1620
+    },
+    {
+      "name": "google-research/harness2",
+      "owner": "google-research",
+      "description": "",
+      "stars": 28994,
+      "forks": 2907,
+      "stars_24h": 246,
+      "created_at": "2026-10-06T21:48:11+00:00",
       "language": "Python",
       "topics": [],
       "readme_summary": "",
@@ -486,8 +441,49 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 77,
-      "open_issues": 91
+      "watchers": 131,
+      "open_issues": 224
+    },
+    {
+      "name": "debpalash/VoiceStudio",
+      "owner": "debpalash",
+      "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+      "stars": 128427,
+      "forks": 14449,
+      "stars_24h": 826,
+      "created_at": "2026-04-09T21:40:26+00:00",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "audiobook",
+        "cuda",
+        "dubbing",
+        "elevenlabs-alternative",
+        "huggingface",
+        "local-first",
+        "mlx",
+        "omnivoice-studio",
+        "speech-to-text",
+        "text-to-speech",
+        "transcription",
+        "translate",
+        "tts",
+        "voice-ai",
+        "voice-cloning",
+        "voice-generation",
+        "voicestudio",
+        "workflow"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "IDE",
+        "workflow"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 417,
+      "open_issues": 67
     }
   ],
   "github_new": [],
@@ -526,36 +522,88 @@
   ],
   "markets": [
     {
-      "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-      "summary": "This market will resolve according to the title of the film with the highest 2026 gross according to the \"Gross\" column ",
-      "volume": "$375,193",
+      "title": "Counter-Strike: VELQOR vs XMETA (BO3) - ESL Challenger League Europe Finals Playoffs",
+      "summary": "This market refers to the Counter-Strike Lower Bracket Round 1 match between VELQOR and XMETA in the ESL Challenger Leag",
+      "volume": "$488,748",
       "odds_change": null,
-      "url": "https://polymarket.com/event/will-avengers-doomsday-be-the-top-grossing-movie-of-2026"
+      "url": "https://polymarket.com/event/cs2-vlq-xmeta-2026-12-15"
     },
     {
-      "title": "Guanzate: Leonardo Rossi vs Loann Massard",
-      "summary": "This market refers to the tennis match between Leonardo Rossi and Loann Massard in the Guanzate, Italy, Qualifying, orig",
-      "volume": "$260,251",
+      "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
+      "summary": "This market will resolve according to the title of the film with the highest 2026 gross according to the \"Gross\" column ",
+      "volume": "$422,108",
       "odds_change": null,
-      "url": "https://polymarket.com/event/atp-rossi-massard-2026-12-14"
+      "url": "https://polymarket.com/event/will-avengers-doomsday-be-the-top-grossing-movie-of-2026"
     }
   ],
   "leaderboards": {
     "daily": [
       {
+        "name": "heygen-com/hyperframes",
+        "stars": 106437,
+        "growth": 3341,
+        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+        "language": "TypeScript",
+        "topics": [
+          "agent-skills",
+          "ai",
+          "ai-agents",
+          "ai-video",
+          "ai-video-editor",
+          "animation",
+          "claude-code",
+          "ffmpeg",
+          "gsap",
+          "html",
+          "html-to-video",
+          "mcp",
+          "motion-graphics",
+          "puppeteer",
+          "remotion-alternative",
+          "rendering",
+          "typescript",
+          "video-editing",
+          "video-editor",
+          "video-generation"
+        ],
+        "forks": 10068,
+        "stars_24h": 3188
+      },
+      {
         "name": "twobirdsfly/Hentai-Park",
-        "stars": 14437,
-        "growth": 3533,
+        "stars": 17215,
+        "growth": 2778,
         "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "language": "TypeScript",
         "topics": [],
-        "forks": 1851,
-        "stars_24h": 3388
+        "forks": 2012,
+        "stars_24h": 2655
+      },
+      {
+        "name": "horizon-rust/horizon",
+        "stars": 13823,
+        "growth": 1396,
+        "description": "Minecraft 26.3 rewritten in Rust.",
+        "language": "Rust",
+        "topics": [
+          "game-engine",
+          "gamedev",
+          "linux",
+          "minecraft",
+          "minecraft-java",
+          "reimplementation",
+          "rust",
+          "voxel",
+          "vulkan",
+          "wgpu"
+        ],
+        "forks": 2547,
+        "stars_24h": 1215
       },
       {
         "name": "mksglu/context-mode",
-        "stars": 40002,
-        "growth": 1498,
+        "stars": 41061,
+        "growth": 1059,
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "topics": [
@@ -580,73 +628,13 @@
           "skills",
           "zed-extension"
         ],
-        "forks": 2832,
-        "stars_24h": 1524
-      },
-      {
-        "name": "abhinavxd/libredesk",
-        "stars": 4712,
-        "growth": 835,
-        "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
-        "language": "Go",
-        "topics": [
-          "ai-agent",
-          "chat-widget",
-          "customer-service",
-          "customer-success",
-          "customer-support",
-          "customer-support-automation",
-          "golang",
-          "helpcenter",
-          "helpdesk",
-          "intercom",
-          "knowledge-base",
-          "livechat",
-          "omnichannel",
-          "self-hosted",
-          "support",
-          "ticketing-system",
-          "vue",
-          "zendesk"
-        ],
-        "forks": 624,
-        "stars_24h": 773
-      },
-      {
-        "name": "KeygraphHQ/shannon",
-        "stars": 53852,
-        "growth": 701,
-        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
-        "language": "TypeScript",
-        "topics": [
-          "ai-penetration-testing",
-          "ai-security",
-          "api-security",
-          "appsec",
-          "ci-cd",
-          "cybersecurity",
-          "devsecops",
-          "ethical-hacking",
-          "offensive-security",
-          "owasp",
-          "penetration-testing",
-          "pentesting",
-          "pentesting-tools",
-          "red-teaming",
-          "sarif",
-          "security",
-          "security-audit",
-          "security-automation",
-          "security-testing",
-          "security-tools"
-        ],
-        "forks": 6557,
-        "stars_24h": 672
+        "forks": 2718,
+        "stars_24h": 970
       },
       {
         "name": "NousResearch/hermes-agent",
-        "stars": 272061,
-        "growth": 642,
+        "stars": 272897,
+        "growth": 836,
         "description": "The agent that grows with you",
         "language": "Python",
         "topics": [
@@ -664,42 +652,58 @@
           "nous-research",
           "openai"
         ],
-        "forks": 62556,
-        "stars_24h": 676
-      },
-      {
-        "name": "AlexsJones/llmfit",
-        "stars": 40594,
-        "growth": 573,
-        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
-        "language": "Rust",
-        "topics": [
-          "gguf",
-          "llm",
-          "localai",
-          "mlx",
-          "skill",
-          "unsloth"
-        ],
-        "forks": 2857,
-        "stars_24h": 553
+        "forks": 62540,
+        "stars_24h": 671
       },
       {
         "name": "shiyu-coder/Kronos",
-        "stars": 49247,
-        "growth": 335,
+        "stars": 49401,
+        "growth": 154,
         "description": "Kronos: A Foundation Model for the Language of Financial Markets",
         "language": "Python",
         "topics": [],
-        "forks": 8259,
-        "stars_24h": 352
+        "forks": 8273,
+        "stars_24h": 109
       }
     ],
     "weekly": [
       {
+        "name": "mattpocock/skills",
+        "stars": 348097,
+        "growth": 7340,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "forks": 29568,
+        "stars_24h": 904
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 15602,
+        "growth": 6718,
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ],
+        "forks": 2799,
+        "stars_24h": 1689
+      },
+      {
         "name": "mksglu/context-mode",
-        "stars": 40002,
-        "growth": 4789,
+        "stars": 41061,
+        "growth": 5848,
         "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
         "language": "JavaScript",
         "topics": [
@@ -724,13 +728,13 @@
           "skills",
           "zed-extension"
         ],
-        "forks": 2832,
-        "stars_24h": 1524
+        "forks": 2718,
+        "stars_24h": 970
       },
       {
         "name": "NousResearch/hermes-agent",
-        "stars": 272061,
-        "growth": 2090,
+        "stars": 272897,
+        "growth": 2926,
         "description": "The agent that grows with you",
         "language": "Python",
         "topics": [
@@ -748,46 +752,167 @@
           "nous-research",
           "openai"
         ],
-        "forks": 62556,
-        "stars_24h": 676
-      },
-      {
-        "name": "Alishahryar1/free-claude-code",
-        "stars": 79725,
-        "growth": 1842,
-        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-        "language": "Python",
-        "topics": [],
-        "forks": 12383,
-        "stars_24h": 500
+        "forks": 62540,
+        "stars_24h": 671
       }
     ],
     "monthly": [
       {
-        "name": "Alishahryar1/free-claude-code",
-        "stars": 79725,
-        "growth": 10164,
-        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
-        "language": "Python",
-        "topics": [],
-        "forks": 12383,
-        "stars_24h": 500
+        "name": "obra/superpowers",
+        "stars": 338412,
+        "growth": 18838,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "forks": 30200,
+        "stars_24h": 589
       }
     ],
-    "3month": [],
+    "3month": [
+      {
+        "name": "debpalash/VoiceStudio",
+        "stars": 128427,
+        "growth": 97172,
+        "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+        "language": "Python",
+        "topics": [
+          "ai",
+          "audiobook",
+          "cuda",
+          "dubbing",
+          "elevenlabs-alternative",
+          "huggingface",
+          "local-first",
+          "mlx",
+          "omnivoice-studio",
+          "speech-to-text",
+          "text-to-speech",
+          "transcription",
+          "translate",
+          "tts",
+          "voice-ai",
+          "voice-cloning",
+          "voice-generation",
+          "voicestudio",
+          "workflow"
+        ],
+        "forks": 14449,
+        "stars_24h": 826
+      }
+    ],
     "6month": [
       {
+        "name": "mattpocock/skills",
+        "stars": 348097,
+        "growth": 214104,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "forks": 29568,
+        "stars_24h": 904
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 338412,
+        "growth": 107054,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "forks": 30200,
+        "stars_24h": 589
+      },
+      {
         "name": "shiyu-coder/Kronos",
-        "stars": 49247,
-        "growth": 19239,
+        "stars": 49401,
+        "growth": 19393,
         "description": "Kronos: A Foundation Model for the Language of Financial Markets",
         "language": "Python",
         "topics": [],
-        "forks": 8259,
-        "stars_24h": 352
+        "forks": 8273,
+        "stars_24h": 109
       }
     ],
-    "9month": [],
+    "9month": [
+      {
+        "name": "NousResearch/hermes-agent",
+        "stars": 272897,
+        "growth": 261213,
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "forks": 62540,
+        "stars_24h": 671
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 338412,
+        "growth": 236674,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "forks": 30200,
+        "stars_24h": 589
+      },
+      {
+        "name": "microsoft/markitdown",
+        "stars": 202091,
+        "growth": 110709,
+        "description": "Python tool for converting files and office documents to Markdown.",
+        "language": "Python",
+        "topics": [
+          "autogen",
+          "autogen-extension",
+          "langchain",
+          "markdown",
+          "microsoft-office",
+          "openai",
+          "pdf"
+        ],
+        "forks": 15488,
+        "stars_24h": 299
+      }
+    ],
     "yearly": []
   },
   "meta": {
