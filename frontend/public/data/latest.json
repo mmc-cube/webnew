@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-15",
-  "generated_at": "2026-12-17T06:44:55.563699",
+  "date": "2026-12-16",
+  "generated_at": "2026-12-18T06:00:03.116314",
   "brief": [
     {
-      "conclusion": "BitterSecurity/Decepticon 24h +2614 stars — Autonomous Hacking Agent for Red Team",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 18,279",
+      "conclusion": "BitterSecurity/Decepticon 24h +1419 stars — Autonomous Hacking Agent for Red Team",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 19,396",
       "evidence_urls": [
         "https://github.com/BitterSecurity/Decepticon"
       ],
       "category": "github"
     },
     {
-      "conclusion": "heygen-com/hyperframes 24h +2118 stars — Open-source AI video editor: edit your own footage, or creat",
-      "why_hot": "新项目爆发，语言: TypeScript，总 stars: 109,019",
+      "conclusion": "mattpocock/skills 24h +1347 stars — Skills for Real Engineers. Straight from my .agents director",
+      "why_hot": "新项目爆发，语言: Shell，总 stars: 351,135",
       "evidence_urls": [
-        "https://github.com/heygen-com/hyperframes"
+        "https://github.com/mattpocock/skills"
       ],
       "category": "github"
     },
     {
-      "conclusion": "mattpocock/skills 24h +1313 stars — Skills for Real Engineers. Straight from my .agents director",
-      "why_hot": "新项目爆发，语言: Shell，总 stars: 349,966",
+      "conclusion": "shanraisshan/claude-code-best-practice 24h +1265 stars — from vibe coding to agentic engineering - practice makes cla",
+      "why_hot": "新项目爆发，语言: HTML，总 stars: 72,783",
       "evidence_urls": [
-        "https://github.com/mattpocock/skills"
+        "https://github.com/shanraisshan/claude-code-best-practice"
       ],
       "category": "github"
     },
@@ -49,9 +49,9 @@
       "name": "openai/plugins",
       "owner": "openai",
       "description": "OpenAI Plugins",
-      "stars": 10437,
-      "forks": 1282,
-      "stars_24h": 620,
+      "stars": 11516,
+      "forks": 1354,
+      "stars_24h": 1248,
       "created_at": "2026-03-04T21:52:32+00:00",
       "language": "JavaScript",
       "topics": [],
@@ -62,83 +62,36 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 61,
-      "open_issues": 98
+      "watchers": 71,
+      "open_issues": 105
     },
     {
-      "name": "danieldaeschle/rusty-teams",
-      "owner": "danieldaeschle",
-      "description": "A fast, native Microsoft Teams chat client.",
-      "stars": 2742,
-      "forks": 297,
-      "stars_24h": 825,
-      "created_at": "2026-10-07T16:00:48+00:00",
-      "language": "Rust",
-      "topics": [
-        "artcraft",
-        "gpui",
-        "ms-teams",
-        "rust"
-      ],
+      "name": "mattpocock/skills",
+      "owner": "mattpocock",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 351135,
+      "forks": 29772,
+      "stars_24h": 1347,
+      "created_at": "2026-02-03T11:15:53+00:00",
+      "language": "Shell",
+      "topics": [],
       "readme_summary": "",
       "relevance_tags": [
-        "tooling"
+        "coding agent"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 14,
-      "open_issues": 276
-    },
-    {
-      "name": "heygen-com/hyperframes",
-      "owner": "heygen-com",
-      "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-      "stars": 109019,
-      "forks": 10161,
-      "stars_24h": 2118,
-      "created_at": "2026-03-10T01:51:06+00:00",
-      "language": "TypeScript",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "ai-agents",
-        "ai-video",
-        "ai-video-editor",
-        "animation",
-        "claude-code",
-        "ffmpeg",
-        "gsap",
-        "html",
-        "html-to-video",
-        "mcp",
-        "motion-graphics",
-        "puppeteer",
-        "remotion-alternative",
-        "rendering",
-        "typescript",
-        "video-editing",
-        "video-editor",
-        "video-generation"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
-        "IDE"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 243,
-      "open_issues": 329
+      "watchers": 1756,
+      "open_issues": 229
     },
     {
       "name": "shanraisshan/claude-code-best-practice",
       "owner": "shanraisshan",
       "description": "from vibe coding to agentic engineering - practice makes claude perfect",
-      "stars": 71637,
-      "forks": 7048,
-      "stars_24h": 753,
+      "stars": 72783,
+      "forks": 7112,
+      "stars_24h": 1265,
       "created_at": "2025-10-31T14:15:28+00:00",
       "language": "HTML",
       "topics": [
@@ -171,113 +124,48 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 505,
-      "open_issues": 63
+      "watchers": 507,
+      "open_issues": 70
     },
     {
-      "name": "mattpocock/skills",
-      "owner": "mattpocock",
-      "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 349966,
-      "forks": 29679,
-      "stars_24h": 1313,
-      "created_at": "2026-02-03T11:15:53+00:00",
-      "language": "Shell",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 1750,
-      "open_issues": 228
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "owner": "BitterSecurity",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "stars": 18279,
-      "forks": 3140,
-      "stars_24h": 2614,
-      "created_at": "2025-06-06T12:55:02+00:00",
+      "name": "google-gemini/gemini-skills",
+      "owner": "google-gemini",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": 6154,
+      "forks": 652,
+      "stars_24h": 265,
+      "created_at": "2026-02-06T04:17:28+00:00",
       "language": "Python",
       "topics": [
-        "agent",
-        "ai",
-        "ai-penetration-testing",
-        "autonomous-exploit-testing",
-        "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 95,
-      "open_issues": 92
-    },
-    {
-      "name": "Zaneris/passenger",
-      "owner": "Zaneris",
-      "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
-      "stars": 1973,
-      "forks": 143,
-      "stars_24h": 523,
-      "created_at": "2026-10-11T23:52:13+00:00",
-      "language": "C#",
-      "topics": [
-        "avalonia",
-        "csharp",
-        "debugger",
-        "dotnet",
-        "ide",
-        "mcp",
-        "profiler",
-        "roslyn"
+        "gemini",
+        "gemini-api",
+        "skills"
       ],
       "readme_summary": "",
       "relevance_tags": [
         "coding agent",
-        "IDE",
         "tooling"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 23,
-      "open_issues": 169
+      "watchers": 63,
+      "open_issues": 24
     },
     {
-      "name": "horizon-rust/horizon",
-      "owner": "horizon-rust",
-      "description": "Minecraft 26.3 rewritten in Rust.",
-      "stars": 14956,
-      "forks": 2520,
-      "stars_24h": 1040,
-      "created_at": "2026-10-03T17:08:48+00:00",
+      "name": "danieldaeschle/rusty-teams",
+      "owner": "danieldaeschle",
+      "description": "A fast, native Microsoft Teams chat client.",
+      "stars": 3122,
+      "forks": 332,
+      "stars_24h": 670,
+      "created_at": "2026-10-07T16:00:48+00:00",
       "language": "Rust",
       "topics": [
-        "game-engine",
-        "gamedev",
-        "linux",
-        "minecraft",
-        "minecraft-java",
-        "reimplementation",
-        "rust",
-        "voxel",
-        "vulkan",
-        "wgpu"
+        "artcraft",
+        "gpui",
+        "ms-teams",
+        "rust"
       ],
       "readme_summary": "",
       "relevance_tags": [
@@ -286,101 +174,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 70,
-      "open_issues": 1229
-    },
-    {
-      "name": "jamwithai/production-agentic-rag-course",
-      "owner": "jamwithai",
-      "description": "",
-      "stars": 11033,
-      "forks": 2364,
-      "stars_24h": 173,
-      "created_at": "2025-08-06T19:52:50+00:00",
-      "language": "Python",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 94,
-      "open_issues": 33
-    },
-    {
-      "name": "vllm-project/vllm-ascend",
-      "owner": "vllm-project",
-      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
-      "stars": 3411,
-      "forks": 3056,
-      "stars_24h": 6,
-      "created_at": "2025-01-29T10:44:12+00:00",
-      "language": "Python",
-      "topics": [
-        "inference",
-        "llm",
-        "llm-serving",
-        "llmops",
-        "mlops",
-        "model-serving",
-        "transformer",
-        "vllm"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 50,
-      "open_issues": 5597
-    },
-    {
-      "name": "aquasecurity/trivy",
-      "owner": "aquasecurity",
-      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
-      "stars": 40581,
-      "forks": 1073,
-      "stars_24h": 48,
-      "created_at": "2019-04-11T01:01:07+00:00",
-      "language": "Go",
-      "topics": [
-        "containers",
-        "devsecops",
-        "docker",
-        "go",
-        "golang",
-        "hacktoberfest",
-        "iac",
-        "infrastructure-as-code",
-        "kubernetes",
-        "misconfiguration",
-        "security",
-        "security-tools",
-        "vulnerability",
-        "vulnerability-detection",
-        "vulnerability-scanners"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 229,
-      "open_issues": 386
+      "watchers": 14,
+      "open_issues": 309
     },
     {
       "name": "gofiber/fiber",
       "owner": "gofiber",
       "description": "⚡️ Express inspired web framework written in Go",
-      "stars": 40773,
-      "forks": 2240,
-      "stars_24h": 33,
+      "stars": 41027,
+      "forks": 2252,
+      "stars_24h": 385,
       "created_at": "2020-01-16T03:59:20+00:00",
       "language": "Go",
       "topics": [
@@ -408,109 +211,180 @@
       "trending_days": 1,
       "trend_status": "new",
       "watchers": 298,
-      "open_issues": 27
+      "open_issues": 20
     },
     {
-      "name": "beenuar/AiSOC",
-      "owner": "beenuar",
-      "description": "Open-source AI Security Operations Center: alert fusion, LLM-agent triage, MITRE ATT&CK investigation, and a replayable decision ledger for every agent step. Self-hostable, runs with no API keys, AGPL-3.0 licensed. Ships an MCP server for Claude, Cursor and Continue.",
-      "stars": 9045,
-      "forks": 1005,
-      "stars_24h": 54,
-      "created_at": "2026-05-02T03:30:19+00:00",
+      "name": "commaai/openpilot",
+      "owner": "commaai",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "stars": 65493,
+      "forks": 11588,
+      "stars_24h": 218,
+      "created_at": "2016-11-24T01:33:30+00:00",
       "language": "Python",
       "topics": [
-        "agentic-ai",
-        "ai-security",
-        "alert-triage",
-        "blue-team",
-        "cybersecurity",
-        "detection-engineering",
-        "incident-response",
-        "langgraph",
-        "llm-agents",
-        "mcp",
-        "mitre-attack",
-        "model-context-protocol",
-        "purple-team",
-        "security-operations",
-        "self-hosted",
-        "siem",
-        "soar",
-        "soc",
-        "threat-detection",
-        "threat-intelligence"
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
       ],
       "readme_summary": "",
       "relevance_tags": [
-        "coding agent",
-        "IDE"
+        "tooling"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 381,
-      "open_issues": 25
+      "watchers": 1324,
+      "open_issues": 209
     },
     {
-      "name": "wshobson/agents",
-      "owner": "wshobson",
-      "description": "Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.",
-      "stars": 43859,
-      "forks": 4639,
-      "stars_24h": 221,
-      "created_at": "2025-07-24T23:28:14+00:00",
-      "language": "Python",
+      "name": "aquasecurity/trivy",
+      "owner": "aquasecurity",
+      "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+      "stars": 40888,
+      "forks": 1083,
+      "stars_24h": 369,
+      "created_at": "2019-04-11T01:01:07+00:00",
+      "language": "Go",
       "topics": [
-        "agent-skills",
-        "agentic-ai",
-        "ai-agents",
-        "anthropic",
-        "antigravity",
-        "claude",
-        "claude-code",
-        "claude-code-marketplace",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "coding-agents",
-        "cursor",
-        "cursor-rules",
-        "github-copilot",
+        "containers",
+        "devsecops",
+        "docker",
+        "go",
+        "golang",
+        "hacktoberfest",
+        "iac",
+        "infrastructure-as-code",
+        "kubernetes",
+        "misconfiguration",
+        "security",
+        "security-tools",
+        "vulnerability",
+        "vulnerability-detection",
+        "vulnerability-scanners"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 229,
+      "open_issues": 384
+    },
+    {
+      "name": "Zaneris/passenger",
+      "owner": "Zaneris",
+      "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+      "stars": 2209,
+      "forks": 155,
+      "stars_24h": 386,
+      "created_at": "2026-10-11T23:52:13+00:00",
+      "language": "C#",
+      "topics": [
+        "avalonia",
+        "csharp",
+        "debugger",
+        "dotnet",
+        "ide",
         "mcp",
-        "multi-agent",
-        "opencode",
-        "pi-coding-agent",
-        "subagents"
+        "profiler",
+        "roslyn"
       ],
       "readme_summary": "",
       "relevance_tags": [
         "coding agent",
         "IDE",
-        "eval",
         "tooling"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 312,
-      "open_issues": 11
+      "watchers": 24,
+      "open_issues": 181
     },
     {
-      "name": "wagtail/wagtail",
-      "owner": "wagtail",
-      "description": "A Django content management system focused on flexibility and user experience",
-      "stars": 20781,
-      "forks": 4771,
-      "stars_24h": 9,
-      "created_at": "2014-02-03T12:41:59+00:00",
+      "name": "BitterSecurity/Decepticon",
+      "owner": "BitterSecurity",
+      "description": "Autonomous Hacking Agent for Red Team",
+      "stars": 19396,
+      "forks": 3266,
+      "stars_24h": 1419,
+      "created_at": "2025-06-06T12:55:02+00:00",
       "language": "Python",
       "topics": [
-        "cms",
-        "django",
-        "hacktoberfest",
-        "python",
-        "wagtail"
+        "agent",
+        "ai",
+        "ai-penetration-testing",
+        "autonomous-exploit-testing",
+        "cybersecurity",
+        "generative-ai",
+        "hacking",
+        "langchain",
+        "langgraph",
+        "llm",
+        "pentest",
+        "pentesting"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 100,
+      "open_issues": 92
+    },
+    {
+      "name": "obra/superpowers",
+      "owner": "obra",
+      "description": "An agentic skills framework & software development methodology that works.",
+      "stars": 339932,
+      "forks": 30265,
+      "stars_24h": 571,
+      "created_at": "2025-10-09T19:45:18+00:00",
+      "language": "Shell",
+      "topics": [
+        "ai",
+        "brainstorming",
+        "coding",
+        "obra",
+        "sdlc",
+        "skills",
+        "subagent-driven-development",
+        "superpowers"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 1208,
+      "open_issues": 238
+    },
+    {
+      "name": "vllm-project/vllm-ascend",
+      "owner": "vllm-project",
+      "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+      "stars": 3454,
+      "forks": 3072,
+      "stars_24h": 136,
+      "created_at": "2025-01-29T10:44:12+00:00",
+      "language": "Python",
+      "topics": [
+        "inference",
+        "llm",
+        "llm-serving",
+        "llmops",
+        "mlops",
+        "model-serving",
+        "transformer",
+        "vllm"
       ],
       "readme_summary": "",
       "relevance_tags": [
@@ -519,8 +393,78 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 363,
-      "open_issues": 1033
+      "watchers": 51,
+      "open_issues": 5732
+    },
+    {
+      "name": "anthropics/knowledge-work-plugins",
+      "owner": "anthropics",
+      "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
+      "stars": 38397,
+      "forks": 4336,
+      "stars_24h": 78,
+      "created_at": "2026-01-23T20:11:54+00:00",
+      "language": "Python",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 247,
+      "open_issues": 200
+    },
+    {
+      "name": "MemPalace/mempalace",
+      "owner": "MemPalace",
+      "description": "The best-benchmarked open-source AI memory system. And it's free.",
+      "stars": 60989,
+      "forks": 7692,
+      "stars_24h": 20,
+      "created_at": "2026-04-05T01:12:07+00:00",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "chromadb",
+        "llm",
+        "mcp",
+        "memory",
+        "python"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "eval"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 309,
+      "open_issues": 756
+    },
+    {
+      "name": "Wan-Video/Wan2.1",
+      "owner": "Wan-Video",
+      "description": "Wan: Open and Advanced Large-Scale Video Generative Models",
+      "stars": 17731,
+      "forks": 4297,
+      "stars_24h": 51,
+      "created_at": "2025-02-25T11:49:33+00:00",
+      "language": "Python",
+      "topics": [
+        "aigc",
+        "videogeneration"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "IDE"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 168,
+      "open_issues": 402
     }
   ],
   "github_new": [],
@@ -559,26 +503,86 @@
   ],
   "markets": [
     {
-      "title": "Will Avengers: Doomsday be the top grossing movie of 2026?",
-      "summary": "This market will resolve according to the title of the film with the highest 2026 gross according to the \"Gross\" column ",
-      "volume": "$704,579",
+      "title": "W50 Tauranga: Yuki Naito vs Astra Sharma",
+      "summary": "This market refers to the tennis match between Yuki Naito and Astra Sharma in the W50 Tauranga, Main Draw, originally sc",
+      "volume": "$381,888",
       "odds_change": null,
-      "url": "https://polymarket.com/event/will-avengers-doomsday-be-the-top-grossing-movie-of-2026"
+      "url": "https://polymarket.com/event/itf-naito1-sharma4-2026-12-18"
     },
     {
-      "title": "Will the US confirm that aliens exist before 2027?",
-      "summary": "This market will resolve to \"Yes\" if the President of the United States, any member of the Cabinet of the United States,",
-      "volume": "$568,094",
+      "title": "Trump out as President before 2027?",
+      "summary": "This market will resolve to “Yes” if Donald Trump resigns or is removed as President or otherwise ceases to be the Presi",
+      "volume": "$284,498",
       "odds_change": null,
-      "url": "https://polymarket.com/event/will-the-us-confirm-that-aliens-exist-before-2027-789-924-249"
+      "url": "https://polymarket.com/event/trump-out-as-president-before-2027"
     }
   ],
   "leaderboards": {
     "daily": [
       {
+        "name": "obra/superpowers",
+        "stars": 339932,
+        "growth": 1520,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "forks": 30265,
+        "stars_24h": 571
+      },
+      {
+        "name": "mattpocock/skills",
+        "stars": 351135,
+        "growth": 1169,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "forks": 29772,
+        "stars_24h": 1347
+      },
+      {
+        "name": "shanraisshan/claude-code-best-practice",
+        "stars": 72783,
+        "growth": 1146,
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "topics": [
+          "agentic-ai",
+          "agentic-coding",
+          "agentic-engineering",
+          "agentic-workflow",
+          "ai",
+          "ai-agents",
+          "anthropic",
+          "best-practices",
+          "boris",
+          "claude",
+          "claude-ai",
+          "claude-code",
+          "claude-code-agents",
+          "claude-code-best-practices",
+          "claude-code-commands",
+          "claude-code-skills",
+          "context-engineering",
+          "pakistan",
+          "pakistani-developer",
+          "vibe-coding"
+        ],
+        "forks": 7112,
+        "stars_24h": 1265
+      },
+      {
         "name": "BitterSecurity/Decepticon",
-        "stars": 18279,
-        "growth": 2677,
+        "stars": 19396,
+        "growth": 1117,
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
         "topics": [
@@ -595,85 +599,23 @@
           "pentest",
           "pentesting"
         ],
-        "forks": 3140,
-        "stars_24h": 2614
-      },
-      {
-        "name": "heygen-com/hyperframes",
-        "stars": 109019,
-        "growth": 2582,
-        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-        "language": "TypeScript",
-        "topics": [
-          "agent-skills",
-          "ai",
-          "ai-agents",
-          "ai-video",
-          "ai-video-editor",
-          "animation",
-          "claude-code",
-          "ffmpeg",
-          "gsap",
-          "html",
-          "html-to-video",
-          "mcp",
-          "motion-graphics",
-          "puppeteer",
-          "remotion-alternative",
-          "rendering",
-          "typescript",
-          "video-editing",
-          "video-editor",
-          "video-generation"
-        ],
-        "forks": 10161,
-        "stars_24h": 2118
-      },
-      {
-        "name": "mattpocock/skills",
-        "stars": 349966,
-        "growth": 1869,
-        "description": "Skills for Real Engineers. Straight from my .agents directory.",
-        "language": "Shell",
-        "topics": [],
-        "forks": 29679,
-        "stars_24h": 1313
+        "forks": 3266,
+        "stars_24h": 1419
       },
       {
         "name": "openai/plugins",
-        "stars": 10437,
-        "growth": 1357,
+        "stars": 11516,
+        "growth": 1079,
         "description": "OpenAI Plugins",
         "language": "JavaScript",
         "topics": [],
-        "forks": 1282,
-        "stars_24h": 620
-      },
-      {
-        "name": "horizon-rust/horizon",
-        "stars": 14956,
-        "growth": 1133,
-        "description": "Minecraft 26.3 rewritten in Rust.",
-        "language": "Rust",
-        "topics": [
-          "game-engine",
-          "gamedev",
-          "linux",
-          "minecraft",
-          "minecraft-java",
-          "reimplementation",
-          "rust",
-          "voxel",
-          "vulkan",
-          "wgpu"
-        ],
-        "forks": 2520,
-        "stars_24h": 1040
+        "forks": 1354,
+        "stars_24h": 1248
       },
       {
         "name": "danieldaeschle/rusty-teams",
-        "stars": 2742,
-        "growth": 1027,
+        "stars": 3122,
+        "growth": 380,
         "description": "A fast, native Microsoft Teams chat client.",
         "language": "Rust",
         "topics": [
@@ -682,95 +624,13 @@
           "ms-teams",
           "rust"
         ],
-        "forks": 297,
-        "stars_24h": 825
-      }
-    ],
-    "weekly": [
-      {
-        "name": "mattpocock/skills",
-        "stars": 349966,
-        "growth": 9209,
-        "description": "Skills for Real Engineers. Straight from my .agents directory.",
-        "language": "Shell",
-        "topics": [],
-        "forks": 29679,
-        "stars_24h": 1313
+        "forks": 332,
+        "stars_24h": 670
       },
-      {
-        "name": "BitterSecurity/Decepticon",
-        "stars": 18279,
-        "growth": 8783,
-        "description": "Autonomous Hacking Agent for Red Team",
-        "language": "Python",
-        "topics": [
-          "agent",
-          "ai",
-          "ai-penetration-testing",
-          "autonomous-exploit-testing",
-          "cybersecurity",
-          "generative-ai",
-          "hacking",
-          "langchain",
-          "langgraph",
-          "llm",
-          "pentest",
-          "pentesting"
-        ],
-        "forks": 3140,
-        "stars_24h": 2614
-      }
-    ],
-    "monthly": [],
-    "3month": [],
-    "6month": [
-      {
-        "name": "mattpocock/skills",
-        "stars": 349966,
-        "growth": 211492,
-        "description": "Skills for Real Engineers. Straight from my .agents directory.",
-        "language": "Shell",
-        "topics": [],
-        "forks": 29679,
-        "stars_24h": 1313
-      },
-      {
-        "name": "heygen-com/hyperframes",
-        "stars": 109019,
-        "growth": 78833,
-        "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
-        "language": "TypeScript",
-        "topics": [
-          "agent-skills",
-          "ai",
-          "ai-agents",
-          "ai-video",
-          "ai-video-editor",
-          "animation",
-          "claude-code",
-          "ffmpeg",
-          "gsap",
-          "html",
-          "html-to-video",
-          "mcp",
-          "motion-graphics",
-          "puppeteer",
-          "remotion-alternative",
-          "rendering",
-          "typescript",
-          "video-editing",
-          "video-editor",
-          "video-generation"
-        ],
-        "forks": 10161,
-        "stars_24h": 2118
-      }
-    ],
-    "9month": [
       {
         "name": "aquasecurity/trivy",
-        "stars": 40581,
-        "growth": 7178,
+        "stars": 40888,
+        "growth": 307,
         "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
         "language": "Go",
         "topics": [
@@ -790,18 +650,239 @@
           "vulnerability-detection",
           "vulnerability-scanners"
         ],
-        "forks": 1073,
-        "stars_24h": 48
+        "forks": 1083,
+        "stars_24h": 369
       },
       {
-        "name": "jamwithai/production-agentic-rag-course",
-        "stars": 11033,
-        "growth": 6186,
-        "description": "",
+        "name": "gofiber/fiber",
+        "stars": 41027,
+        "growth": 254,
+        "description": "⚡️ Express inspired web framework written in Go",
+        "language": "Go",
+        "topics": [
+          "express",
+          "expressjs",
+          "fast",
+          "fiber",
+          "flexible",
+          "framework",
+          "friendly",
+          "go",
+          "golang",
+          "hacktoberfest",
+          "hacktoberfest2020",
+          "nodejs",
+          "performance",
+          "rest-api",
+          "web"
+        ],
+        "forks": 2252,
+        "stars_24h": 385
+      },
+      {
+        "name": "Zaneris/passenger",
+        "stars": 2209,
+        "growth": 236,
+        "description": "A free, open-source IDE for C# and .NET on Windows, macOS and Linux: step back debugging, Hot Reload, a CPU and memory profiler, database tools, live XAML previews, Godot games, Aspire and containers, and tools your AI coding agent can use.",
+        "language": "C#",
+        "topics": [
+          "avalonia",
+          "csharp",
+          "debugger",
+          "dotnet",
+          "ide",
+          "mcp",
+          "profiler",
+          "roslyn"
+        ],
+        "forks": 155,
+        "stars_24h": 386
+      },
+      {
+        "name": "vllm-project/vllm-ascend",
+        "stars": 3454,
+        "growth": 43,
+        "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+        "language": "Python",
+        "topics": [
+          "inference",
+          "llm",
+          "llm-serving",
+          "llmops",
+          "mlops",
+          "model-serving",
+          "transformer",
+          "vllm"
+        ],
+        "forks": 3072,
+        "stars_24h": 136
+      }
+    ],
+    "weekly": [
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 19396,
+        "growth": 9900,
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ],
+        "forks": 3266,
+        "stars_24h": 1419
+      }
+    ],
+    "monthly": [
+      {
+        "name": "obra/superpowers",
+        "stars": 339932,
+        "growth": 20358,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "forks": 30265,
+        "stars_24h": 571
+      }
+    ],
+    "3month": [
+      {
+        "name": "anthropics/knowledge-work-plugins",
+        "stars": 38397,
+        "growth": 13469,
+        "description": "Open source repository of plugins primarily intended for knowledge workers to use in Claude Cowork",
         "language": "Python",
         "topics": [],
-        "forks": 2364,
-        "stars_24h": 173
+        "forks": 4336,
+        "stars_24h": 78
+      }
+    ],
+    "6month": [
+      {
+        "name": "mattpocock/skills",
+        "stars": 351135,
+        "growth": 212661,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "forks": 29772,
+        "stars_24h": 1347
+      },
+      {
+        "name": "obra/superpowers",
+        "stars": 339932,
+        "growth": 106408,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "forks": 30265,
+        "stars_24h": 571
+      },
+      {
+        "name": "shanraisshan/claude-code-best-practice",
+        "stars": 72783,
+        "growth": 13139,
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "topics": [
+          "agentic-ai",
+          "agentic-coding",
+          "agentic-engineering",
+          "agentic-workflow",
+          "ai",
+          "ai-agents",
+          "anthropic",
+          "best-practices",
+          "boris",
+          "claude",
+          "claude-ai",
+          "claude-code",
+          "claude-code-agents",
+          "claude-code-best-practices",
+          "claude-code-commands",
+          "claude-code-skills",
+          "context-engineering",
+          "pakistan",
+          "pakistani-developer",
+          "vibe-coding"
+        ],
+        "forks": 7112,
+        "stars_24h": 1265
+      }
+    ],
+    "9month": [
+      {
+        "name": "obra/superpowers",
+        "stars": 339932,
+        "growth": 238194,
+        "description": "An agentic skills framework & software development methodology that works.",
+        "language": "Shell",
+        "topics": [
+          "ai",
+          "brainstorming",
+          "coding",
+          "obra",
+          "sdlc",
+          "skills",
+          "subagent-driven-development",
+          "superpowers"
+        ],
+        "forks": 30265,
+        "stars_24h": 571
+      },
+      {
+        "name": "aquasecurity/trivy",
+        "stars": 40888,
+        "growth": 7187,
+        "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+        "language": "Go",
+        "topics": [
+          "containers",
+          "devsecops",
+          "docker",
+          "go",
+          "golang",
+          "hacktoberfest",
+          "iac",
+          "infrastructure-as-code",
+          "kubernetes",
+          "misconfiguration",
+          "security",
+          "security-tools",
+          "vulnerability",
+          "vulnerability-detection",
+          "vulnerability-scanners"
+        ],
+        "forks": 1083,
+        "stars_24h": 369
       }
     ],
     "yearly": []
