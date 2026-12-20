@@ -1,0 +1,706 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-20T05:45:54.435885",
+  "brief": [
+    {
+      "conclusion": "Leonxlnx/cinetic 24h +1319 stars — Cinematic launch films and motion design from code, directed",
+      "why_hot": "新项目爆发，语言: TypeScript，总 stars: 5,589",
+      "evidence_urls": [
+        "https://github.com/Leonxlnx/cinetic"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "mattpocock/skills 24h +1170 stars — Skills for Real Engineers. Straight from my .agents director",
+      "why_hot": "新项目爆发，语言: Shell，总 stars: 353,211",
+      "evidence_urls": [
+        "https://github.com/mattpocock/skills"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "fastrepl/anarlog 24h +595 stars — Open-source, local-first AI notepad for private meetings. Bo",
+      "why_hot": "新项目爆发，语言: Rust，总 stars: 11,192",
+      "evidence_urls": [
+        "https://github.com/fastrepl/anarlog"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "[Galxe] Lendary Early Bird Quest: Join the LRY Waitlist & Win USD 750（0成本）",
+      "why_hot": "来自 Lendary 的热门活动",
+      "evidence_urls": [
+        "https://galxe.com/XsyfqLi8K9bLmTSWRbbnkK"
+      ],
+      "category": "web3"
+    },
+    {
+      "conclusion": "[Galxe] Breath20: 3,000 whitelist spots（0成本）",
+      "why_hot": "来自 BreathFi20 的热门活动",
+      "evidence_urls": [
+        "https://galxe.com/hnWEbSJL7KoqxDzPyGr3Bs"
+      ],
+      "category": "web3"
+    }
+  ],
+  "top_tweets": [],
+  "github_trending": [
+    {
+      "name": "google/GNM",
+      "owner": "google",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": 3183,
+      "forks": 297,
+      "stars_24h": 351,
+      "created_at": "2026-03-23T14:54:38+00:00",
+      "language": "Python",
+      "topics": [
+        "3dmm",
+        "digital-human",
+        "gnm",
+        "parametric-model"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 49,
+      "open_issues": 45
+    },
+    {
+      "name": "Leonxlnx/cinetic",
+      "owner": "Leonxlnx",
+      "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+      "stars": 5589,
+      "forks": 361,
+      "stars_24h": 1319,
+      "created_at": "2026-09-28T22:57:22+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "agent-skills",
+        "claude-code",
+        "claude-skills",
+        "launch-video",
+        "motion-design",
+        "remotion"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "IDE"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 9,
+      "open_issues": 17
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "owner": "sickn33",
+      "description": "3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 52269,
+      "forks": 7601,
+      "stars_24h": 91,
+      "created_at": "2026-01-14T17:48:09+00:00",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-skills",
+        "codex-cli",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "developer-tools",
+        "gemini-cli",
+        "gemini-skills",
+        "kiro",
+        "mcp",
+        "skill-library"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "IDE",
+        "workflow",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 301,
+      "open_issues": 12
+    },
+    {
+      "name": "HiveForensics-AI/knolo-core",
+      "owner": "HiveForensics-AI",
+      "description": "The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.",
+      "stars": 522,
+      "forks": 280,
+      "stars_24h": 21,
+      "created_at": "2025-08-24T20:27:08+00:00",
+      "language": "JavaScript",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "deterministic-search",
+        "gemini-cli-extension",
+        "knolo",
+        "knowledge-bases",
+        "knowledge-sharing",
+        "llm",
+        "local-first-ai",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "multi-agent-systems",
+        "provenance",
+        "rag",
+        "retrieval-engineering",
+        "verifiable-ai"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "eval",
+        "RAG",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 56,
+      "open_issues": 1127
+    },
+    {
+      "name": "mattpocock/skills",
+      "owner": "mattpocock",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 353211,
+      "forks": 29939,
+      "stars_24h": 1170,
+      "created_at": "2026-02-03T11:15:53+00:00",
+      "language": "Shell",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 1762,
+      "open_issues": 230
+    },
+    {
+      "name": "commaai/openpilot",
+      "owner": "commaai",
+      "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+      "stars": 66263,
+      "forks": 11643,
+      "stars_24h": 382,
+      "created_at": "2016-11-24T01:33:30+00:00",
+      "language": "Python",
+      "topics": [
+        "advanced-driver-assistance-systems",
+        "driver-assistance-systems",
+        "robotics"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 1327,
+      "open_issues": 234
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "owner": "fastrepl",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars": 11192,
+      "forks": 910,
+      "stars_24h": 595,
+      "created_at": "2024-12-09T02:51:21+00:00",
+      "language": "Rust",
+      "topics": [
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust",
+        "sqlite",
+        "typescript",
+        "whisper"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 36,
+      "open_issues": 18
+    },
+    {
+      "name": "NVIDIA/physicsnemo",
+      "owner": "NVIDIA",
+      "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+      "stars": 4177,
+      "forks": 910,
+      "stars_24h": 304,
+      "created_at": "2023-01-26T20:34:45+00:00",
+      "language": "Python",
+      "topics": [
+        "cfd",
+        "deep-learning",
+        "machine-learning",
+        "nvidia-gpu",
+        "nvidia-warp",
+        "pde",
+        "physics",
+        "physics-ai",
+        "pytorch",
+        "scientific-machine-learning",
+        "sciml",
+        "structural-engineering",
+        "weather"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 65,
+      "open_issues": 160
+    },
+    {
+      "name": "antirez/ds4",
+      "owner": "antirez",
+      "description": "DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm",
+      "stars": 24904,
+      "forks": 2448,
+      "stars_24h": 77,
+      "created_at": "2026-05-06T17:17:05+00:00",
+      "language": "C",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 176,
+      "open_issues": 957
+    },
+    {
+      "name": "0x4m4/hexstrike-ai",
+      "owner": "0x4m4",
+      "description": "HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.",
+      "stars": 15846,
+      "forks": 3281,
+      "stars_24h": 299,
+      "created_at": "2025-07-10T17:53:18+00:00",
+      "language": "Python",
+      "topics": [
+        "0x4m4",
+        "ai",
+        "ai-agents",
+        "ai-cybersecurity",
+        "ai-hacking",
+        "ai-penetration-testing",
+        "ai-security-tool",
+        "artificial-intelligence",
+        "ctf-tools",
+        "generative-ai",
+        "hexstrike",
+        "kali-linux",
+        "kali-tools",
+        "llm",
+        "llm-integration",
+        "mcp",
+        "mcp-server",
+        "mcp-tools",
+        "pentesting",
+        "pentesting-tools"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "IDE",
+        "workflow",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 215,
+      "open_issues": 138
+    },
+    {
+      "name": "seemoo-lab/openhaystack",
+      "owner": "seemoo-lab",
+      "description": "Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.",
+      "stars": 15039,
+      "forks": 756,
+      "stars_24h": 128,
+      "created_at": "2021-02-22T13:23:06+00:00",
+      "language": "Swift",
+      "topics": [
+        "airtag",
+        "apple",
+        "bluetooth",
+        "find-my",
+        "location-tracker",
+        "macos",
+        "microbit",
+        "offline-finding",
+        "reverse-engineering"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 140,
+      "open_issues": 146
+    },
+    {
+      "name": "immich-app/immich",
+      "owner": "immich-app",
+      "description": "High performance self-hosted photo and video management solution.",
+      "stars": 122436,
+      "forks": 7961,
+      "stars_24h": 165,
+      "created_at": "2022-02-03T15:56:27+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "backup-tool",
+        "flutter",
+        "google-photos",
+        "google-photos-alternative",
+        "javascript",
+        "mobile-app",
+        "nestjs",
+        "nodejs",
+        "photo-gallery",
+        "photos",
+        "photos-management",
+        "self-hosted",
+        "svelte",
+        "sveltekit",
+        "typescript",
+        "videos"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "IDE",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 389,
+      "open_issues": 653
+    },
+    {
+      "name": "google-gemini/gemini-skills",
+      "owner": "google-gemini",
+      "description": "Skills for the Gemini API, SDK and model/agent interactions",
+      "stars": 7192,
+      "forks": 723,
+      "stars_24h": 464,
+      "created_at": "2026-02-06T04:17:28+00:00",
+      "language": "Python",
+      "topics": [
+        "gemini",
+        "gemini-api",
+        "skills"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 67,
+      "open_issues": 25
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "owner": "HKUDS",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars": 40818,
+      "forks": 6585,
+      "stars_24h": 78,
+      "created_at": "2026-04-01T09:52:20+00:00",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "python",
+        "quantitative-finance",
+        "trading"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 174,
+      "open_issues": 29
+    },
+    {
+      "name": "FlashML-org/FreeToken",
+      "owner": "FlashML-org",
+      "description": "FreeToken brings datacenter-scale model serving to your desktop. Run massive models locally, fast and efficiently.",
+      "stars": 18098,
+      "forks": 1797,
+      "stars_24h": 55,
+      "created_at": "2026-07-20T20:44:11+00:00",
+      "language": "Python",
+      "topics": [
+        "deepseek-v4",
+        "edge",
+        "glm",
+        "inference",
+        "minimax",
+        "moe",
+        "qwen",
+        "transformer"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 107,
+      "open_issues": 519
+    }
+  ],
+  "github_new": [],
+  "clusters": [],
+  "quests": [
+    {
+      "platform": "Galxe",
+      "title": "Lendary Early Bird Quest: Join the LRY Waitlist & Win USD 750",
+      "task_type": "测试网",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": 1795107540,
+      "url": "https://galxe.com/XsyfqLi8K9bLmTSWRbbnkK",
+      "note": "来自 Lendary 的热门活动"
+    },
+    {
+      "platform": "Galxe",
+      "title": "Breath20: 3,000 whitelist spots",
+      "task_type": "积分任务",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": null,
+      "url": "https://galxe.com/hnWEbSJL7KoqxDzPyGr3Bs",
+      "note": "来自 BreathFi20 的热门活动"
+    },
+    {
+      "platform": "Galxe",
+      "title": "Breath20: 3,000 whitelist spots",
+      "task_type": "积分任务",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": null,
+      "url": "https://galxe.com/hnWEbSJL7KoqxDzPyGr3Bs",
+      "note": "来自 BreathFi20 的热门活动"
+    }
+  ],
+  "markets": [
+    {
+      "title": "Texas Tech vs. Miami (FL)",
+      "summary": "This market refers to the college football game between Texas Tech and Miami (FL), originally scheduled for December 19,",
+      "volume": "$1,492,014",
+      "odds_change": null,
+      "url": "https://polymarket.com/event/cfb-txtech-mia-2026-12-19"
+    },
+    {
+      "title": "Spread: Miami (FL) (-7.5)",
+      "summary": "This market refers to the college football game between Texas Tech and Miami (FL), originally scheduled for December 19,",
+      "volume": "$728,704",
+      "odds_change": null,
+      "url": "https://polymarket.com/event/cfb-txtech-mia-2026-12-19-spread-home-7pt5"
+    }
+  ],
+  "leaderboards": {
+    "daily": [
+      {
+        "name": "Leonxlnx/cinetic",
+        "stars": 5589,
+        "growth": 1334,
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "topics": [
+          "agent-skills",
+          "claude-code",
+          "claude-skills",
+          "launch-video",
+          "motion-design",
+          "remotion"
+        ],
+        "forks": 361,
+        "stars_24h": 1319
+      },
+      {
+        "name": "mattpocock/skills",
+        "stars": 353211,
+        "growth": 959,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "forks": 29939,
+        "stars_24h": 1170
+      },
+      {
+        "name": "google-gemini/gemini-skills",
+        "stars": 7192,
+        "growth": 525,
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "language": "Python",
+        "topics": [
+          "gemini",
+          "gemini-api",
+          "skills"
+        ],
+        "forks": 723,
+        "stars_24h": 464
+      },
+      {
+        "name": "fastrepl/anarlog",
+        "stars": 11192,
+        "growth": 519,
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "topics": [
+          "ai-notetaker",
+          "byok",
+          "gpui",
+          "local-first",
+          "mcp",
+          "meeting-notes",
+          "notetaking",
+          "open-source",
+          "privacy",
+          "rust",
+          "sqlite",
+          "typescript",
+          "whisper"
+        ],
+        "forks": 910,
+        "stars_24h": 595
+      },
+      {
+        "name": "commaai/openpilot",
+        "stars": 66263,
+        "growth": 364,
+        "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+        "language": "Python",
+        "topics": [
+          "advanced-driver-assistance-systems",
+          "driver-assistance-systems",
+          "robotics"
+        ],
+        "forks": 11643,
+        "stars_24h": 382
+      },
+      {
+        "name": "NVIDIA/physicsnemo",
+        "stars": 4177,
+        "growth": 307,
+        "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+        "language": "Python",
+        "topics": [
+          "cfd",
+          "deep-learning",
+          "machine-learning",
+          "nvidia-gpu",
+          "nvidia-warp",
+          "pde",
+          "physics",
+          "physics-ai",
+          "pytorch",
+          "scientific-machine-learning",
+          "sciml",
+          "structural-engineering",
+          "weather"
+        ],
+        "forks": 910,
+        "stars_24h": 304
+      }
+    ],
+    "weekly": [
+      {
+        "name": "mattpocock/skills",
+        "stars": 353211,
+        "growth": 5114,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "forks": 29939,
+        "stars_24h": 1170
+      }
+    ],
+    "monthly": [],
+    "3month": [],
+    "6month": [
+      {
+        "name": "mattpocock/skills",
+        "stars": 353211,
+        "growth": 214737,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "forks": 29939,
+        "stars_24h": 1170
+      }
+    ],
+    "9month": [],
+    "yearly": []
+  },
+  "meta": {
+    "degraded": false,
+    "degraded_modules": [],
+    "message": ""
+  }
+}
