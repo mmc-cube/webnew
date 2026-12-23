@@ -1,0 +1,798 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-23T06:42:15.948976",
+  "brief": [
+    {
+      "conclusion": "NVIDIA/NOCA 24h +2518 stars — NVIDIA Open Computer Agent (NOCA): a computer-use agent and ",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 9,497",
+      "evidence_urls": [
+        "https://github.com/NVIDIA/NOCA"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "google/GNM 24h +2312 stars — An open ecosystem of parametric human models and perception ",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 8,482",
+      "evidence_urls": [
+        "https://github.com/google/GNM"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "openhackai/OpenHack 24h +1089 stars — The #1 Open Source Pentest Harness",
+      "why_hot": "新项目爆发，语言: TypeScript，总 stars: 5,210",
+      "evidence_urls": [
+        "https://github.com/openhackai/OpenHack"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "[Galxe] Lendary Early Bird Quest: Join the LRY Waitlist & Win USD 750（0成本）",
+      "why_hot": "来自 Lendary 的热门活动",
+      "evidence_urls": [
+        "https://galxe.com/XsyfqLi8K9bLmTSWRbbnkK"
+      ],
+      "category": "web3"
+    },
+    {
+      "conclusion": "[Galxe] Breath20: 3,000 whitelist spots（0成本）",
+      "why_hot": "来自 BreathFi20 的热门活动",
+      "evidence_urls": [
+        "https://galxe.com/hnWEbSJL7KoqxDzPyGr3Bs"
+      ],
+      "category": "web3"
+    }
+  ],
+  "top_tweets": [],
+  "github_trending": [
+    {
+      "name": "NVIDIA/NOCA",
+      "owner": "NVIDIA",
+      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+      "stars": 9497,
+      "forks": 812,
+      "stars_24h": 2518,
+      "created_at": "2026-07-21T22:04:12+00:00",
+      "language": "Python",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "workflow"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 33,
+      "open_issues": 78
+    },
+    {
+      "name": "google/GNM",
+      "owner": "google",
+      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+      "stars": 8482,
+      "forks": 766,
+      "stars_24h": 2312,
+      "created_at": "2026-03-23T14:54:38+00:00",
+      "language": "Python",
+      "topics": [
+        "3dmm",
+        "digital-human",
+        "gnm",
+        "parametric-model"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 77,
+      "open_issues": 71
+    },
+    {
+      "name": "deepseek-ai/3FS",
+      "owner": "deepseek-ai",
+      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
+      "stars": 12282,
+      "forks": 1297,
+      "stars_24h": 568,
+      "created_at": "2025-02-27T13:36:53+00:00",
+      "language": "C++",
+      "topics": [
+        "ai-infra",
+        "distributed-file-system",
+        "erasure-coding",
+        "kvcache",
+        "rdma"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 104,
+      "open_issues": 238
+    },
+    {
+      "name": "google/skills",
+      "owner": "google",
+      "description": "Agent Skills for Google products and technologies",
+      "stars": 26850,
+      "forks": 2235,
+      "stars_24h": 117,
+      "created_at": "2026-03-31T19:02:20+00:00",
+      "language": "Python",
+      "topics": [
+        "google",
+        "googlecloud",
+        "skills"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 166,
+      "open_issues": 57
+    },
+    {
+      "name": "sickn33/agentic-awesome-skills",
+      "owner": "sickn33",
+      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+      "stars": 54345,
+      "forks": 7787,
+      "stars_24h": 828,
+      "created_at": "2026-01-14T17:48:09+00:00",
+      "language": "Python",
+      "topics": [
+        "agent-skills",
+        "agentic-skills",
+        "ai-agent-skills",
+        "ai-agents",
+        "ai-coding",
+        "ai-workflows",
+        "antigravity",
+        "antigravity-skills",
+        "claude-code",
+        "claude-code-skills",
+        "codex-cli",
+        "codex-skills",
+        "cursor",
+        "cursor-skills",
+        "developer-tools",
+        "gemini-cli",
+        "gemini-skills",
+        "kiro",
+        "mcp",
+        "skill-library"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "IDE",
+        "workflow",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 303,
+      "open_issues": 14
+    },
+    {
+      "name": "HKUDS/Vibe-Trading",
+      "owner": "HKUDS",
+      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+      "stars": 42653,
+      "forks": 6763,
+      "stars_24h": 838,
+      "created_at": "2026-04-01T09:52:20+00:00",
+      "language": "Python",
+      "topics": [
+        "ai-agent",
+        "algorithmic-trading",
+        "backtesting",
+        "fintech",
+        "llm",
+        "mcp",
+        "multi-agent",
+        "python",
+        "quantitative-finance",
+        "trading"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 184,
+      "open_issues": 83
+    },
+    {
+      "name": "NVIDIA/garak",
+      "owner": "NVIDIA",
+      "description": "the LLM vulnerability scanner",
+      "stars": 12647,
+      "forks": 1883,
+      "stars_24h": 1025,
+      "created_at": "2023-05-10T18:52:16+00:00",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "llm-evaluation",
+        "llm-security",
+        "security-scanners",
+        "vulnerability-assessment"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "eval"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 75,
+      "open_issues": 729
+    },
+    {
+      "name": "google-research/harness2",
+      "owner": "google-research",
+      "description": "",
+      "stars": 32634,
+      "forks": 3219,
+      "stars_24h": 510,
+      "created_at": "2026-10-06T21:48:11+00:00",
+      "language": "Python",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 146,
+      "open_issues": 246
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "owner": "alibaba",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "stars": 60120,
+      "forks": 4658,
+      "stars_24h": 63,
+      "created_at": "2026-05-18T02:16:36+00:00",
+      "language": "Go",
+      "topics": [
+        "agent",
+        "agent-skills",
+        "code-review",
+        "code-review-assistant",
+        "harness",
+        "repository-level-context"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "workflow",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 168,
+      "open_issues": 311
+    },
+    {
+      "name": "openhackai/OpenHack",
+      "owner": "openhackai",
+      "description": "The #1 Open Source Pentest Harness",
+      "stars": 5210,
+      "forks": 802,
+      "stars_24h": 1089,
+      "created_at": "2026-05-23T06:52:21+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "agents",
+        "ai",
+        "cybersecurity",
+        "hacking",
+        "llm",
+        "pentest",
+        "sast",
+        "security"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 19,
+      "open_issues": 80
+    },
+    {
+      "name": "MengTo/Skills",
+      "owner": "MengTo",
+      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+      "stars": 13298,
+      "forks": 1399,
+      "stars_24h": 920,
+      "created_at": "2026-02-03T10:10:55+00:00",
+      "language": "HTML",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "IDE",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 53,
+      "open_issues": 25
+    },
+    {
+      "name": "1jehuang/jcode",
+      "owner": "1jehuang",
+      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+      "stars": 23806,
+      "forks": 2782,
+      "stars_24h": 338,
+      "created_at": "2026-01-05T09:43:36+00:00",
+      "language": "Rust",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-coding-agent",
+        "claude",
+        "cli",
+        "coding-agent",
+        "llm",
+        "mcp",
+        "openai",
+        "rust",
+        "terminal",
+        "tui"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "workflow"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 115,
+      "open_issues": 1251
+    },
+    {
+      "name": "twbs/bootstrap",
+      "owner": "twbs",
+      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
+      "stars": 175483,
+      "forks": 78585,
+      "stars_24h": 22,
+      "created_at": "2011-07-29T21:19:00+00:00",
+      "language": "JavaScript",
+      "topics": [
+        "bootstrap",
+        "css",
+        "css-framework",
+        "html",
+        "javascript",
+        "sass",
+        "scss"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 6593,
+      "open_issues": 334
+    },
+    {
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "owner": "nextlevelbuilder",
+      "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+      "stars": 167646,
+      "forks": 17533,
+      "stars_24h": 432,
+      "created_at": "2025-11-30T11:36:31+00:00",
+      "language": "Python",
+      "topics": [
+        "ai-skills",
+        "antigravity",
+        "claude",
+        "claude-code",
+        "codex",
+        "command-line",
+        "copilot",
+        "cursor-ai",
+        "html5",
+        "kiro",
+        "landing-page",
+        "mobile-ui",
+        "qoder",
+        "react",
+        "tailwindcss",
+        "trae",
+        "ui-design",
+        "uikit",
+        "windsurf-ai"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "IDE"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 628,
+      "open_issues": 101
+    },
+    {
+      "name": "fastrepl/anarlog",
+      "owner": "fastrepl",
+      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+      "stars": 13413,
+      "forks": 1014,
+      "stars_24h": 802,
+      "created_at": "2024-12-09T02:51:21+00:00",
+      "language": "Rust",
+      "topics": [
+        "ai-notetaker",
+        "byok",
+        "gpui",
+        "local-first",
+        "mcp",
+        "meeting-notes",
+        "notetaking",
+        "open-source",
+        "privacy",
+        "rust",
+        "sqlite",
+        "typescript",
+        "whisper"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 38,
+      "open_issues": 53
+    }
+  ],
+  "github_new": [],
+  "clusters": [],
+  "quests": [
+    {
+      "platform": "Galxe",
+      "title": "Lendary Early Bird Quest: Join the LRY Waitlist & Win USD 750",
+      "task_type": "测试网",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": 1795107540,
+      "url": "https://galxe.com/XsyfqLi8K9bLmTSWRbbnkK",
+      "note": "来自 Lendary 的热门活动"
+    },
+    {
+      "platform": "Galxe",
+      "title": "Breath20: 3,000 whitelist spots",
+      "task_type": "积分任务",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": null,
+      "url": "https://galxe.com/hnWEbSJL7KoqxDzPyGr3Bs",
+      "note": "来自 BreathFi20 的热门活动"
+    },
+    {
+      "platform": "Galxe",
+      "title": "Breath20: 3,000 whitelist spots",
+      "task_type": "积分任务",
+      "cost_tag": "0成本",
+      "risk_tag": "较低",
+      "deadline": null,
+      "url": "https://galxe.com/hnWEbSJL7KoqxDzPyGr3Bs",
+      "note": "来自 BreathFi20 的热门活动"
+    }
+  ],
+  "markets": [
+    {
+      "title": "Trump out as President before 2027?",
+      "summary": "This market will resolve to “Yes” if Donald Trump resigns or is removed as President or otherwise ceases to be the Presi",
+      "volume": "$450,720",
+      "odds_change": null,
+      "url": "https://polymarket.com/event/trump-out-as-president-before-2027"
+    },
+    {
+      "title": "Boxing: Jake Paul vs. Cédric Doumbé",
+      "summary": "This market will resolve to \"Paul\" if Jake Paul is officially declared the winner of the fight against Cédric Doumbé, sc",
+      "volume": "$418,890",
+      "odds_change": null,
+      "url": "https://polymarket.com/event/boxing-jake-paul-vs-cedric-doumbe"
+    }
+  ],
+  "leaderboards": {
+    "daily": [
+      {
+        "name": "google/GNM",
+        "stars": 8482,
+        "growth": 3716,
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "language": "Python",
+        "topics": [
+          "3dmm",
+          "digital-human",
+          "gnm",
+          "parametric-model"
+        ],
+        "forks": 766,
+        "stars_24h": 2312
+      },
+      {
+        "name": "Leonxlnx/cinetic",
+        "stars": 9436,
+        "growth": 2008,
+        "description": "",
+        "language": "",
+        "topics": [],
+        "forks": 0,
+        "stars_24h": 0
+      },
+      {
+        "name": "openhackai/OpenHack",
+        "stars": 5210,
+        "growth": 1987,
+        "description": "The #1 Open Source Pentest Harness",
+        "language": "TypeScript",
+        "topics": [
+          "agents",
+          "ai",
+          "cybersecurity",
+          "hacking",
+          "llm",
+          "pentest",
+          "sast",
+          "security"
+        ],
+        "forks": 802,
+        "stars_24h": 1089
+      },
+      {
+        "name": "debpalash/VoiceStudio",
+        "stars": 133605,
+        "growth": 1682,
+        "description": "",
+        "language": "",
+        "topics": [],
+        "forks": 0,
+        "stars_24h": 0
+      },
+      {
+        "name": "google-research/harness2",
+        "stars": 32634,
+        "growth": 1431,
+        "description": "",
+        "language": "Python",
+        "topics": [],
+        "forks": 3219,
+        "stars_24h": 510
+      },
+      {
+        "name": "fastrepl/anarlog",
+        "stars": 13413,
+        "growth": 1425,
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "topics": [
+          "ai-notetaker",
+          "byok",
+          "gpui",
+          "local-first",
+          "mcp",
+          "meeting-notes",
+          "notetaking",
+          "open-source",
+          "privacy",
+          "rust",
+          "sqlite",
+          "typescript",
+          "whisper"
+        ],
+        "forks": 1014,
+        "stars_24h": 802
+      },
+      {
+        "name": "sickn33/agentic-awesome-skills",
+        "stars": 54345,
+        "growth": 1355,
+        "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "language": "Python",
+        "topics": [
+          "agent-skills",
+          "agentic-skills",
+          "ai-agent-skills",
+          "ai-agents",
+          "ai-coding",
+          "ai-workflows",
+          "antigravity",
+          "antigravity-skills",
+          "claude-code",
+          "claude-code-skills",
+          "codex-cli",
+          "codex-skills",
+          "cursor",
+          "cursor-skills",
+          "developer-tools",
+          "gemini-cli",
+          "gemini-skills",
+          "kiro",
+          "mcp",
+          "skill-library"
+        ],
+        "forks": 7787,
+        "stars_24h": 828
+      },
+      {
+        "name": "1jehuang/jcode",
+        "stars": 23806,
+        "growth": 613,
+        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
+        "language": "Rust",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-coding-agent",
+          "claude",
+          "cli",
+          "coding-agent",
+          "llm",
+          "mcp",
+          "openai",
+          "rust",
+          "terminal",
+          "tui"
+        ],
+        "forks": 2782,
+        "stars_24h": 338
+      },
+      {
+        "name": "HiveForensics-AI/knolo-core",
+        "stars": 1272,
+        "growth": 315,
+        "description": "",
+        "language": "",
+        "topics": [],
+        "forks": 0,
+        "stars_24h": 0
+      }
+    ],
+    "weekly": [
+      {
+        "name": "Leonxlnx/cinetic",
+        "stars": 9436,
+        "growth": 5181,
+        "description": "",
+        "language": "",
+        "topics": [],
+        "forks": 0,
+        "stars_24h": 0
+      },
+      {
+        "name": "debpalash/VoiceStudio",
+        "stars": 133605,
+        "growth": 5178,
+        "description": "",
+        "language": "",
+        "topics": [],
+        "forks": 0,
+        "stars_24h": 0
+      },
+      {
+        "name": "google-research/harness2",
+        "stars": 32634,
+        "growth": 3640,
+        "description": "",
+        "language": "Python",
+        "topics": [],
+        "forks": 3219,
+        "stars_24h": 510
+      },
+      {
+        "name": "fastrepl/anarlog",
+        "stars": 13413,
+        "growth": 2740,
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "topics": [
+          "ai-notetaker",
+          "byok",
+          "gpui",
+          "local-first",
+          "mcp",
+          "meeting-notes",
+          "notetaking",
+          "open-source",
+          "privacy",
+          "rust",
+          "sqlite",
+          "typescript",
+          "whisper"
+        ],
+        "forks": 1014,
+        "stars_24h": 802
+      }
+    ],
+    "monthly": [
+      {
+        "name": "affaan-m/ECC",
+        "stars": 326451,
+        "growth": 19649,
+        "description": "",
+        "language": "",
+        "topics": [],
+        "forks": 0,
+        "stars_24h": 0
+      }
+    ],
+    "3month": [
+      {
+        "name": "affaan-m/ECC",
+        "stars": 326451,
+        "growth": 62485,
+        "description": "",
+        "language": "",
+        "topics": [],
+        "forks": 0,
+        "stars_24h": 0
+      }
+    ],
+    "6month": [
+      {
+        "name": "HKUDS/Vibe-Trading",
+        "stars": 42653,
+        "growth": 28150,
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "language": "Python",
+        "topics": [
+          "ai-agent",
+          "algorithmic-trading",
+          "backtesting",
+          "fintech",
+          "llm",
+          "mcp",
+          "multi-agent",
+          "python",
+          "quantitative-finance",
+          "trading"
+        ],
+        "forks": 6763,
+        "stars_24h": 838
+      }
+    ],
+    "9month": [],
+    "yearly": []
+  },
+  "meta": {
+    "degraded": false,
+    "degraded_modules": [],
+    "message": ""
+  }
+}
