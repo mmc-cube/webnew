@@ -1,257 +1,98 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-23T06:42:15.948976",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-24T06:53:12.696943",
   "brief": [
     {
-      "conclusion": "NVIDIA/NOCA 24h +2518 stars — NVIDIA Open Computer Agent (NOCA): a computer-use agent and ",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 9,497",
+      "conclusion": "nextlevelbuilder/ui-ux-pro-max-skill 24h +1249 stars — An AI skill that provides design intelligence for building p",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 168,866",
       "evidence_urls": [
-        "https://github.com/NVIDIA/NOCA"
+        "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
       ],
       "category": "github"
     },
     {
-      "conclusion": "google/GNM 24h +2312 stars — An open ecosystem of parametric human models and perception ",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 8,482",
+      "conclusion": "ruvnet/RuView 24h +649 stars — π RuView turns commodity WiFi signals into real-time spatial",
+      "why_hot": "新项目爆发，语言: Rust，总 stars: 110,212",
       "evidence_urls": [
-        "https://github.com/google/GNM"
+        "https://github.com/ruvnet/RuView"
       ],
       "category": "github"
     },
     {
-      "conclusion": "openhackai/OpenHack 24h +1089 stars — The #1 Open Source Pentest Harness",
-      "why_hot": "新项目爆发，语言: TypeScript，总 stars: 5,210",
+      "conclusion": "n8n-io/n8n 24h +139 stars — Fair-code workflow automation platform with native AI capabi",
+      "why_hot": "新项目爆发，语言: TypeScript，总 stars: 215,249",
       "evidence_urls": [
-        "https://github.com/openhackai/OpenHack"
+        "https://github.com/n8n-io/n8n"
       ],
       "category": "github"
-    },
-    {
-      "conclusion": "[Galxe] Lendary Early Bird Quest: Join the LRY Waitlist & Win USD 750（0成本）",
-      "why_hot": "来自 Lendary 的热门活动",
-      "evidence_urls": [
-        "https://galxe.com/XsyfqLi8K9bLmTSWRbbnkK"
-      ],
-      "category": "web3"
-    },
-    {
-      "conclusion": "[Galxe] Breath20: 3,000 whitelist spots（0成本）",
-      "why_hot": "来自 BreathFi20 的热门活动",
-      "evidence_urls": [
-        "https://galxe.com/hnWEbSJL7KoqxDzPyGr3Bs"
-      ],
-      "category": "web3"
     }
   ],
   "top_tweets": [],
   "github_trending": [
     {
-      "name": "NVIDIA/NOCA",
-      "owner": "NVIDIA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "stars": 9497,
-      "forks": 812,
-      "stars_24h": 2518,
-      "created_at": "2026-07-21T22:04:12+00:00",
-      "language": "Python",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
-        "workflow"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 33,
-      "open_issues": 78
-    },
-    {
-      "name": "google/GNM",
-      "owner": "google",
-      "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
-      "stars": 8482,
-      "forks": 766,
-      "stars_24h": 2312,
-      "created_at": "2026-03-23T14:54:38+00:00",
+      "name": "mlflow/mlflow",
+      "owner": "mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "stars": 29779,
+      "forks": 6813,
+      "stars_24h": 14,
+      "created_at": "2018-06-05T16:05:58+00:00",
       "language": "Python",
       "topics": [
-        "3dmm",
-        "digital-human",
-        "gnm",
-        "parametric-model"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 77,
-      "open_issues": 71
-    },
-    {
-      "name": "deepseek-ai/3FS",
-      "owner": "deepseek-ai",
-      "description": " A high-performance distributed file system designed to address the challenges of AI training and inference workloads. ",
-      "stars": 12282,
-      "forks": 1297,
-      "stars_24h": 568,
-      "created_at": "2025-02-27T13:36:53+00:00",
-      "language": "C++",
-      "topics": [
-        "ai-infra",
-        "distributed-file-system",
-        "erasure-coding",
-        "kvcache",
-        "rdma"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 104,
-      "open_issues": 238
-    },
-    {
-      "name": "google/skills",
-      "owner": "google",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 26850,
-      "forks": 2235,
-      "stars_24h": 117,
-      "created_at": "2026-03-31T19:02:20+00:00",
-      "language": "Python",
-      "topics": [
-        "google",
-        "googlecloud",
-        "skills"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 166,
-      "open_issues": 57
-    },
-    {
-      "name": "sickn33/agentic-awesome-skills",
-      "owner": "sickn33",
-      "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-      "stars": 54345,
-      "forks": 7787,
-      "stars_24h": 828,
-      "created_at": "2026-01-14T17:48:09+00:00",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "agentic-skills",
-        "ai-agent-skills",
-        "ai-agents",
-        "ai-coding",
-        "ai-workflows",
-        "antigravity",
-        "antigravity-skills",
-        "claude-code",
-        "claude-code-skills",
-        "codex-cli",
-        "codex-skills",
-        "cursor",
-        "cursor-skills",
-        "developer-tools",
-        "gemini-cli",
-        "gemini-skills",
-        "kiro",
-        "mcp",
-        "skill-library"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
-        "IDE",
-        "workflow",
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 303,
-      "open_issues": 14
-    },
-    {
-      "name": "HKUDS/Vibe-Trading",
-      "owner": "HKUDS",
-      "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-      "stars": 42653,
-      "forks": 6763,
-      "stars_24h": 838,
-      "created_at": "2026-04-01T09:52:20+00:00",
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "algorithmic-trading",
-        "backtesting",
-        "fintech",
-        "llm",
-        "mcp",
-        "multi-agent",
-        "python",
-        "quantitative-finance",
-        "trading"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 184,
-      "open_issues": 83
-    },
-    {
-      "name": "NVIDIA/garak",
-      "owner": "NVIDIA",
-      "description": "the LLM vulnerability scanner",
-      "stars": 12647,
-      "forks": 1883,
-      "stars_24h": 1025,
-      "created_at": "2023-05-10T18:52:16+00:00",
-      "language": "Python",
-      "topics": [
+        "agentops",
+        "agents",
         "ai",
+        "ai-governance",
+        "apache-spark",
+        "evaluation",
+        "langchain",
         "llm-evaluation",
-        "llm-security",
-        "security-scanners",
-        "vulnerability-assessment"
+        "llm-observability",
+        "llmops",
+        "machine-learning",
+        "mlflow",
+        "mlops",
+        "model-management",
+        "observability",
+        "open-source",
+        "openai",
+        "prompt-engineering",
+        "self-hosted",
+        "tracing"
       ],
       "readme_summary": "",
       "relevance_tags": [
+        "coding agent",
         "eval"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 75,
-      "open_issues": 729
+      "watchers": 373,
+      "open_issues": 1293
     },
     {
-      "name": "google-research/harness2",
-      "owner": "google-research",
-      "description": "",
-      "stars": 32634,
-      "forks": 3219,
-      "stars_24h": 510,
-      "created_at": "2026-10-06T21:48:11+00:00",
+      "name": "pydantic/pydantic",
+      "owner": "pydantic",
+      "description": "Data validation using Python type hints",
+      "stars": 30299,
+      "forks": 3411,
+      "stars_24h": 34,
+      "created_at": "2017-05-03T21:23:58+00:00",
       "language": "Python",
-      "topics": [],
+      "topics": [
+        "hints",
+        "json-schema",
+        "parsing",
+        "pydantic",
+        "python",
+        "python310",
+        "python311",
+        "python312",
+        "python313",
+        "python314",
+        "validation"
+      ],
       "readme_summary": "",
       "relevance_tags": [
         "tooling"
@@ -259,140 +100,336 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 146,
-      "open_issues": 246
+      "watchers": 268,
+      "open_issues": 664
     },
     {
-      "name": "alibaba/open-code-review",
-      "owner": "alibaba",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "stars": 60120,
-      "forks": 4658,
-      "stars_24h": 63,
-      "created_at": "2026-05-18T02:16:36+00:00",
-      "language": "Go",
+      "name": "apache/kafka",
+      "owner": "apache",
+      "description": "Apache Kafka - A distributed event streaming platform",
+      "stars": 34501,
+      "forks": 15793,
+      "stars_24h": 17,
+      "created_at": "2011-08-15T18:06:16+00:00",
+      "language": "Java",
       "topics": [
-        "agent",
-        "agent-skills",
-        "code-review",
-        "code-review-assistant",
-        "harness",
-        "repository-level-context"
+        "java",
+        "kafka",
+        "scala",
+        "streaming"
       ],
       "readme_summary": "",
       "relevance_tags": [
-        "coding agent",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 1105,
+      "open_issues": 796
+    },
+    {
+      "name": "solidjs/solid",
+      "owner": "solidjs",
+      "description": "A declarative, efficient, and flexible JavaScript library for building user interfaces.",
+      "stars": 37244,
+      "forks": 1265,
+      "stars_24h": 1,
+      "created_at": "2018-04-24T16:36:27+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "declarative",
+        "fine-grained",
+        "javascript",
+        "jsx",
+        "performance",
+        "proxies",
+        "reactive",
+        "solid"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 264,
+      "open_issues": 81
+    },
+    {
+      "name": "sveltejs/svelte",
+      "owner": "sveltejs",
+      "description": "web development for the rest of us",
+      "stars": 90282,
+      "forks": 5442,
+      "stars_24h": 24,
+      "created_at": "2016-11-20T18:13:05+00:00",
+      "language": "JavaScript",
+      "topics": [
+        "compiler",
+        "template",
+        "ui"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 938,
+      "open_issues": 937
+    },
+    {
+      "name": "golang/go",
+      "owner": "golang",
+      "description": "The Go programming language",
+      "stars": 138446,
+      "forks": 19595,
+      "stars_24h": 45,
+      "created_at": "2014-08-19T04:33:40+00:00",
+      "language": "Go",
+      "topics": [
+        "go",
+        "golang",
+        "language",
+        "programming-language"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 3387,
+      "open_issues": 10289
+    },
+    {
+      "name": "dmlc/xgboost",
+      "owner": "dmlc",
+      "description": "Scalable, Portable and Distributed Gradient Boosting (GBDT, GBRT or GBM) Library,  for Python, R, Java, Scala, C and more. Runs on single machine, Hadoop, Spark, Dask, Flink and DataFlow",
+      "stars": 29207,
+      "forks": 9049,
+      "stars_24h": 5,
+      "created_at": "2014-02-06T17:28:03+00:00",
+      "language": "C++",
+      "topics": [
+        "distributed-systems",
+        "gbdt",
+        "gbm",
+        "gbrt",
+        "machine-learning",
+        "xgboost"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 925,
+      "open_issues": 479
+    },
+    {
+      "name": "vllm-project/vllm",
+      "owner": "vllm-project",
+      "description": "A high-throughput and memory-efficient inference and serving engine for LLMs",
+      "stars": 99468,
+      "forks": 26733,
+      "stars_24h": 55,
+      "created_at": "2023-02-09T11:23:20+00:00",
+      "language": "Python",
+      "topics": [
+        "amd",
+        "blackwell",
+        "cuda",
+        "deepseek",
+        "deepseek-v3",
+        "gpt",
+        "gpt-oss",
+        "inference",
+        "kimi",
+        "llama",
+        "llm",
+        "llm-serving",
+        "model-serving",
+        "moe",
+        "openai",
+        "pytorch",
+        "qwen",
+        "qwen3",
+        "tpu",
+        "transformer"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 649,
+      "open_issues": 13983
+    },
+    {
+      "name": "n8n-io/n8n",
+      "owner": "n8n-io",
+      "description": "Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.",
+      "stars": 215249,
+      "forks": 61973,
+      "stars_24h": 139,
+      "created_at": "2019-06-22T09:24:21+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "ai",
+        "apis",
+        "automation",
+        "cli",
+        "data-flow",
+        "development",
+        "integration-framework",
+        "integrations",
+        "ipaas",
+        "low-code",
+        "low-code-platform",
+        "mcp",
+        "mcp-client",
+        "mcp-server",
+        "n8n",
+        "no-code",
+        "self-hosted",
+        "typescript",
+        "workflow",
+        "workflow-automation"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
         "workflow",
         "tooling"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 168,
-      "open_issues": 311
+      "watchers": 1250,
+      "open_issues": 1168
     },
     {
-      "name": "openhackai/OpenHack",
-      "owner": "openhackai",
-      "description": "The #1 Open Source Pentest Harness",
-      "stars": 5210,
-      "forks": 802,
-      "stars_24h": 1089,
-      "created_at": "2026-05-23T06:52:21+00:00",
-      "language": "TypeScript",
+      "name": "electron/electron",
+      "owner": "electron",
+      "description": ":electron: Build cross-platform desktop apps with JavaScript, HTML, and CSS",
+      "stars": 124573,
+      "forks": 18010,
+      "stars_24h": 17,
+      "created_at": "2013-04-12T01:47:36+00:00",
+      "language": "C++",
       "topics": [
-        "agents",
-        "ai",
-        "cybersecurity",
-        "hacking",
-        "llm",
-        "pentest",
-        "sast",
-        "security"
+        "c-plus-plus",
+        "chrome",
+        "css",
+        "electron",
+        "html",
+        "javascript",
+        "nodejs",
+        "v8",
+        "works-with-codespaces"
       ],
       "readme_summary": "",
       "relevance_tags": [
-        "coding agent"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 19,
-      "open_issues": 80
-    },
-    {
-      "name": "MengTo/Skills",
-      "owner": "MengTo",
-      "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
-      "stars": 13298,
-      "forks": 1399,
-      "stars_24h": 920,
-      "created_at": "2026-02-03T10:10:55+00:00",
-      "language": "HTML",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
-        "IDE",
         "tooling"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 53,
-      "open_issues": 25
+      "watchers": 2849,
+      "open_issues": 840
     },
     {
-      "name": "1jehuang/jcode",
-      "owner": "1jehuang",
-      "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-      "stars": 23806,
-      "forks": 2782,
-      "stars_24h": 338,
-      "created_at": "2026-01-05T09:43:36+00:00",
-      "language": "Rust",
+      "name": "eslint/eslint",
+      "owner": "eslint",
+      "description": "Find and fix problems in your JavaScript code.",
+      "stars": 27796,
+      "forks": 5241,
+      "stars_24h": 4,
+      "created_at": "2013-06-29T23:59:48+00:00",
+      "language": "JavaScript",
       "topics": [
-        "ai",
-        "ai-agent",
-        "ai-coding-agent",
-        "claude",
-        "cli",
-        "coding-agent",
-        "llm",
-        "mcp",
-        "openai",
-        "rust",
-        "terminal",
-        "tui"
+        "ecmascript",
+        "eslint",
+        "javascript",
+        "linter",
+        "static-code-analysis"
       ],
       "readme_summary": "",
       "relevance_tags": [
-        "coding agent",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 351,
+      "open_issues": 151
+    },
+    {
+      "name": "ruvnet/RuView",
+      "owner": "ruvnet",
+      "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
+      "stars": 110212,
+      "forks": 14188,
+      "stars_24h": 649,
+      "created_at": "2025-06-07T04:32:30+00:00",
+      "language": "Rust",
+      "topics": [
+        "claude",
+        "claude-code",
+        "esp32",
+        "firmware",
+        "home-assistant",
+        "home-automation",
+        "iot",
+        "mcp",
+        "monitoring",
+        "networking",
+        "pose-estimation",
+        "react",
+        "rf",
+        "self-learning",
+        "spatial-intelligence",
+        "typescript",
+        "webassembly",
+        "wifi",
+        "wifi-security"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "IDE",
         "workflow"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 115,
-      "open_issues": 1251
+      "watchers": 952,
+      "open_issues": 457
     },
     {
-      "name": "twbs/bootstrap",
-      "owner": "twbs",
-      "description": "The most popular HTML, CSS, and JavaScript framework for developing responsive, mobile first projects on the web.",
-      "stars": 175483,
-      "forks": 78585,
-      "stars_24h": 22,
-      "created_at": "2011-07-29T21:19:00+00:00",
-      "language": "JavaScript",
+      "name": "gohugoio/hugo",
+      "owner": "gohugoio",
+      "description": "The world’s fastest framework for building websites.",
+      "stars": 90978,
+      "forks": 8495,
+      "stars_24h": 14,
+      "created_at": "2013-07-04T15:26:26+00:00",
+      "language": "Go",
       "topics": [
-        "bootstrap",
-        "css",
-        "css-framework",
-        "html",
-        "javascript",
-        "sass",
-        "scss"
+        "blog-engine",
+        "cms",
+        "content-management-system",
+        "documentation-tool",
+        "go",
+        "hugo",
+        "static-site-generator"
       ],
       "readme_summary": "",
       "relevance_tags": [
@@ -401,16 +438,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 6593,
-      "open_issues": 334
+      "watchers": 1131,
+      "open_issues": 257
     },
     {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "owner": "nextlevelbuilder",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 167646,
-      "forks": 17533,
-      "stars_24h": 432,
+      "stars": 168866,
+      "forks": 17627,
+      "stars_24h": 1249,
       "created_at": "2025-11-30T11:36:31+00:00",
       "language": "Python",
       "topics": [
@@ -441,32 +478,23 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 628,
-      "open_issues": 101
+      "watchers": 631,
+      "open_issues": 129
     },
     {
-      "name": "fastrepl/anarlog",
-      "owner": "fastrepl",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "stars": 13413,
-      "forks": 1014,
-      "stars_24h": 802,
-      "created_at": "2024-12-09T02:51:21+00:00",
-      "language": "Rust",
+      "name": "mongodb/mongo",
+      "owner": "mongodb",
+      "description": "The MongoDB Database",
+      "stars": 28820,
+      "forks": 5872,
+      "stars_24h": 7,
+      "created_at": "2009-01-15T16:15:18+00:00",
+      "language": "C++",
       "topics": [
-        "ai-notetaker",
-        "byok",
-        "gpui",
-        "local-first",
-        "mcp",
-        "meeting-notes",
-        "notetaking",
-        "open-source",
-        "privacy",
-        "rust",
-        "sqlite",
-        "typescript",
-        "whisper"
+        "c-plus-plus",
+        "database",
+        "mongodb",
+        "nosql"
       ],
       "readme_summary": "",
       "relevance_tags": [
@@ -475,319 +503,98 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 38,
-      "open_issues": 53
+      "watchers": 1280,
+      "open_issues": 57
     }
   ],
   "github_new": [],
   "clusters": [],
-  "quests": [
-    {
-      "platform": "Galxe",
-      "title": "Lendary Early Bird Quest: Join the LRY Waitlist & Win USD 750",
-      "task_type": "测试网",
-      "cost_tag": "0成本",
-      "risk_tag": "较低",
-      "deadline": 1795107540,
-      "url": "https://galxe.com/XsyfqLi8K9bLmTSWRbbnkK",
-      "note": "来自 Lendary 的热门活动"
-    },
-    {
-      "platform": "Galxe",
-      "title": "Breath20: 3,000 whitelist spots",
-      "task_type": "积分任务",
-      "cost_tag": "0成本",
-      "risk_tag": "较低",
-      "deadline": null,
-      "url": "https://galxe.com/hnWEbSJL7KoqxDzPyGr3Bs",
-      "note": "来自 BreathFi20 的热门活动"
-    },
-    {
-      "platform": "Galxe",
-      "title": "Breath20: 3,000 whitelist spots",
-      "task_type": "积分任务",
-      "cost_tag": "0成本",
-      "risk_tag": "较低",
-      "deadline": null,
-      "url": "https://galxe.com/hnWEbSJL7KoqxDzPyGr3Bs",
-      "note": "来自 BreathFi20 的热门活动"
-    }
-  ],
+  "quests": [],
   "markets": [
-    {
-      "title": "Trump out as President before 2027?",
-      "summary": "This market will resolve to “Yes” if Donald Trump resigns or is removed as President or otherwise ceases to be the Presi",
-      "volume": "$450,720",
-      "odds_change": null,
-      "url": "https://polymarket.com/event/trump-out-as-president-before-2027"
-    },
     {
       "title": "Boxing: Jake Paul vs. Cédric Doumbé",
       "summary": "This market will resolve to \"Paul\" if Jake Paul is officially declared the winner of the fight against Cédric Doumbé, sc",
-      "volume": "$418,890",
+      "volume": "$788,696",
       "odds_change": null,
       "url": "https://polymarket.com/event/boxing-jake-paul-vs-cedric-doumbe"
+    },
+    {
+      "title": "Cloudflare warning revealed as an elliptic-curve weakness by March 31?",
+      "summary": "This market will resolve to \"Yes\" if it is publicly confirmed that the briefing described below concerned the type of fi",
+      "volume": "$688,101",
+      "odds_change": null,
+      "url": "https://polymarket.com/event/cloudflare-warning-revealed-as-an-elliptic-curve-weakness-by-march-31"
     }
   ],
   "leaderboards": {
     "daily": [
       {
-        "name": "google/GNM",
-        "stars": 8482,
-        "growth": 3716,
-        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "stars": 168866,
+        "growth": 1220,
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
         "topics": [
-          "3dmm",
-          "digital-human",
-          "gnm",
-          "parametric-model"
-        ],
-        "forks": 766,
-        "stars_24h": 2312
-      },
-      {
-        "name": "Leonxlnx/cinetic",
-        "stars": 9436,
-        "growth": 2008,
-        "description": "",
-        "language": "",
-        "topics": [],
-        "forks": 0,
-        "stars_24h": 0
-      },
-      {
-        "name": "openhackai/OpenHack",
-        "stars": 5210,
-        "growth": 1987,
-        "description": "The #1 Open Source Pentest Harness",
-        "language": "TypeScript",
-        "topics": [
-          "agents",
-          "ai",
-          "cybersecurity",
-          "hacking",
-          "llm",
-          "pentest",
-          "sast",
-          "security"
-        ],
-        "forks": 802,
-        "stars_24h": 1089
-      },
-      {
-        "name": "debpalash/VoiceStudio",
-        "stars": 133605,
-        "growth": 1682,
-        "description": "",
-        "language": "",
-        "topics": [],
-        "forks": 0,
-        "stars_24h": 0
-      },
-      {
-        "name": "google-research/harness2",
-        "stars": 32634,
-        "growth": 1431,
-        "description": "",
-        "language": "Python",
-        "topics": [],
-        "forks": 3219,
-        "stars_24h": 510
-      },
-      {
-        "name": "fastrepl/anarlog",
-        "stars": 13413,
-        "growth": 1425,
-        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "language": "Rust",
-        "topics": [
-          "ai-notetaker",
-          "byok",
-          "gpui",
-          "local-first",
-          "mcp",
-          "meeting-notes",
-          "notetaking",
-          "open-source",
-          "privacy",
-          "rust",
-          "sqlite",
-          "typescript",
-          "whisper"
-        ],
-        "forks": 1014,
-        "stars_24h": 802
-      },
-      {
-        "name": "sickn33/agentic-awesome-skills",
-        "stars": 54345,
-        "growth": 1355,
-        "description": "3,913+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
-        "language": "Python",
-        "topics": [
-          "agent-skills",
-          "agentic-skills",
-          "ai-agent-skills",
-          "ai-agents",
-          "ai-coding",
-          "ai-workflows",
+          "ai-skills",
           "antigravity",
-          "antigravity-skills",
-          "claude-code",
-          "claude-code-skills",
-          "codex-cli",
-          "codex-skills",
-          "cursor",
-          "cursor-skills",
-          "developer-tools",
-          "gemini-cli",
-          "gemini-skills",
-          "kiro",
-          "mcp",
-          "skill-library"
-        ],
-        "forks": 7787,
-        "stars_24h": 828
-      },
-      {
-        "name": "1jehuang/jcode",
-        "stars": 23806,
-        "growth": 613,
-        "description": "High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows",
-        "language": "Rust",
-        "topics": [
-          "ai",
-          "ai-agent",
-          "ai-coding-agent",
           "claude",
-          "cli",
-          "coding-agent",
-          "llm",
-          "mcp",
-          "openai",
-          "rust",
-          "terminal",
-          "tui"
+          "claude-code",
+          "codex",
+          "command-line",
+          "copilot",
+          "cursor-ai",
+          "html5",
+          "kiro",
+          "landing-page",
+          "mobile-ui",
+          "qoder",
+          "react",
+          "tailwindcss",
+          "trae",
+          "ui-design",
+          "uikit",
+          "windsurf-ai"
         ],
-        "forks": 2782,
-        "stars_24h": 338
-      },
-      {
-        "name": "HiveForensics-AI/knolo-core",
-        "stars": 1272,
-        "growth": 315,
-        "description": "",
-        "language": "",
-        "topics": [],
-        "forks": 0,
-        "stars_24h": 0
+        "forks": 17627,
+        "stars_24h": 1249
       }
     ],
-    "weekly": [
+    "weekly": [],
+    "monthly": [],
+    "3month": [],
+    "6month": [],
+    "9month": [
       {
-        "name": "Leonxlnx/cinetic",
-        "stars": 9436,
-        "growth": 5181,
-        "description": "",
-        "language": "",
-        "topics": [],
-        "forks": 0,
-        "stars_24h": 0
-      },
-      {
-        "name": "debpalash/VoiceStudio",
-        "stars": 133605,
-        "growth": 5178,
-        "description": "",
-        "language": "",
-        "topics": [],
-        "forks": 0,
-        "stars_24h": 0
-      },
-      {
-        "name": "google-research/harness2",
-        "stars": 32634,
-        "growth": 3640,
-        "description": "",
-        "language": "Python",
-        "topics": [],
-        "forks": 3219,
-        "stars_24h": 510
-      },
-      {
-        "name": "fastrepl/anarlog",
-        "stars": 13413,
-        "growth": 2740,
-        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "name": "ruvnet/RuView",
+        "stars": 110212,
+        "growth": 66906,
+        "description": "π RuView turns commodity WiFi signals into real-time spatial intelligence, vital sign monitoring, and presence detection — all without a single pixel of video.",
         "language": "Rust",
         "topics": [
-          "ai-notetaker",
-          "byok",
-          "gpui",
-          "local-first",
+          "claude",
+          "claude-code",
+          "esp32",
+          "firmware",
+          "home-assistant",
+          "home-automation",
+          "iot",
           "mcp",
-          "meeting-notes",
-          "notetaking",
-          "open-source",
-          "privacy",
-          "rust",
-          "sqlite",
+          "monitoring",
+          "networking",
+          "pose-estimation",
+          "react",
+          "rf",
+          "self-learning",
+          "spatial-intelligence",
           "typescript",
-          "whisper"
+          "webassembly",
+          "wifi",
+          "wifi-security"
         ],
-        "forks": 1014,
-        "stars_24h": 802
+        "forks": 14188,
+        "stars_24h": 649
       }
     ],
-    "monthly": [
-      {
-        "name": "affaan-m/ECC",
-        "stars": 326451,
-        "growth": 19649,
-        "description": "",
-        "language": "",
-        "topics": [],
-        "forks": 0,
-        "stars_24h": 0
-      }
-    ],
-    "3month": [
-      {
-        "name": "affaan-m/ECC",
-        "stars": 326451,
-        "growth": 62485,
-        "description": "",
-        "language": "",
-        "topics": [],
-        "forks": 0,
-        "stars_24h": 0
-      }
-    ],
-    "6month": [
-      {
-        "name": "HKUDS/Vibe-Trading",
-        "stars": 42653,
-        "growth": 28150,
-        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
-        "language": "Python",
-        "topics": [
-          "ai-agent",
-          "algorithmic-trading",
-          "backtesting",
-          "fintech",
-          "llm",
-          "mcp",
-          "multi-agent",
-          "python",
-          "quantitative-finance",
-          "trading"
-        ],
-        "forks": 6763,
-        "stars_24h": 838
-      }
-    ],
-    "9month": [],
     "yearly": []
   },
   "meta": {
