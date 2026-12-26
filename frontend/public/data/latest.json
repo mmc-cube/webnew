@@ -1,28 +1,28 @@
 {
   "date": "2026-12-24",
-  "generated_at": "2026-12-25T07:10:52.219267",
+  "generated_at": "2026-12-26T06:51:13.804751",
   "brief": [
     {
-      "conclusion": "stablyai/orca 24h +3035 stars — Orca lets you run a fleet of bots with your own subscription",
-      "why_hot": "新项目爆发，语言: TypeScript，总 stars: 211,830",
+      "conclusion": "ccch1mneyyy/dsh-Go 24h +2375 stars — dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agen",
+      "why_hot": "新项目爆发，语言: Dart，总 stars: 78,363",
       "evidence_urls": [
-        "https://github.com/stablyai/orca"
+        "https://github.com/ccch1mneyyy/dsh-Go"
       ],
       "category": "github"
     },
     {
-      "conclusion": "NVIDIA/NOCA 24h +1669 stars — NVIDIA Open Computer Agent (NOCA): a computer-use agent and ",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 12,571",
-      "evidence_urls": [
-        "https://github.com/NVIDIA/NOCA"
-      ],
-      "category": "github"
-    },
-    {
-      "conclusion": "nextlevelbuilder/ui-ux-pro-max-skill 24h +1251 stars — An AI skill that provides design intelligence for building p",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 170,609",
+      "conclusion": "nextlevelbuilder/ui-ux-pro-max-skill 24h +1962 stars — An AI skill that provides design intelligence for building p",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 172,044",
       "evidence_urls": [
         "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "kalil0321/reverse-api-engineer 24h +1504 stars — Reverse engineer any website into a typed API client. Works ",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 11,868",
+      "evidence_urls": [
+        "https://github.com/kalil0321/reverse-api-engineer"
       ],
       "category": "github"
     }
@@ -30,12 +30,135 @@
   "top_tweets": [],
   "github_trending": [
     {
+      "name": "ccch1mneyyy/dsh-Go",
+      "owner": "ccch1mneyyy",
+      "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "stars": 78363,
+      "forks": 3262,
+      "stars_24h": 2375,
+      "created_at": "2026-10-25T08:09:52+00:00",
+      "language": "Dart",
+      "topics": [
+        "ai-agent",
+        "android",
+        "android-app",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh",
+        "dsh-plugin",
+        "dsh-tui",
+        "flutter",
+        "llm"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 150,
+      "open_issues": 2178
+    },
+    {
+      "name": "google-gemini/demolab",
+      "owner": "google-gemini",
+      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+      "stars": 10338,
+      "forks": 642,
+      "stars_24h": 870,
+      "created_at": "2026-10-20T10:05:59+00:00",
+      "language": "JavaScript",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 27,
+      "open_issues": 12
+    },
+    {
+      "name": "alibaba/open-code-review",
+      "owner": "alibaba",
+      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+      "stars": 61368,
+      "forks": 4750,
+      "stars_24h": 469,
+      "created_at": "2026-05-18T02:16:36+00:00",
+      "language": "Go",
+      "topics": [
+        "agent",
+        "agent-skills",
+        "code-review",
+        "code-review-assistant",
+        "harness",
+        "repository-level-context"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "workflow",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 171,
+      "open_issues": 338
+    },
+    {
+      "name": "mlflow/mlflow",
+      "owner": "mlflow",
+      "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+      "stars": 30400,
+      "forks": 6853,
+      "stars_24h": 69,
+      "created_at": "2018-06-05T16:05:58+00:00",
+      "language": "Python",
+      "topics": [
+        "agentops",
+        "agents",
+        "ai",
+        "ai-governance",
+        "apache-spark",
+        "evaluation",
+        "langchain",
+        "llm-evaluation",
+        "llm-observability",
+        "llmops",
+        "machine-learning",
+        "mlflow",
+        "mlops",
+        "model-management",
+        "observability",
+        "open-source",
+        "openai",
+        "prompt-engineering",
+        "self-hosted",
+        "tracing"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "eval"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 377,
+      "open_issues": 1300
+    },
+    {
       "name": "nextlevelbuilder/ui-ux-pro-max-skill",
       "owner": "nextlevelbuilder",
       "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "stars": 170609,
-      "forks": 17768,
-      "stars_24h": 1251,
+      "stars": 172044,
+      "forks": 17890,
+      "stars_24h": 1962,
       "created_at": "2025-11-30T11:36:31+00:00",
       "language": "Python",
       "topics": [
@@ -66,145 +189,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 631,
-      "open_issues": 148
-    },
-    {
-      "name": "google-gemini/demolab",
-      "owner": "google-gemini",
-      "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
-      "stars": 9629,
-      "forks": 606,
-      "stars_24h": 560,
-      "created_at": "2026-10-20T10:05:59+00:00",
-      "language": "JavaScript",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 26,
-      "open_issues": 9
-    },
-    {
-      "name": "google/skills",
-      "owner": "google",
-      "description": "Agent Skills for Google products and technologies",
-      "stars": 27559,
-      "forks": 2276,
-      "stars_24h": 267,
-      "created_at": "2026-03-31T19:02:20+00:00",
-      "language": "Python",
-      "topics": [
-        "google",
-        "googlecloud",
-        "skills"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 169,
-      "open_issues": 55
-    },
-    {
-      "name": "NVIDIA/NOCA",
-      "owner": "NVIDIA",
-      "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-      "stars": 12571,
-      "forks": 1073,
-      "stars_24h": 1669,
-      "created_at": "2026-07-21T22:04:12+00:00",
-      "language": "Python",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
-        "workflow"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 53,
-      "open_issues": 106
-    },
-    {
-      "name": "earendil-works/pi",
-      "owner": "earendil-works",
-      "description": "AI agent toolkit: unified LLM API, agent loop, TUI, coding agent CLI",
-      "stars": 129538,
-      "forks": 16830,
-      "stars_24h": 422,
-      "created_at": "2025-08-09T14:03:50+00:00",
-      "language": "TypeScript",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 366,
-      "open_issues": 346
-    },
-    {
-      "name": "stablyai/orca",
-      "owner": "stablyai",
-      "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
-      "stars": 211830,
-      "forks": 13758,
-      "stars_24h": 3035,
-      "created_at": "2026-03-17T03:28:57+00:00",
-      "language": "TypeScript",
-      "topics": [
-        "ade",
-        "agent-ide",
-        "ai-agents",
-        "automation",
-        "bot",
-        "claude-code",
-        "codex",
-        "ghostty",
-        "grok-bot",
-        "hermes-agent",
-        "mobile-app",
-        "openclaw",
-        "opencode",
-        "orchestration",
-        "pi",
-        "runtime",
-        "swarm",
-        "terminal",
-        "worktrees",
-        "yc-backed"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
-        "IDE",
-        "workflow"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 236,
-      "open_issues": 14159
+      "watchers": 630,
+      "open_issues": 186
     },
     {
       "name": "kalil0321/reverse-api-engineer",
       "owner": "kalil0321",
       "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
-      "stars": 10477,
-      "forks": 975,
-      "stars_24h": 986,
+      "stars": 11868,
+      "forks": 1095,
+      "stars_24h": 1504,
       "created_at": "2025-12-23T14:04:45+00:00",
       "language": "Python",
       "topics": [],
@@ -215,37 +209,26 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 35,
-      "open_issues": 8
+      "watchers": 39,
+      "open_issues": 19
     },
     {
-      "name": "f/prompts.chat",
-      "owner": "f",
-      "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-      "stars": 181355,
-      "forks": 22939,
-      "stars_24h": 127,
-      "created_at": "2022-12-05T13:54:13+00:00",
-      "language": "MDX",
+      "name": "Gamer92000/echo-dot-assist",
+      "owner": "Gamer92000",
+      "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+      "stars": 3848,
+      "forks": 348,
+      "stars_24h": 281,
+      "created_at": "2026-09-21T22:04:22+00:00",
+      "language": "C",
       "topics": [
-        "ai",
-        "artificial-intelligence",
-        "awesome-list",
-        "chatgpt",
-        "chatgpt-prompts",
-        "claude",
-        "gemini",
-        "gpt",
-        "gpt-4",
-        "llm",
-        "machine-learning",
-        "nextjs",
-        "open-source",
-        "openai",
-        "prompt-engineering",
-        "prompts",
-        "prompts-chat",
-        "typescript"
+        "assist",
+        "echo-dot",
+        "esphome-api",
+        "home-assistant",
+        "music-assistant",
+        "sendspin",
+        "voice-assistant"
       ],
       "readme_summary": "",
       "relevance_tags": [
@@ -254,84 +237,131 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 1684,
-      "open_issues": 123
+      "watchers": 27,
+      "open_issues": 137
     },
     {
-      "name": "hacksider/Deep-Live-Cam",
-      "owner": "hacksider",
-      "description": "real time face swap and one-click video deepfake with only a single image",
-      "stars": 102147,
-      "forks": 14863,
-      "stars_24h": 450,
-      "created_at": "2023-09-24T13:19:31+00:00",
-      "language": "Python",
+      "name": "ccch1mneyyy/dsh-TUI",
+      "owner": "ccch1mneyyy",
+      "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+      "stars": 9740,
+      "forks": 478,
+      "stars_24h": 83,
+      "created_at": "2026-08-13T12:49:31+00:00",
+      "language": "TypeScript",
       "topics": [
-        "ai",
-        "ai-deep-fake",
-        "ai-face",
-        "ai-webcam",
-        "artificial-intelligence",
-        "deep-fake",
-        "deepfake",
-        "deepfake-webcam",
-        "faceswap",
-        "fake-webcam",
-        "gan",
-        "real-time-deepfake",
-        "realtime",
-        "realtime-deepfake",
-        "realtime-face-changer",
-        "video-deepfake",
-        "webcam",
-        "webcamera"
+        "claude-code",
+        "coding-agent",
+        "deepseek",
+        "deepseek-harness",
+        "dsh-plugin",
+        "ink",
+        "react",
+        "terminal",
+        "tui"
       ],
       "readme_summary": "",
       "relevance_tags": [
-        "IDE"
+        "coding agent"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 578,
-      "open_issues": 54
+      "watchers": 15,
+      "open_issues": 111
     },
     {
-      "name": "alibaba/open-code-review",
-      "owner": "alibaba",
-      "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
-      "stars": 60970,
-      "forks": 4712,
-      "stars_24h": 444,
-      "created_at": "2026-05-18T02:16:36+00:00",
+      "name": "pydantic/monty",
+      "owner": "pydantic",
+      "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+      "stars": 10308,
+      "forks": 613,
+      "stars_24h": 294,
+      "created_at": "2023-05-28T11:13:38+00:00",
+      "language": "Rust",
+      "topics": [
+        "python",
+        "rust",
+        "sandbox",
+        "sandboxing"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 44,
+      "open_issues": 338
+    },
+    {
+      "name": "armanlife/arman-vpn-client",
+      "owner": "armanlife",
+      "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+      "stars": 2600,
+      "forks": 166,
+      "stars_24h": 340,
+      "created_at": "2026-10-18T11:20:02+00:00",
       "language": "Go",
       "topics": [
-        "agent",
-        "agent-skills",
-        "code-review",
-        "code-review-assistant",
-        "harness",
-        "repository-level-context"
+        "android-vpn",
+        "fastly",
+        "firefox-vpn",
+        "free-to-use",
+        "masque",
+        "unofficial",
+        "vpn",
+        "vpn-client"
       ],
       "readme_summary": "",
       "relevance_tags": [
-        "coding agent",
-        "workflow",
         "tooling"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 171,
-      "open_issues": 324
+      "watchers": 16,
+      "open_issues": 28
+    },
+    {
+      "name": "thesysdev/openui",
+      "owner": "thesysdev",
+      "description": "The Open Standard for Generative UI",
+      "stars": 26212,
+      "forks": 1722,
+      "stars_24h": 354,
+      "created_at": "2024-12-02T10:40:06+00:00",
+      "language": "TypeScript",
+      "topics": [
+        "ag-ui",
+        "agent",
+        "agents",
+        "ai",
+        "generative-ui",
+        "javascript",
+        "langchain",
+        "llm",
+        "mastra",
+        "react"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 79,
+      "open_issues": 309
     },
     {
       "name": "BerriAI/litellm",
       "owner": "BerriAI",
       "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
-      "stars": 65856,
-      "forks": 14392,
-      "stars_24h": 75,
+      "stars": 66109,
+      "forks": 14429,
+      "stars_24h": 271,
       "created_at": "2023-07-27T00:09:52+00:00",
       "language": "Python",
       "topics": [
@@ -360,53 +390,27 @@
       "trending_days": 1,
       "trend_status": "new",
       "watchers": 246,
-      "open_issues": 6437
+      "open_issues": 6489
     },
     {
-      "name": "fastrepl/anarlog",
-      "owner": "fastrepl",
-      "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-      "stars": 14306,
-      "forks": 1056,
-      "stars_24h": 373,
-      "created_at": "2024-12-09T02:51:21+00:00",
-      "language": "Rust",
-      "topics": [
-        "ai-notetaker",
-        "byok",
-        "gpui",
-        "local-first",
-        "mcp",
-        "meeting-notes",
-        "notetaking",
-        "open-source",
-        "privacy",
-        "rust",
-        "sqlite",
-        "typescript",
-        "whisper"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 44,
-      "open_issues": 48
-    },
-    {
-      "name": "anthropics/skills",
-      "owner": "anthropics",
-      "description": "Public repository for Agent Skills",
-      "stars": 212036,
-      "forks": 24716,
-      "stars_24h": 414,
-      "created_at": "2025-09-22T15:53:31+00:00",
+      "name": "0x0funky/agent-sprite-forge",
+      "owner": "0x0funky",
+      "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+      "stars": 7551,
+      "forks": 745,
+      "stars_24h": 142,
+      "created_at": "2026-04-23T20:52:52+00:00",
       "language": "Python",
       "topics": [
-        "agent-skills"
+        "agent-skills",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "gemini",
+        "grok",
+        "grok-build",
+        "pixel-art",
+        "sprite-generator"
       ],
       "readme_summary": "",
       "relevance_tags": [
@@ -415,16 +419,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 1295,
-      "open_issues": 1674
+      "watchers": 24,
+      "open_issues": 17
     },
     {
       "name": "pingdotgg/t3code",
       "owner": "pingdotgg",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
-      "stars": 111346,
-      "forks": 18400,
-      "stars_24h": 1051,
+      "stars": 112546,
+      "forks": 18533,
+      "stars_24h": 1281,
       "created_at": "2026-02-08T23:46:22+00:00",
       "language": "TypeScript",
       "topics": [
@@ -444,18 +448,18 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 159,
-      "open_issues": 2752
+      "watchers": 161,
+      "open_issues": 2807
     },
     {
-      "name": "anthropics/sandbox-runtime",
-      "owner": "anthropics",
-      "description": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
-      "stars": 8497,
-      "forks": 761,
-      "stars_24h": 435,
-      "created_at": "2025-10-20T02:52:10+00:00",
-      "language": "TypeScript",
+      "name": "googlecolab/google-colab-cli",
+      "owner": "googlecolab",
+      "description": "A CLI for interacting with Google Colab runtimes",
+      "stars": 5150,
+      "forks": 587,
+      "stars_24h": 91,
+      "created_at": "2026-04-17T22:12:32+00:00",
+      "language": "Python",
       "topics": [],
       "readme_summary": "",
       "relevance_tags": [
@@ -464,8 +468,8 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 30,
-      "open_issues": 428
+      "watchers": 37,
+      "open_issues": 75
     }
   ],
   "github_new": [],
@@ -473,26 +477,26 @@
   "quests": [],
   "markets": [
     {
-      "title": "Trump out as President before 2027?",
-      "summary": "This market will resolve to “Yes” if Donald Trump resigns or is removed as President or otherwise ceases to be the Presi",
-      "volume": "$641,692",
+      "title": "US strike on Cuba by December 31?",
+      "summary": "This market will resolve to \"Yes\" if a US-initiated drone, missile, or air strike on the soil of Cuba is announced or cr",
+      "volume": "$484,815",
       "odds_change": null,
-      "url": "https://polymarket.com/event/trump-out-as-president-before-2027"
+      "url": "https://polymarket.com/event/us-strike-on-cuba-by-december-31"
     },
     {
-      "title": "Will Bitcoin reach $50,000 in December?",
-      "summary": "This market will resolve to \"Yes\" if any Binance 1 minute candle for BTC/USDT from the creation of this market through 1",
-      "volume": "$347,571",
+      "title": "Will Satoshi move any Bitcoin in 2026?",
+      "summary": "This market will resolve to “Yes” if any wallet labeled as belonging to Satoshi Nakamoto on Arkham’s Intel Explorer show",
+      "volume": "$474,440",
       "odds_change": null,
-      "url": "https://polymarket.com/event/will-bitcoin-reach-50k-in-december-2026-from-december-10"
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026"
     }
   ],
   "leaderboards": {
     "daily": [
       {
         "name": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "stars": 170609,
-        "growth": 1743,
+        "stars": 172044,
+        "growth": 3178,
         "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
         "language": "Python",
         "topics": [
@@ -516,49 +520,66 @@
           "uikit",
           "windsurf-ai"
         ],
-        "forks": 17768,
-        "stars_24h": 1251
+        "forks": 17890,
+        "stars_24h": 1962
+      },
+      {
+        "name": "mlflow/mlflow",
+        "stars": 30400,
+        "growth": 621,
+        "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "language": "Python",
+        "topics": [
+          "agentops",
+          "agents",
+          "ai",
+          "ai-governance",
+          "apache-spark",
+          "evaluation",
+          "langchain",
+          "llm-evaluation",
+          "llm-observability",
+          "llmops",
+          "machine-learning",
+          "mlflow",
+          "mlops",
+          "model-management",
+          "observability",
+          "open-source",
+          "openai",
+          "prompt-engineering",
+          "self-hosted",
+          "tracing"
+        ],
+        "forks": 6853,
+        "stars_24h": 69
       }
     ],
     "weekly": [
       {
         "name": "kalil0321/reverse-api-engineer",
-        "stars": 10477,
-        "growth": 3975,
+        "stars": 11868,
+        "growth": 5366,
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
         "topics": [],
-        "forks": 975,
-        "stars_24h": 986
+        "forks": 1095,
+        "stars_24h": 1504
       },
       {
         "name": "fastrepl/anarlog",
         "stars": 14306,
         "growth": 3633,
-        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "language": "Rust",
-        "topics": [
-          "ai-notetaker",
-          "byok",
-          "gpui",
-          "local-first",
-          "mcp",
-          "meeting-notes",
-          "notetaking",
-          "open-source",
-          "privacy",
-          "rust",
-          "sqlite",
-          "typescript",
-          "whisper"
-        ],
-        "forks": 1056,
-        "stars_24h": 373
+        "description": "",
+        "language": "",
+        "topics": [],
+        "forks": 0,
+        "stars_24h": 0
       },
       {
         "name": "BerriAI/litellm",
-        "stars": 65856,
-        "growth": 555,
+        "stars": 66109,
+        "growth": 808,
         "description": "The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, load balancing, and logging [Bedrock, Azure, OpenAI, Anthropic, OpenAI, VertexAI, vLLM, Nvidia NIM]",
         "language": "Python",
         "topics": [
@@ -579,8 +600,8 @@
           "rust-ai",
           "vertex-ai"
         ],
-        "forks": 14392,
-        "stars_24h": 75
+        "forks": 14429,
+        "stars_24h": 271
       }
     ],
     "monthly": [],
@@ -589,13 +610,11 @@
         "name": "anthropics/skills",
         "stars": 212036,
         "growth": 33642,
-        "description": "Public repository for Agent Skills",
-        "language": "Python",
-        "topics": [
-          "agent-skills"
-        ],
-        "forks": 24716,
-        "stars_24h": 414
+        "description": "",
+        "language": "",
+        "topics": [],
+        "forks": 0,
+        "stars_24h": 0
       }
     ],
     "6month": [],
@@ -604,59 +623,21 @@
         "name": "f/prompts.chat",
         "stars": 181355,
         "growth": 25192,
-        "description": "f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.",
-        "language": "MDX",
-        "topics": [
-          "ai",
-          "artificial-intelligence",
-          "awesome-list",
-          "chatgpt",
-          "chatgpt-prompts",
-          "claude",
-          "gemini",
-          "gpt",
-          "gpt-4",
-          "llm",
-          "machine-learning",
-          "nextjs",
-          "open-source",
-          "openai",
-          "prompt-engineering",
-          "prompts",
-          "prompts-chat",
-          "typescript"
-        ],
-        "forks": 22939,
-        "stars_24h": 127
+        "description": "",
+        "language": "",
+        "topics": [],
+        "forks": 0,
+        "stars_24h": 0
       },
       {
         "name": "hacksider/Deep-Live-Cam",
         "stars": 102147,
         "growth": 15667,
-        "description": "real time face swap and one-click video deepfake with only a single image",
-        "language": "Python",
-        "topics": [
-          "ai",
-          "ai-deep-fake",
-          "ai-face",
-          "ai-webcam",
-          "artificial-intelligence",
-          "deep-fake",
-          "deepfake",
-          "deepfake-webcam",
-          "faceswap",
-          "fake-webcam",
-          "gan",
-          "real-time-deepfake",
-          "realtime",
-          "realtime-deepfake",
-          "realtime-face-changer",
-          "video-deepfake",
-          "webcam",
-          "webcamera"
-        ],
-        "forks": 14863,
-        "stars_24h": 450
+        "description": "",
+        "language": "",
+        "topics": [],
+        "forks": 0,
+        "stars_24h": 0
       }
     ],
     "yearly": []
