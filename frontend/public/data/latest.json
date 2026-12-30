@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-28",
-  "generated_at": "2026-12-29T07:47:29.861899",
+  "date": "2026-12-29",
+  "generated_at": "2026-12-30T07:28:07.473898",
   "brief": [
     {
-      "conclusion": "Panniantong/Agent-Reach 24h +2232 stars — Give your AI agent eyes to see the entire internet. Read & s",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 129,238",
-      "evidence_urls": [
-        "https://github.com/Panniantong/Agent-Reach"
-      ],
-      "category": "github"
-    },
-    {
-      "conclusion": "Thysrael/Horizon 24h +1853 stars — 📡 Your personal AI news radar. Less noise, more signal. | 用 ",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 23,051",
-      "evidence_urls": [
-        "https://github.com/Thysrael/Horizon"
-      ],
-      "category": "github"
-    },
-    {
-      "conclusion": "BitterSecurity/Decepticon 24h +1546 stars — Autonomous Hacking Agent for Red Team",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 28,852",
+      "conclusion": "BitterSecurity/Decepticon 24h +2508 stars — Autonomous Hacking Agent for Red Team",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 30,912",
       "evidence_urls": [
         "https://github.com/BitterSecurity/Decepticon"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "0x0funky/agent-sprite-forge 24h +2086 stars — Agent skills that turn a request into 2D game art: character",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 13,785",
+      "evidence_urls": [
+        "https://github.com/0x0funky/agent-sprite-forge"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "thisnick/agent-wechat 24h +1877 stars — Open source WeChat client alternative for desktop, CLI, API ",
+      "why_hot": "新项目爆发，语言: Rust，总 stars: 5,514",
+      "evidence_urls": [
+        "https://github.com/thisnick/agent-wechat"
       ],
       "category": "github"
     }
@@ -33,9 +33,9 @@
       "name": "0x0funky/agent-sprite-forge",
       "owner": "0x0funky",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "stars": 11585,
-      "forks": 967,
-      "stars_24h": 1492,
+      "stars": 13785,
+      "forks": 1118,
+      "stars_24h": 2086,
       "created_at": "2026-04-23T20:52:52+00:00",
       "language": "Python",
       "topics": [
@@ -56,66 +56,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 33,
-      "open_issues": 16
-    },
-    {
-      "name": "Thysrael/Horizon",
-      "owner": "Thysrael",
-      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-      "stars": 23051,
-      "forks": 2994,
-      "stars_24h": 1853,
-      "created_at": "2026-02-20T08:22:45+00:00",
-      "language": "Python",
-      "topics": [
-        "aggregator",
-        "feishu-bot",
-        "llm",
-        "mcp",
-        "news",
-        "openclaw",
-        "personal-assistant",
-        "python",
-        "webhook"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 80,
-      "open_issues": 37
-    },
-    {
-      "name": "thisnick/agent-wechat",
-      "owner": "thisnick",
-      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-      "stars": 4370,
-      "forks": 1873,
-      "stars_24h": 841,
-      "created_at": "2026-02-01T10:54:54+00:00",
-      "language": "Rust",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 9,
-      "open_issues": 73
+      "watchers": 42,
+      "open_issues": 21
     },
     {
       "name": "BitterSecurity/Decepticon",
       "owner": "BitterSecurity",
       "description": "Autonomous Hacking Agent for Red Team",
-      "stars": 28852,
-      "forks": 5075,
-      "stars_24h": 1546,
+      "stars": 30912,
+      "forks": 5435,
+      "stars_24h": 2508,
       "created_at": "2025-06-06T12:55:02+00:00",
       "language": "Python",
       "topics": [
@@ -140,26 +90,28 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 168,
-      "open_issues": 106
+      "watchers": 182,
+      "open_issues": 110
     },
     {
-      "name": "NVIDIA/warp",
-      "owner": "NVIDIA",
-      "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-      "stars": 8851,
-      "forks": 875,
-      "stars_24h": 680,
-      "created_at": "2022-03-18T21:56:23+00:00",
+      "name": "Thysrael/Horizon",
+      "owner": "Thysrael",
+      "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+      "stars": 24164,
+      "forks": 3113,
+      "stars_24h": 1197,
+      "created_at": "2026-02-20T08:22:45+00:00",
       "language": "Python",
       "topics": [
-        "cuda",
-        "differentiable-programming",
-        "gpu",
-        "gpu-acceleration",
-        "nvidia",
-        "nvidia-warp",
-        "python"
+        "aggregator",
+        "feishu-bot",
+        "llm",
+        "mcp",
+        "news",
+        "openclaw",
+        "personal-assistant",
+        "python",
+        "webhook"
       ],
       "readme_summary": "",
       "relevance_tags": [
@@ -168,104 +120,117 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 63,
-      "open_issues": 694
+      "watchers": 84,
+      "open_issues": 68
     },
     {
-      "name": "lusor-ai/lusor",
-      "owner": "lusor-ai",
-      "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-      "stars": 2871,
-      "forks": 418,
-      "stars_24h": 920,
-      "created_at": "2026-10-01T14:47:05+00:00",
+      "name": "thisnick/agent-wechat",
+      "owner": "thisnick",
+      "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+      "stars": 5514,
+      "forks": 2230,
+      "stars_24h": 1877,
+      "created_at": "2026-02-01T10:54:54+00:00",
+      "language": "Rust",
+      "topics": [],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 16,
+      "open_issues": 80
+    },
+    {
+      "name": "shinyobjectz/raea",
+      "owner": "shinyobjectz",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "stars": 8343,
+      "forks": 623,
+      "stars_24h": 295,
+      "created_at": "2026-10-18T18:08:48+00:00",
       "language": "TypeScript",
       "topics": [
-        "android",
-        "android-automation",
-        "blood",
-        "herdr-layout",
-        "herdr-mod",
-        "ios-automation",
-        "iphone",
-        "mobile-automation",
-        "phone-agent",
-        "phone-use"
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "bevy",
+        "claude-code",
+        "game-engine",
+        "gpu",
+        "linux",
+        "macos",
+        "motion-design",
+        "motion-graphics",
+        "react",
+        "rust",
+        "typescript",
+        "video-editing",
+        "video-rendering",
+        "wgpu",
+        "windows"
       ],
       "readme_summary": "",
       "relevance_tags": [
         "coding agent",
-        "workflow"
+        "IDE"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 62,
-      "open_issues": 17
+      "watchers": 19,
+      "open_issues": 14
     },
     {
-      "name": "google/or-tools",
-      "owner": "google",
-      "description": "Google's Operations Research tools:",
-      "stars": 16736,
-      "forks": 2802,
-      "stars_24h": 605,
-      "created_at": "2015-02-21T01:25:35+00:00",
-      "language": "C++",
+      "name": "infiniflow/ragflow",
+      "owner": "infiniflow",
+      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+      "stars": 96865,
+      "forks": 11878,
+      "stars_24h": 280,
+      "created_at": "2023-12-12T06:13:13+00:00",
+      "language": "Go",
       "topics": [
-        "combinatorial-optimization",
-        "linear-programming",
-        "operations-research",
-        "optimization",
-        "or-tools"
+        "agent-harness",
+        "agent-native-database",
+        "agentic-ai",
+        "agentic-retrieval",
+        "agentic-search",
+        "ai",
+        "ai-agents",
+        "context-engine",
+        "context-engineering",
+        "context-management",
+        "harness-engineering",
+        "knowledge-compilation",
+        "rag",
+        "retrieval-augmented-generation",
+        "retrieval-harness",
+        "search-harness"
       ],
       "readme_summary": "",
       "relevance_tags": [
+        "coding agent",
+        "eval",
+        "RAG",
         "tooling"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 320,
-      "open_issues": 181
-    },
-    {
-      "name": "yushui2022/Moltskin-Browser",
-      "owner": "yushui2022",
-      "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "stars": 1901,
-      "forks": 296,
-      "stars_24h": 532,
-      "created_at": "2026-10-25T15:39:06+00:00",
-      "language": "Python",
-      "topics": [
-        "ai-agent",
-        "anti-detect-browser",
-        "browser-automation",
-        "claude-code",
-        "fingerprint-browser",
-        "mcp",
-        "mcp-server",
-        "multi-profile"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
-        "workflow"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 8,
-      "open_issues": 8
+      "watchers": 364,
+      "open_issues": 964
     },
     {
       "name": "Panniantong/Agent-Reach",
       "owner": "Panniantong",
       "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-      "stars": 129238,
-      "forks": 11633,
-      "stars_24h": 2232,
+      "stars": 130726,
+      "forks": 11725,
+      "stars_24h": 1676,
       "created_at": "2026-02-24T02:10:24+00:00",
       "language": "Python",
       "topics": [
@@ -297,196 +262,245 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 379,
-      "open_issues": 305
+      "watchers": 382,
+      "open_issues": 321
     },
     {
-      "name": "opendatalab/MinerU",
-      "owner": "opendatalab",
-      "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "stars": 88696,
-      "forks": 7177,
-      "stars_24h": 1071,
-      "created_at": "2024-02-29T08:52:34+00:00",
-      "language": "Python",
-      "topics": [
-        "ai4science",
-        "document-analysis",
-        "docx",
-        "extract-data",
-        "layout-analysis",
-        "ocr",
-        "parser",
-        "pdf",
-        "pdf-converter",
-        "pdf-extractor-llm",
-        "pdf-extractor-pretrain",
-        "pdf-extractor-rag",
-        "pdf-parser",
-        "pptx",
-        "python",
-        "xlsx"
-      ],
+      "name": "mattpocock/skills",
+      "owner": "mattpocock",
+      "description": "Skills for Real Engineers. Straight from my .agents directory.",
+      "stars": 361338,
+      "forks": 30572,
+      "stars_24h": 1134,
+      "created_at": "2026-02-03T11:15:53+00:00",
+      "language": "Shell",
+      "topics": [],
       "readme_summary": "",
       "relevance_tags": [
-        "coding agent",
-        "workflow",
-        "RAG"
+        "coding agent"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 285,
-      "open_issues": 46
+      "watchers": 1812,
+      "open_issues": 230
     },
     {
-      "name": "sergebulaev/linkedin-skills",
-      "owner": "sergebulaev",
-      "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-      "stars": 9178,
-      "forks": 1206,
-      "stars_24h": 910,
-      "created_at": "2026-04-14T16:35:45+00:00",
-      "language": "Python",
+      "name": "pbakaus/impeccable",
+      "owner": "pbakaus",
+      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+      "stars": 133299,
+      "forks": 8164,
+      "stars_24h": 561,
+      "created_at": "2025-11-16T01:52:04+00:00",
+      "language": "Rust",
       "topics": [
-        "agent-skill",
         "agent-skills",
-        "ai-agents",
-        "ai-content",
-        "ai-marketing",
-        "anthropic",
-        "awesome-claude",
-        "claude-code",
-        "claude-skills",
-        "content-creation",
-        "content-engineering",
-        "linkedin",
-        "linkedin-automation",
-        "linkedin-engineering",
-        "llm-tools",
-        "openclaw-skill",
-        "personal-branding",
-        "prompt-engineering",
-        "skill-md",
-        "social-media-automation"
+        "ai",
+        "anti-slop",
+        "design",
+        "slop"
       ],
       "readme_summary": "",
       "relevance_tags": [
-        "coding agent",
-        "workflow",
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 224,
+      "open_issues": 79
+    },
+    {
+      "name": "HeyPuter/everything",
+      "owner": "HeyPuter",
+      "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+      "stars": 18144,
+      "forks": 1729,
+      "stars_24h": 692,
+      "created_at": "2026-10-13T16:18:22+00:00",
+      "language": "JavaScript",
+      "topics": [
+        "adobe",
+        "cad",
+        "microsoft",
+        "office",
+        "photoshop",
+        "saas",
+        "spreadsheet"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
         "tooling"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 40,
-      "open_issues": 29
+      "watchers": 164,
+      "open_issues": 99
     },
     {
-      "name": "Jakeschincariol/youtube-agent-skill",
-      "owner": "Jakeschincariol",
-      "description": "Eleven Claude skills that run a YouTube channel: scripts off 21 hook formulas with a scored hook, title and thumbnail linted as one pairing, an edit decision list from your transcript, a retention reader that finds where viewers actually leave, a Shorts cutter, and a virality engine. Free, MIT.",
-      "stars": 12336,
-      "forks": 3186,
-      "stars_24h": 259,
-      "created_at": "2026-09-16T13:32:05+00:00",
+      "name": "NousResearch/hermes-agent",
+      "owner": "NousResearch",
+      "description": "The agent that grows with you",
+      "stars": 277735,
+      "forks": 63866,
+      "stars_24h": 390,
+      "created_at": "2025-07-22T22:22:28+00:00",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "ai-agent",
+        "ai-agents",
+        "anthropic",
+        "chatgpt",
+        "claude",
+        "claude-code",
+        "codex",
+        "hermes",
+        "hermes-agent",
+        "llm",
+        "nous-research",
+        "openai"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 1046,
+      "open_issues": 58177
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "owner": "bytedance",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "stars": 87585,
+      "forks": 12543,
+      "stars_24h": 401,
+      "created_at": "2025-05-07T02:50:19+00:00",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agentic",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "deep-research",
+        "harness",
+        "langchain",
+        "langgraph",
+        "langmanus",
+        "llm",
+        "multi-agent",
+        "nodejs",
+        "podcast",
+        "python",
+        "superagent",
+        "typescript"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "workflow",
+        "RAG",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 339,
+      "open_issues": 917
+    },
+    {
+      "name": "Alishahryar1/free-claude-code",
+      "owner": "Alishahryar1",
+      "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+      "stars": 82816,
+      "forks": 12794,
+      "stars_24h": 216,
+      "created_at": "2026-01-28T19:02:30+00:00",
       "language": "Python",
       "topics": [],
       "readme_summary": "",
       "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 230,
-      "open_issues": 191
-    },
-    {
-      "name": "goldmansachs/gs-quant",
-      "owner": "goldmansachs",
-      "description": "Python toolkit for quantitative finance",
-      "stars": 15269,
-      "forks": 2164,
-      "stars_24h": 52,
-      "created_at": "2018-12-14T21:10:40+00:00",
-      "language": "Python",
-      "topics": [
-        "derivatives",
-        "goldman-sachs",
-        "gs-quant",
-        "risk-management",
-        "trading-strategies"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 182,
-      "open_issues": 115
-    },
-    {
-      "name": "SimplifyJobs/Summer2027-Internships",
-      "owner": "SimplifyJobs",
-      "description": "Summer 2027 software engineering, data science, AI, quant, product management, and hardware internship postings. Updated daily by Simplify and Pitt CSC.",
-      "stars": 48919,
-      "forks": 3274,
-      "stars_24h": 99,
-      "created_at": "2020-05-23T20:53:18+00:00",
-      "language": "Python",
-      "topics": [
-        "data-science",
-        "fall-2026",
-        "github",
-        "internship",
-        "internships",
-        "interview-preparation",
-        "jobs",
-        "software-engineering",
-        "university"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 1829,
-      "open_issues": 43
-    },
-    {
-      "name": "DenisSergeevitch/ex-ussr-kinship-research",
-      "owner": "DenisSergeevitch",
-      "description": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
-      "stars": 3744,
-      "forks": 394,
-      "stars_24h": 126,
-      "created_at": "2026-10-25T10:05:56+00:00",
-      "language": "Python",
-      "topics": [
-        "agent-skills",
-        "archives",
-        "claude-code",
-        "codex",
-        "family-history",
-        "familysearch",
-        "genealogy",
-        "ussr"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
         "IDE"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 17,
-      "open_issues": 15
+      "watchers": 537,
+      "open_issues": 585
+    },
+    {
+      "name": "OpenBMB/VoxCPM",
+      "owner": "OpenBMB",
+      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "stars": 46270,
+      "forks": 5242,
+      "stars_24h": 864,
+      "created_at": "2025-09-16T03:41:49+00:00",
+      "language": "Python",
+      "topics": [
+        "audio",
+        "deeplearning",
+        "minicpm",
+        "multilingual",
+        "python",
+        "pytorch",
+        "speech",
+        "speech-synthesis",
+        "text-to-speech",
+        "tts",
+        "tts-model",
+        "voice-cloning",
+        "voice-design",
+        "voxcpm"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 170,
+      "open_issues": 208
+    },
+    {
+      "name": "google/langextract",
+      "owner": "google",
+      "description": "A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visualization.",
+      "stars": 40122,
+      "forks": 2849,
+      "stars_24h": 103,
+      "created_at": "2025-07-08T20:46:06+00:00",
+      "language": "Python",
+      "topics": [
+        "gemini",
+        "gemini-ai",
+        "gemini-api",
+        "gemini-flash",
+        "gemini-pro",
+        "information-extration",
+        "large-language-models",
+        "llm",
+        "nlp",
+        "python",
+        "structured-data"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 170,
+      "open_issues": 211
     }
   ],
   "github_new": [],
@@ -494,26 +508,44 @@
   "quests": [],
   "markets": [
     {
-      "title": "Israel military action against Lebanon on December 29?",
-      "summary": "This market will resolve to “Yes” if Israel takes a qualifying military action against Lebanon on the specified date Jer",
-      "volume": "$697,493",
+      "title": "Houston vs. Oregon",
+      "summary": "This market refers to the college football game between Houston and Oregon, originally scheduled for Tuesday, December 2",
+      "volume": "$1,596,237",
       "odds_change": null,
-      "url": "https://polymarket.com/event/israel-military-action-against-lebanon-on-december-29"
+      "url": "https://polymarket.com/event/cfb-hou-ore-2026-12-29"
     },
     {
-      "title": "Cuba leader Miguel Diaz-Canel in US custody by December 31?",
-      "summary": "This market will resolve to “Yes” if Miguel Díaz-Canel is taken into U.S. government custody at any point by December 31",
-      "volume": "$598,340",
+      "title": "Will China invade Taiwan by end of 2026?",
+      "summary": "This market will resolve to \"Yes\" if China commences a military offensive intended to establish control over any portion",
+      "volume": "$305,278",
       "odds_change": null,
-      "url": "https://polymarket.com/event/cuba-leader-miguel-diaz-canel-in-us-custody-by-december-31"
+      "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027"
     }
   ],
   "leaderboards": {
     "daily": [
       {
+        "name": "HeyPuter/everything",
+        "stars": 18144,
+        "growth": 2818,
+        "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+        "language": "JavaScript",
+        "topics": [
+          "adobe",
+          "cad",
+          "microsoft",
+          "office",
+          "photoshop",
+          "saas",
+          "spreadsheet"
+        ],
+        "forks": 1729,
+        "stars_24h": 692
+      },
+      {
         "name": "0x0funky/agent-sprite-forge",
-        "stars": 11585,
-        "growth": 1966,
+        "stars": 13785,
+        "growth": 2200,
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
         "topics": [
@@ -527,13 +559,37 @@
           "pixel-art",
           "sprite-generator"
         ],
-        "forks": 967,
-        "stars_24h": 1492
+        "forks": 1118,
+        "stars_24h": 2086
+      },
+      {
+        "name": "BitterSecurity/Decepticon",
+        "stars": 30912,
+        "growth": 2060,
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "ai",
+          "ai-penetration-testing",
+          "aof",
+          "autonomous-exploit-testing",
+          "cybersecurity",
+          "generative-ai",
+          "hacking",
+          "langchain",
+          "langgraph",
+          "llm",
+          "pentest",
+          "pentesting"
+        ],
+        "forks": 5435,
+        "stars_24h": 2508
       },
       {
         "name": "Panniantong/Agent-Reach",
-        "stars": 129238,
-        "growth": 1712,
+        "stars": 130726,
+        "growth": 1488,
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
         "topics": [
@@ -555,13 +611,23 @@
           "xiaohongshu",
           "youtube-transcript"
         ],
-        "forks": 11633,
-        "stars_24h": 2232
+        "forks": 11725,
+        "stars_24h": 1676
+      },
+      {
+        "name": "thisnick/agent-wechat",
+        "stars": 5514,
+        "growth": 1144,
+        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+        "language": "Rust",
+        "topics": [],
+        "forks": 2230,
+        "stars_24h": 1877
       },
       {
         "name": "Thysrael/Horizon",
-        "stars": 23051,
-        "growth": 1329,
+        "stars": 24164,
+        "growth": 1113,
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
         "topics": [
@@ -575,147 +641,15 @@
           "python",
           "webhook"
         ],
-        "forks": 2994,
-        "stars_24h": 1853
-      },
-      {
-        "name": "opendatalab/MinerU",
-        "stars": 88696,
-        "growth": 1120,
-        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "language": "Python",
-        "topics": [
-          "ai4science",
-          "document-analysis",
-          "docx",
-          "extract-data",
-          "layout-analysis",
-          "ocr",
-          "parser",
-          "pdf",
-          "pdf-converter",
-          "pdf-extractor-llm",
-          "pdf-extractor-pretrain",
-          "pdf-extractor-rag",
-          "pdf-parser",
-          "pptx",
-          "python",
-          "xlsx"
-        ],
-        "forks": 7177,
-        "stars_24h": 1071
-      },
-      {
-        "name": "sergebulaev/linkedin-skills",
-        "stars": 9178,
-        "growth": 851,
-        "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
-        "language": "Python",
-        "topics": [
-          "agent-skill",
-          "agent-skills",
-          "ai-agents",
-          "ai-content",
-          "ai-marketing",
-          "anthropic",
-          "awesome-claude",
-          "claude-code",
-          "claude-skills",
-          "content-creation",
-          "content-engineering",
-          "linkedin",
-          "linkedin-automation",
-          "linkedin-engineering",
-          "llm-tools",
-          "openclaw-skill",
-          "personal-branding",
-          "prompt-engineering",
-          "skill-md",
-          "social-media-automation"
-        ],
-        "forks": 1206,
-        "stars_24h": 910
-      },
-      {
-        "name": "lusor-ai/lusor",
-        "stars": 2871,
-        "growth": 822,
-        "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
-        "language": "TypeScript",
-        "topics": [
-          "android",
-          "android-automation",
-          "blood",
-          "herdr-layout",
-          "herdr-mod",
-          "ios-automation",
-          "iphone",
-          "mobile-automation",
-          "phone-agent",
-          "phone-use"
-        ],
-        "forks": 418,
-        "stars_24h": 920
-      },
-      {
-        "name": "google/or-tools",
-        "stars": 16736,
-        "growth": 574,
-        "description": "Google's Operations Research tools:",
-        "language": "C++",
-        "topics": [
-          "combinatorial-optimization",
-          "linear-programming",
-          "operations-research",
-          "optimization",
-          "or-tools"
-        ],
-        "forks": 2802,
-        "stars_24h": 605
-      },
-      {
-        "name": "NVIDIA/warp",
-        "stars": 8851,
-        "growth": 514,
-        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
-        "language": "Python",
-        "topics": [
-          "cuda",
-          "differentiable-programming",
-          "gpu",
-          "gpu-acceleration",
-          "nvidia",
-          "nvidia-warp",
-          "python"
-        ],
-        "forks": 875,
-        "stars_24h": 680
-      },
-      {
-        "name": "yushui2022/Moltskin-Browser",
-        "stars": 1901,
-        "growth": 473,
-        "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-        "language": "Python",
-        "topics": [
-          "ai-agent",
-          "anti-detect-browser",
-          "browser-automation",
-          "claude-code",
-          "fingerprint-browser",
-          "mcp",
-          "mcp-server",
-          "multi-profile"
-        ],
-        "forks": 296,
-        "stars_24h": 532
+        "forks": 3113,
+        "stars_24h": 1197
       }
     ],
     "weekly": [
       {
         "name": "0x0funky/agent-sprite-forge",
-        "stars": 11585,
-        "growth": 4034,
+        "stars": 13785,
+        "growth": 6234,
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
         "topics": [
@@ -729,16 +663,62 @@
           "pixel-art",
           "sprite-generator"
         ],
-        "forks": 967,
-        "stars_24h": 1492
+        "forks": 1118,
+        "stars_24h": 2086
+      },
+      {
+        "name": "Thysrael/Horizon",
+        "stars": 24164,
+        "growth": 4206,
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "topics": [
+          "aggregator",
+          "feishu-bot",
+          "llm",
+          "mcp",
+          "news",
+          "openclaw",
+          "personal-assistant",
+          "python",
+          "webhook"
+        ],
+        "forks": 3113,
+        "stars_24h": 1197
       }
     ],
     "monthly": [],
     "3month": [
       {
+        "name": "mattpocock/skills",
+        "stars": 361338,
+        "growth": 88141,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "forks": 30572,
+        "stars_24h": 1134
+      },
+      {
+        "name": "pbakaus/impeccable",
+        "stars": 133299,
+        "growth": 58837,
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "language": "Rust",
+        "topics": [
+          "agent-skills",
+          "ai",
+          "anti-slop",
+          "design",
+          "slop"
+        ],
+        "forks": 8164,
+        "stars_24h": 561
+      },
+      {
         "name": "Panniantong/Agent-Reach",
-        "stars": 129238,
-        "growth": 40297,
+        "stars": 130726,
+        "growth": 41785,
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
         "topics": [
@@ -760,12 +740,58 @@
           "xiaohongshu",
           "youtube-transcript"
         ],
-        "forks": 11633,
-        "stars_24h": 2232
+        "forks": 11725,
+        "stars_24h": 1676
       }
     ],
-    "6month": [],
-    "9month": [],
+    "6month": [
+      {
+        "name": "mattpocock/skills",
+        "stars": 361338,
+        "growth": 204621,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "topics": [],
+        "forks": 30572,
+        "stars_24h": 1134
+      }
+    ],
+    "9month": [
+      {
+        "name": "NousResearch/hermes-agent",
+        "stars": 277735,
+        "growth": 251177,
+        "description": "The agent that grows with you",
+        "language": "Python",
+        "topics": [
+          "ai",
+          "ai-agent",
+          "ai-agents",
+          "anthropic",
+          "chatgpt",
+          "claude",
+          "claude-code",
+          "codex",
+          "hermes",
+          "hermes-agent",
+          "llm",
+          "nous-research",
+          "openai"
+        ],
+        "forks": 63866,
+        "stars_24h": 390
+      },
+      {
+        "name": "Alishahryar1/free-claude-code",
+        "stars": 82816,
+        "growth": 81345,
+        "description": "Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from the browser with native browser sessions (multi-harness + multi-model) like OpenClaw (voice supported + ToS friendly)",
+        "language": "Python",
+        "topics": [],
+        "forks": 12794,
+        "stars_24h": 216
+      }
+    ],
     "yearly": []
   },
   "meta": {
