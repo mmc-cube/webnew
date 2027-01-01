@@ -1,28 +1,28 @@
 {
-  "date": "2026-12-30",
-  "generated_at": "2026-12-31T07:31:36.918661",
+  "date": "2026-12-31",
+  "generated_at": "2027-01-01T07:45:12.131523",
   "brief": [
     {
-      "conclusion": "cursor/plugins 24h +2574 stars — Cursor plugin specification and official plugins",
-      "why_hot": "新项目爆发，语言: TypeScript，总 stars: 33,323",
+      "conclusion": "physicsdolphin/nv-uefi-unlocker 24h +1774 stars — UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.)",
+      "why_hot": "新项目爆发，语言: Rust，总 stars: 8,131",
       "evidence_urls": [
-        "https://github.com/cursor/plugins"
+        "https://github.com/physicsdolphin/nv-uefi-unlocker"
       ],
       "category": "github"
     },
     {
-      "conclusion": "0x0funky/agent-sprite-forge 24h +2326 stars — Agent skills that turn a request into 2D game art: character",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 15,194",
+      "conclusion": "mattpocock/skills 24h +1489 stars — Skills for Real Engineers. Straight from my .agents director",
+      "why_hot": "新项目爆发，语言: Shell，总 stars: 363,868",
+      "evidence_urls": [
+        "https://github.com/mattpocock/skills"
+      ],
+      "category": "github"
+    },
+    {
+      "conclusion": "0x0funky/agent-sprite-forge 24h +1260 stars — Agent skills that turn a request into 2D game art: character",
+      "why_hot": "新项目爆发，语言: Python，总 stars: 16,214",
       "evidence_urls": [
         "https://github.com/0x0funky/agent-sprite-forge"
-      ],
-      "category": "github"
-    },
-    {
-      "conclusion": "BitterSecurity/Decepticon 24h +2052 stars — Autonomous Hacking Agent for Red Team",
-      "why_hot": "新项目爆发，语言: Python，总 stars: 32,489",
-      "evidence_urls": [
-        "https://github.com/BitterSecurity/Decepticon"
       ],
       "category": "github"
     }
@@ -30,32 +30,12 @@
   "top_tweets": [],
   "github_trending": [
     {
-      "name": "cursor/plugins",
-      "owner": "cursor",
-      "description": "Cursor plugin specification and official plugins",
-      "stars": 33323,
-      "forks": 3541,
-      "stars_24h": 2574,
-      "created_at": "2026-01-23T01:57:42+00:00",
-      "language": "TypeScript",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "IDE"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 132,
-      "open_issues": 823
-    },
-    {
       "name": "0x0funky/agent-sprite-forge",
       "owner": "0x0funky",
       "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "stars": 15194,
-      "forks": 1217,
-      "stars_24h": 2326,
+      "stars": 16214,
+      "forks": 1315,
+      "stars_24h": 1260,
       "created_at": "2026-04-23T20:52:52+00:00",
       "language": "Python",
       "topics": [
@@ -76,16 +56,16 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 52,
-      "open_issues": 32
+      "watchers": 54,
+      "open_issues": 7
     },
     {
       "name": "mattpocock/skills",
       "owner": "mattpocock",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
-      "stars": 362803,
-      "forks": 30676,
-      "stars_24h": 1689,
+      "stars": 363868,
+      "forks": 30775,
+      "stars_24h": 1489,
       "created_at": "2026-02-03T11:15:53+00:00",
       "language": "Shell",
       "topics": [],
@@ -96,214 +76,60 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 1824,
-      "open_issues": 239
+      "watchers": 1828,
+      "open_issues": 255
     },
     {
-      "name": "OpenBMB/VoxCPM",
-      "owner": "OpenBMB",
-      "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-      "stars": 46949,
-      "forks": 5303,
-      "stars_24h": 495,
-      "created_at": "2025-09-16T03:41:49+00:00",
-      "language": "Python",
+      "name": "KeygraphHQ/shannon",
+      "owner": "KeygraphHQ",
+      "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+      "stars": 56118,
+      "forks": 6625,
+      "stars_24h": 207,
+      "created_at": "2025-09-27T01:51:47+00:00",
+      "language": "TypeScript",
       "topics": [
-        "audio",
-        "deeplearning",
-        "minicpm",
-        "multilingual",
-        "python",
-        "pytorch",
-        "speech",
-        "speech-synthesis",
-        "text-to-speech",
-        "tts",
-        "tts-model",
-        "voice-cloning",
-        "voice-design",
-        "voxcpm"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 170,
-      "open_issues": 211
-    },
-    {
-      "name": "pbakaus/impeccable",
-      "owner": "pbakaus",
-      "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-      "stars": 134295,
-      "forks": 8215,
-      "stars_24h": 1065,
-      "created_at": "2025-11-16T01:52:04+00:00",
-      "language": "Rust",
-      "topics": [
-        "agent-skills",
-        "ai",
-        "anti-slop",
-        "design",
-        "slop"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 225,
-      "open_issues": 86
-    },
-    {
-      "name": "BitterSecurity/Decepticon",
-      "owner": "BitterSecurity",
-      "description": "Autonomous Hacking Agent for Red Team",
-      "stars": 32489,
-      "forks": 5713,
-      "stars_24h": 2052,
-      "created_at": "2025-06-06T12:55:02+00:00",
-      "language": "Python",
-      "topics": [
-        "agent",
-        "ai",
         "ai-penetration-testing",
-        "aof",
-        "autonomous-exploit-testing",
+        "ai-security",
+        "api-security",
+        "appsec",
+        "ci-cd",
         "cybersecurity",
-        "generative-ai",
-        "hacking",
-        "langchain",
-        "langgraph",
-        "llm",
-        "pentest",
-        "pentesting"
+        "devsecops",
+        "ethical-hacking",
+        "offensive-security",
+        "owasp",
+        "penetration-testing",
+        "pentesting",
+        "pentesting-tools",
+        "red-teaming",
+        "sarif",
+        "security",
+        "security-audit",
+        "security-automation",
+        "security-testing",
+        "security-tools"
       ],
       "readme_summary": "",
       "relevance_tags": [
-        "coding agent"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 182,
-      "open_issues": 103
-    },
-    {
-      "name": "infiniflow/ragflow",
-      "owner": "infiniflow",
-      "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-      "stars": 97370,
-      "forks": 11928,
-      "stars_24h": 635,
-      "created_at": "2023-12-12T06:13:13+00:00",
-      "language": "Go",
-      "topics": [
-        "agent-harness",
-        "agent-native-database",
-        "agentic-ai",
-        "agentic-retrieval",
-        "agentic-search",
-        "ai",
-        "ai-agents",
-        "context-engine",
-        "context-engineering",
-        "context-management",
-        "harness-engineering",
-        "knowledge-compilation",
-        "rag",
-        "retrieval-augmented-generation",
-        "retrieval-harness",
-        "search-harness"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
-        "eval",
+        "IDE",
+        "workflow",
         "RAG",
         "tooling"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 365,
-      "open_issues": 664
-    },
-    {
-      "name": "thisnick/agent-wechat",
-      "owner": "thisnick",
-      "description": "Paused. Updates: thisnick.me/updates",
-      "stars": 5815,
-      "forks": 2352,
-      "stars_24h": 1024,
-      "created_at": "2026-02-01T10:54:54+00:00",
-      "language": "HTML",
-      "topics": [],
-      "readme_summary": "",
-      "relevance_tags": [
-        "tooling"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 16,
-      "open_issues": 82
-    },
-    {
-      "name": "coreyhaines31/marketingskills",
-      "owner": "coreyhaines31",
-      "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-      "stars": 70159,
-      "forks": 10503,
-      "stars_24h": 313,
-      "created_at": "2026-01-15T19:45:23+00:00",
-      "language": "JavaScript",
-      "topics": [
-        "agent-skills",
-        "ai-agents",
-        "ai-seo",
-        "claude",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-skills",
-        "codex",
-        "content-marketing",
-        "conversion-rate-optimization",
-        "copywriting",
-        "cursor",
-        "email-marketing",
-        "generative-engine-optimization",
-        "growth-marketing",
-        "marketing",
-        "marketing-automation",
-        "saas-marketing",
-        "seo",
-        "skill-md"
-      ],
-      "readme_summary": "",
-      "relevance_tags": [
-        "coding agent",
-        "IDE",
-        "workflow"
-      ],
-      "is_new": false,
-      "trending_days": 1,
-      "trend_status": "new",
-      "watchers": 422,
-      "open_issues": 132
+      "watchers": 250,
+      "open_issues": 32
     },
     {
       "name": "opendatalab/MinerU",
       "owner": "opendatalab",
       "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-      "stars": 90044,
-      "forks": 7243,
-      "stars_24h": 403,
+      "stars": 90783,
+      "forks": 7286,
+      "stars_24h": 968,
       "created_at": "2024-02-29T08:52:34+00:00",
       "language": "Python",
       "topics": [
@@ -335,16 +161,58 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 287,
-      "open_issues": 11
+      "watchers": 292,
+      "open_issues": 15
+    },
+    {
+      "name": "soxoj/maigret",
+      "owner": "soxoj",
+      "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+      "stars": 43147,
+      "forks": 3588,
+      "stars_24h": 152,
+      "created_at": "2020-06-27T14:16:42+00:00",
+      "language": "Python",
+      "topics": [
+        "cli",
+        "cybersecurity",
+        "identification",
+        "information-gathering",
+        "infosec",
+        "investigation",
+        "open-source",
+        "osint",
+        "osint-framework",
+        "osint-python",
+        "pentesting",
+        "python",
+        "python3",
+        "reconnaissance",
+        "redteam",
+        "scraping",
+        "sherlock",
+        "social-network",
+        "socmint",
+        "username"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "IDE",
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 198,
+      "open_issues": 107
     },
     {
       "name": "firecrawl/firecrawl",
       "owner": "firecrawl",
       "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
-      "stars": 226703,
-      "forks": 11822,
-      "stars_24h": 515,
+      "stars": 227614,
+      "forks": 11873,
+      "stars_24h": 1189,
       "created_at": "2024-04-15T21:02:29+00:00",
       "language": "TypeScript",
       "topics": [
@@ -376,46 +244,134 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 543,
-      "open_issues": 1274
+      "watchers": 547,
+      "open_issues": 1302
     },
     {
-      "name": "obra/superpowers",
-      "owner": "obra",
-      "description": "An agentic skills framework & software development methodology that works.",
-      "stars": 346317,
-      "forks": 30679,
-      "stars_24h": 541,
-      "created_at": "2025-10-09T19:45:18+00:00",
-      "language": "Shell",
+      "name": "shinyobjectz/raea",
+      "owner": "shinyobjectz",
+      "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+      "stars": 9883,
+      "forks": 704,
+      "stars_24h": 318,
+      "created_at": "2026-10-18T18:08:48+00:00",
+      "language": "TypeScript",
       "topics": [
-        "ai",
-        "brainstorming",
-        "coding",
-        "obra",
-        "sdlc",
-        "skills",
-        "subagent-driven-development",
-        "superpowers"
+        "3d",
+        "agent-skills",
+        "ai-agents",
+        "ai-video",
+        "bevy",
+        "claude-code",
+        "game-engine",
+        "gpu",
+        "linux",
+        "macos",
+        "motion-design",
+        "motion-graphics",
+        "react",
+        "rust",
+        "typescript",
+        "video-editing",
+        "video-rendering",
+        "wgpu",
+        "windows"
       ],
       "readme_summary": "",
       "relevance_tags": [
         "coding agent",
+        "IDE"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 22,
+      "open_issues": 26
+    },
+    {
+      "name": "hatchet-dev/hatchet",
+      "owner": "hatchet-dev",
+      "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+      "stars": 8851,
+      "forks": 603,
+      "stars_24h": 35,
+      "created_at": "2023-12-15T17:50:29+00:00",
+      "language": "Go",
+      "topics": [
+        "concurrency",
+        "dag",
+        "distributed",
+        "distributed-systems",
+        "durable-execution",
+        "event-driven",
+        "fastapi",
+        "golang",
+        "nodejs",
+        "python",
+        "queue",
+        "typescript",
+        "workflow-engine"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "workflow"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 26,
+      "open_issues": 62
+    },
+    {
+      "name": "bytedance/deer-flow",
+      "owner": "bytedance",
+      "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "stars": 88429,
+      "forks": 12668,
+      "stars_24h": 376,
+      "created_at": "2025-05-07T02:50:19+00:00",
+      "language": "Python",
+      "topics": [
+        "agent",
+        "agentic",
+        "agentic-framework",
+        "agentic-workflow",
+        "ai",
+        "ai-agents",
+        "deep-research",
+        "harness",
+        "langchain",
+        "langgraph",
+        "langmanus",
+        "llm",
+        "multi-agent",
+        "nodejs",
+        "podcast",
+        "python",
+        "superagent",
+        "typescript"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent",
+        "workflow",
+        "RAG",
         "tooling"
       ],
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 1227,
-      "open_issues": 256
+      "watchers": 340,
+      "open_issues": 969
     },
     {
       "name": "physicsdolphin/nv-uefi-unlocker",
       "owner": "physicsdolphin",
       "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
-      "stars": 6471,
-      "forks": 485,
-      "stars_24h": 1170,
+      "stars": 8131,
+      "forks": 569,
+      "stars_24h": 1774,
       "created_at": "2026-10-26T06:22:24+00:00",
       "language": "Rust",
       "topics": [
@@ -445,16 +401,82 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 34,
-      "open_issues": 108
+      "watchers": 39,
+      "open_issues": 76
+    },
+    {
+      "name": "OpenBMB/MiniCPM-o",
+      "owner": "OpenBMB",
+      "description": "See, listen, and speak while thinking and acting.",
+      "stars": 28144,
+      "forks": 2215,
+      "stars_24h": 213,
+      "created_at": "2024-01-29T05:30:33+00:00",
+      "language": "Python",
+      "topics": [
+        "minicpm",
+        "minicpm-o",
+        "minicpm-v",
+        "multi-modal"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 169,
+      "open_issues": 87
+    },
+    {
+      "name": "MakazhanAlpamys/Soup",
+      "owner": "MakazhanAlpamys",
+      "description": "Fine-tune LLMs from one YAML. Layer streaming trains an 8B model on a 4 GB laptop GPU.",
+      "stars": 11503,
+      "forks": 1898,
+      "stars_24h": 27,
+      "created_at": "2026-02-20T11:05:01+00:00",
+      "language": "Python",
+      "topics": [
+        "cli",
+        "consumer-gpu",
+        "dpo",
+        "fine-tuning",
+        "gguf",
+        "huggingface",
+        "llm",
+        "llmops",
+        "local-ai",
+        "local-llm",
+        "lora",
+        "low-vram",
+        "machine-learning",
+        "ollama",
+        "peft",
+        "python",
+        "pytorch",
+        "qlora",
+        "sft",
+        "transformers"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "tooling"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 68,
+      "open_issues": 298
     },
     {
       "name": "yushui2022/Moltskin-Browser",
       "owner": "yushui2022",
       "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-      "stars": 2979,
-      "forks": 440,
-      "stars_24h": 520,
+      "stars": 3262,
+      "forks": 493,
+      "stars_24h": 503,
       "created_at": "2026-10-25T15:39:06+00:00",
       "language": "Python",
       "topics": [
@@ -475,32 +497,34 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 8,
-      "open_issues": 15
+      "watchers": 10,
+      "open_issues": 12
     },
     {
-      "name": "NousResearch/hermes-agent",
-      "owner": "NousResearch",
-      "description": "The agent that grows with you",
-      "stars": 278400,
-      "forks": 63978,
-      "stars_24h": 776,
-      "created_at": "2025-07-22T22:22:28+00:00",
+      "name": "ZhuLinsen/daily_stock_analysis",
+      "owner": "ZhuLinsen",
+      "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。  LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
+      "stars": 79259,
+      "forks": 60585,
+      "stars_24h": 196,
+      "created_at": "2026-01-10T06:43:20+00:00",
       "language": "Python",
       "topics": [
-        "ai",
+        "a-stock",
         "ai-agent",
-        "ai-agents",
-        "anthropic",
-        "chatgpt",
-        "claude",
-        "claude-code",
-        "codex",
-        "hermes",
-        "hermes-agent",
+        "aigc",
+        "desktop-app",
+        "electron",
+        "equity-research",
+        "hk-stock",
         "llm",
-        "nous-research",
-        "openai"
+        "mcp",
+        "quant",
+        "quantitative-finance",
+        "quantitative-trading",
+        "stock-analysis",
+        "taiwan-stock",
+        "us-stock"
       ],
       "readme_summary": "",
       "relevance_tags": [
@@ -509,8 +533,38 @@
       "is_new": false,
       "trending_days": 1,
       "trend_status": "new",
-      "watchers": 1046,
-      "open_issues": 57712
+      "watchers": 297,
+      "open_issues": 45
+    },
+    {
+      "name": "huggingface/speech-to-speech",
+      "owner": "huggingface",
+      "description": "Build voice agents with open-source models",
+      "stars": 14406,
+      "forks": 1789,
+      "stars_24h": 258,
+      "created_at": "2024-08-07T15:32:09+00:00",
+      "language": "Python",
+      "topics": [
+        "ai",
+        "assistant",
+        "language-model",
+        "machine-learning",
+        "python",
+        "speech",
+        "speech-synthesis",
+        "speech-to-text",
+        "speech-translation"
+      ],
+      "readme_summary": "",
+      "relevance_tags": [
+        "coding agent"
+      ],
+      "is_new": false,
+      "trending_days": 1,
+      "trend_status": "new",
+      "watchers": 69,
+      "open_issues": 131
     }
   ],
   "github_new": [],
@@ -520,58 +574,93 @@
     {
       "title": "US x Iran effective ceasefire continues through December 31, 2026?",
       "summary": "This market will resolve to “No” if the United States takes a qualifying military action against Iran between market cre",
-      "volume": "$1,067,303",
+      "volume": "$2,444,634",
       "odds_change": null,
       "url": "https://polymarket.com/event/us-x-iran-effective-ceasefire-continues-through-december-31-20261130"
     },
     {
-      "title": "Xi Jinping out before 2027?",
-      "summary": "This market will resolve to \"Yes\" if China's General Secretary of the Communist Party, Xi Jinping, is removed from power",
-      "volume": "$631,488",
+      "title": "Will Satoshi move any Bitcoin in 2026?",
+      "summary": "This market will resolve to “Yes” if any wallet labeled as belonging to Satoshi Nakamoto on Arkham’s Intel Explorer show",
+      "volume": "$592,164",
       "odds_change": null,
-      "url": "https://polymarket.com/event/xi-jinping-out-before-2027"
+      "url": "https://polymarket.com/event/will-satoshi-move-any-bitcoin-in-2026"
     }
   ],
   "leaderboards": {
     "daily": [
       {
-        "name": "BitterSecurity/Decepticon",
-        "stars": 32489,
-        "growth": 1577,
-        "description": "Autonomous Hacking Agent for Red Team",
-        "language": "Python",
+        "name": "physicsdolphin/nv-uefi-unlocker",
+        "stars": 8131,
+        "growth": 1660,
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "language": "Rust",
         "topics": [
-          "agent",
-          "ai",
-          "ai-penetration-testing",
-          "aof",
-          "autonomous-exploit-testing",
-          "cybersecurity",
-          "generative-ai",
-          "hacking",
-          "langchain",
-          "langgraph",
-          "llm",
-          "pentest",
-          "pentesting"
+          "ad10x",
+          "ada",
+          "ampere",
+          "ga10x",
+          "gpc",
+          "gpu-unlock",
+          "linux",
+          "nv-uefi-unlocker",
+          "nvidia-gpu",
+          "rebar",
+          "tensor",
+          "tpc",
+          "tu10x",
+          "tu11x",
+          "turing",
+          "uefi",
+          "uefi-boot",
+          "windows"
         ],
-        "forks": 5713,
-        "stars_24h": 2052
+        "forks": 569,
+        "stars_24h": 1774
+      },
+      {
+        "name": "shinyobjectz/raea",
+        "stars": 9883,
+        "growth": 1540,
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "language": "TypeScript",
+        "topics": [
+          "3d",
+          "agent-skills",
+          "ai-agents",
+          "ai-video",
+          "bevy",
+          "claude-code",
+          "game-engine",
+          "gpu",
+          "linux",
+          "macos",
+          "motion-design",
+          "motion-graphics",
+          "react",
+          "rust",
+          "typescript",
+          "video-editing",
+          "video-rendering",
+          "wgpu",
+          "windows"
+        ],
+        "forks": 704,
+        "stars_24h": 318
       },
       {
         "name": "mattpocock/skills",
-        "stars": 362803,
-        "growth": 1465,
+        "stars": 363868,
+        "growth": 1065,
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "topics": [],
-        "forks": 30676,
-        "stars_24h": 1689
+        "forks": 30775,
+        "stars_24h": 1489
       },
       {
         "name": "0x0funky/agent-sprite-forge",
-        "stars": 15194,
-        "growth": 1409,
+        "stars": 16214,
+        "growth": 1020,
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
         "topics": [
@@ -585,13 +674,72 @@
           "pixel-art",
           "sprite-generator"
         ],
-        "forks": 1217,
-        "stars_24h": 2326
+        "forks": 1315,
+        "stars_24h": 1260
+      },
+      {
+        "name": "firecrawl/firecrawl",
+        "stars": 227614,
+        "growth": 911,
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "topics": [
+          "ai",
+          "ai-agents",
+          "ai-crawler",
+          "ai-scraping",
+          "ai-search",
+          "crawler",
+          "data-extraction",
+          "html-to-markdown",
+          "llm",
+          "markdown",
+          "scraper",
+          "scraping",
+          "web-crawler",
+          "web-data",
+          "web-data-extraction",
+          "web-scraper",
+          "web-scraping",
+          "web-search",
+          "webscraping"
+        ],
+        "forks": 11873,
+        "stars_24h": 1189
+      },
+      {
+        "name": "bytedance/deer-flow",
+        "stars": 88429,
+        "growth": 844,
+        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+        "language": "Python",
+        "topics": [
+          "agent",
+          "agentic",
+          "agentic-framework",
+          "agentic-workflow",
+          "ai",
+          "ai-agents",
+          "deep-research",
+          "harness",
+          "langchain",
+          "langgraph",
+          "langmanus",
+          "llm",
+          "multi-agent",
+          "nodejs",
+          "podcast",
+          "python",
+          "superagent",
+          "typescript"
+        ],
+        "forks": 12668,
+        "stars_24h": 376
       },
       {
         "name": "opendatalab/MinerU",
-        "stars": 90044,
-        "growth": 1348,
+        "stars": 90783,
+        "growth": 739,
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
         "topics": [
@@ -614,13 +762,13 @@
           "wps",
           "xlsx"
         ],
-        "forks": 7243,
-        "stars_24h": 403
+        "forks": 7286,
+        "stars_24h": 968
       },
       {
         "name": "yushui2022/Moltskin-Browser",
-        "stars": 2979,
-        "growth": 1078,
+        "stars": 3262,
+        "growth": 283,
         "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
         "language": "Python",
         "topics": [
@@ -633,117 +781,15 @@
           "mcp-server",
           "multi-profile"
         ],
-        "forks": 440,
-        "stars_24h": 520
-      },
-      {
-        "name": "pbakaus/impeccable",
-        "stars": 134295,
-        "growth": 996,
-        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-        "language": "Rust",
-        "topics": [
-          "agent-skills",
-          "ai",
-          "anti-slop",
-          "design",
-          "slop"
-        ],
-        "forks": 8215,
-        "stars_24h": 1065
-      },
-      {
-        "name": "OpenBMB/VoxCPM",
-        "stars": 46949,
-        "growth": 679,
-        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-        "language": "Python",
-        "topics": [
-          "audio",
-          "deeplearning",
-          "minicpm",
-          "multilingual",
-          "python",
-          "pytorch",
-          "speech",
-          "speech-synthesis",
-          "text-to-speech",
-          "tts",
-          "tts-model",
-          "voice-cloning",
-          "voice-design",
-          "voxcpm"
-        ],
-        "forks": 5303,
-        "stars_24h": 495
-      },
-      {
-        "name": "NousResearch/hermes-agent",
-        "stars": 278400,
-        "growth": 665,
-        "description": "The agent that grows with you",
-        "language": "Python",
-        "topics": [
-          "ai",
-          "ai-agent",
-          "ai-agents",
-          "anthropic",
-          "chatgpt",
-          "claude",
-          "claude-code",
-          "codex",
-          "hermes",
-          "hermes-agent",
-          "llm",
-          "nous-research",
-          "openai"
-        ],
-        "forks": 63978,
-        "stars_24h": 776
-      },
-      {
-        "name": "infiniflow/ragflow",
-        "stars": 97370,
-        "growth": 505,
-        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-        "language": "Go",
-        "topics": [
-          "agent-harness",
-          "agent-native-database",
-          "agentic-ai",
-          "agentic-retrieval",
-          "agentic-search",
-          "ai",
-          "ai-agents",
-          "context-engine",
-          "context-engineering",
-          "context-management",
-          "harness-engineering",
-          "knowledge-compilation",
-          "rag",
-          "retrieval-augmented-generation",
-          "retrieval-harness",
-          "search-harness"
-        ],
-        "forks": 11928,
-        "stars_24h": 635
-      },
-      {
-        "name": "thisnick/agent-wechat",
-        "stars": 5815,
-        "growth": 301,
-        "description": "Paused. Updates: thisnick.me/updates",
-        "language": "HTML",
-        "topics": [],
-        "forks": 2352,
-        "stars_24h": 1024
+        "forks": 493,
+        "stars_24h": 503
       }
     ],
     "weekly": [
       {
         "name": "0x0funky/agent-sprite-forge",
-        "stars": 15194,
-        "growth": 7643,
+        "stars": 16214,
+        "growth": 8663,
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
         "topics": [
@@ -757,13 +803,13 @@
           "pixel-art",
           "sprite-generator"
         ],
-        "forks": 1217,
-        "stars_24h": 2326
+        "forks": 1315,
+        "stars_24h": 1260
       },
       {
         "name": "opendatalab/MinerU",
-        "stars": 90044,
-        "growth": 3502,
+        "stars": 90783,
+        "growth": 4241,
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
         "topics": [
@@ -786,44 +832,44 @@
           "wps",
           "xlsx"
         ],
-        "forks": 7243,
-        "stars_24h": 403
+        "forks": 7286,
+        "stars_24h": 968
+      },
+      {
+        "name": "yushui2022/Moltskin-Browser",
+        "stars": 3262,
+        "growth": 1834,
+        "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
+        "language": "Python",
+        "topics": [
+          "ai-agent",
+          "anti-detect-browser",
+          "browser-automation",
+          "claude-code",
+          "fingerprint-browser",
+          "mcp",
+          "mcp-server",
+          "multi-profile"
+        ],
+        "forks": 493,
+        "stars_24h": 503
       }
     ],
     "monthly": [
       {
-        "name": "obra/superpowers",
-        "stars": 346317,
-        "growth": 14830,
-        "description": "An agentic skills framework & software development methodology that works.",
+        "name": "mattpocock/skills",
+        "stars": 363868,
+        "growth": 24010,
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "topics": [
-          "ai",
-          "brainstorming",
-          "coding",
-          "obra",
-          "sdlc",
-          "skills",
-          "subagent-driven-development",
-          "superpowers"
-        ],
-        "forks": 30679,
-        "stars_24h": 541
-      },
-      {
-        "name": "cursor/plugins",
-        "stars": 33323,
-        "growth": 12535,
-        "description": "Cursor plugin specification and official plugins",
-        "language": "TypeScript",
         "topics": [],
-        "forks": 3541,
-        "stars_24h": 2574
+        "forks": 30775,
+        "stars_24h": 1489
       },
       {
         "name": "firecrawl/firecrawl",
-        "stars": 226703,
-        "growth": 12424,
+        "stars": 227614,
+        "growth": 12291,
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
         "topics": [
@@ -847,132 +893,37 @@
           "web-search",
           "webscraping"
         ],
-        "forks": 11822,
-        "stars_24h": 515
+        "forks": 11873,
+        "stars_24h": 1189
       }
     ],
     "3month": [
       {
         "name": "mattpocock/skills",
-        "stars": 362803,
-        "growth": 87973,
+        "stars": 363868,
+        "growth": 89038,
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "topics": [],
-        "forks": 30676,
-        "stars_24h": 1689
-      },
-      {
-        "name": "pbakaus/impeccable",
-        "stars": 134295,
-        "growth": 59833,
-        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-        "language": "Rust",
-        "topics": [
-          "agent-skills",
-          "ai",
-          "anti-slop",
-          "design",
-          "slop"
-        ],
-        "forks": 8215,
-        "stars_24h": 1065
-      },
-      {
-        "name": "obra/superpowers",
-        "stars": 346317,
-        "growth": 51770,
-        "description": "An agentic skills framework & software development methodology that works.",
-        "language": "Shell",
-        "topics": [
-          "ai",
-          "brainstorming",
-          "coding",
-          "obra",
-          "sdlc",
-          "skills",
-          "subagent-driven-development",
-          "superpowers"
-        ],
-        "forks": 30679,
-        "stars_24h": 541
-      },
-      {
-        "name": "cursor/plugins",
-        "stars": 33323,
-        "growth": 23783,
-        "description": "Cursor plugin specification and official plugins",
-        "language": "TypeScript",
-        "topics": [],
-        "forks": 3541,
-        "stars_24h": 2574
-      },
-      {
-        "name": "coreyhaines31/marketingskills",
-        "stars": 70159,
-        "growth": 17678,
-        "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-        "language": "JavaScript",
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "ai-seo",
-          "claude",
-          "claude-code",
-          "claude-code-plugin",
-          "claude-skills",
-          "codex",
-          "content-marketing",
-          "conversion-rate-optimization",
-          "copywriting",
-          "cursor",
-          "email-marketing",
-          "generative-engine-optimization",
-          "growth-marketing",
-          "marketing",
-          "marketing-automation",
-          "saas-marketing",
-          "seo",
-          "skill-md"
-        ],
-        "forks": 10503,
-        "stars_24h": 313
+        "forks": 30775,
+        "stars_24h": 1489
       }
     ],
     "6month": [
       {
         "name": "mattpocock/skills",
-        "stars": 362803,
-        "growth": 206086,
+        "stars": 363868,
+        "growth": 207151,
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
         "topics": [],
-        "forks": 30676,
-        "stars_24h": 1689
-      },
-      {
-        "name": "obra/superpowers",
-        "stars": 346317,
-        "growth": 100688,
-        "description": "An agentic skills framework & software development methodology that works.",
-        "language": "Shell",
-        "topics": [
-          "ai",
-          "brainstorming",
-          "coding",
-          "obra",
-          "sdlc",
-          "skills",
-          "subagent-driven-development",
-          "superpowers"
-        ],
-        "forks": 30679,
-        "stars_24h": 541
+        "forks": 30775,
+        "stars_24h": 1489
       },
       {
         "name": "firecrawl/firecrawl",
-        "stars": 226703,
-        "growth": 80219,
+        "stars": 227614,
+        "growth": 81130,
         "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
         "language": "TypeScript",
         "topics": [
@@ -996,84 +947,41 @@
           "web-search",
           "webscraping"
         ],
-        "forks": 11822,
-        "stars_24h": 515
-      },
-      {
-        "name": "coreyhaines31/marketingskills",
-        "stars": 70159,
-        "growth": 33601,
-        "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-        "language": "JavaScript",
-        "topics": [
-          "agent-skills",
-          "ai-agents",
-          "ai-seo",
-          "claude",
-          "claude-code",
-          "claude-code-plugin",
-          "claude-skills",
-          "codex",
-          "content-marketing",
-          "conversion-rate-optimization",
-          "copywriting",
-          "cursor",
-          "email-marketing",
-          "generative-engine-optimization",
-          "growth-marketing",
-          "marketing",
-          "marketing-automation",
-          "saas-marketing",
-          "seo",
-          "skill-md"
-        ],
-        "forks": 10503,
-        "stars_24h": 313
+        "forks": 11873,
+        "stars_24h": 1189
       }
     ],
     "9month": [
       {
-        "name": "NousResearch/hermes-agent",
-        "stars": 278400,
-        "growth": 251842,
-        "description": "The agent that grows with you",
-        "language": "Python",
+        "name": "KeygraphHQ/shannon",
+        "stars": 56118,
+        "growth": 19437,
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
         "topics": [
-          "ai",
-          "ai-agent",
-          "ai-agents",
-          "anthropic",
-          "chatgpt",
-          "claude",
-          "claude-code",
-          "codex",
-          "hermes",
-          "hermes-agent",
-          "llm",
-          "nous-research",
-          "openai"
+          "ai-penetration-testing",
+          "ai-security",
+          "api-security",
+          "appsec",
+          "ci-cd",
+          "cybersecurity",
+          "devsecops",
+          "ethical-hacking",
+          "offensive-security",
+          "owasp",
+          "penetration-testing",
+          "pentesting",
+          "pentesting-tools",
+          "red-teaming",
+          "sarif",
+          "security",
+          "security-audit",
+          "security-automation",
+          "security-testing",
+          "security-tools"
         ],
-        "forks": 63978,
-        "stars_24h": 776
-      },
-      {
-        "name": "obra/superpowers",
-        "stars": 346317,
-        "growth": 204458,
-        "description": "An agentic skills framework & software development methodology that works.",
-        "language": "Shell",
-        "topics": [
-          "ai",
-          "brainstorming",
-          "coding",
-          "obra",
-          "sdlc",
-          "skills",
-          "subagent-driven-development",
-          "superpowers"
-        ],
-        "forks": 30679,
-        "stars_24h": 541
+        "forks": 6625,
+        "stars_24h": 207
       }
     ],
     "yearly": []
